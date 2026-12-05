@@ -1,0 +1,11 @@
+{
+  "args": {
+    "action": {
+      "kind": "custom",
+      "value": "make it friendlier"
+    },
+    "expectedSessionId": 17,
+    "expectedRevision": 2
+  },
+  "ok": null
+}

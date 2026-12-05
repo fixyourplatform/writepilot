@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The first-run wizard: the six steps of the former web window in the layout of a welcome window —
+     the steps in a NavigationView on the left, the page of the step on the right, Back and Next under it.
+     Only standard controls and theme brushes: light, dark and contrast themes and the accent come from Windows. -->
+<Page
+    x:Class="WritePilot.UI.Wizard.WizardPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:WritePilot.UI"
+   
+    KeyDown="Page_KeyDown">
+    <Page.Resources>
+        <Style x:Key="Card" TargetType="Border">
+            <Setter Property="Background" Value="{ThemeResource CardBackgroundFillColorDefaultBrush}" />
+            <Setter Property="BorderBrush" Value="{ThemeResource CardStrokeColorDefaultBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="{ThemeResource ControlCornerRadius}" /><!-- as SettingsCard -->
+            <Setter Property="Padding" Value="16" />
+        </Style>
+        <Style x:Key="Muted" TargetType="TextBlock" BasedOn="{StaticResource BodyTextBlockStyle}">
+            <Setter Property="Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style x:Key="Caption" TargetType="TextBlock" BasedOn="{StaticResource CaptionTextBlockStyle}">
+            <Setter Property="Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style x:Key="Line" TargetType="TextBlock" BasedOn="{StaticResource BodyTextBlockStyle}">
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+        <Style x:Key="CardTitle" TargetType="TextBlock" BasedOn="{StaticResource BodyStrongTextBlockStyle}">
+            <Setter Property="TextWrapping" Value="Wrap" />
+            <Setter Property="Margin" Value="0,0,0,8" />
+        </Style>
+    </Page.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <InfoBar x:Name="LoadBar" IsOpen="False" IsClosable="False" Severity="Error">
+            <InfoBar.ActionButton>
+                <Button Content="{local:Str Key=retry}" Click="Retry_Click" />
+            </InfoBar.ActionButton>
+        </InfoBar>
+        <NavigationView
+            x:Name="StepsNav"
+            Grid.Row="1"
+            PaneDisplayMode="Left"
+            IsSettingsVisible="False"
+            IsBackButtonVisible="Collapsed"
+            IsPaneToggleButtonVisible="False"
+            OpenPaneLength="240"
+            AutomationProperties.Name="{local:Str Key=nav_steps}"
+            ItemInvoked="StepsNav_ItemInvoked">
+            <!-- as the settings sections: the step page lies on Mica, without the layer fill of the content area -->
+            <NavigationView.Resources>
+                <SolidColorBrush x:Key="NavigationViewContentBackground" Color="Transparent" />
+                <SolidColorBrush x:Key="NavigationViewContentGridBorderBrush" Color="Transparent" />
+            </NavigationView.Resources>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <!-- the page metrics of the settings sections: 20 from the pane, at most 1000 wide, 24 between the step
+                     title and its content; a large title and its explanation sit above the action -->
+                <ScrollViewer x:Name="Scroller" Padding="20,20,20,24">
+                    <StackPanel x:Name="Column" MaxWidth="1000" HorizontalAlignment="Stretch" Spacing="16">
+                        <StackPanel Spacing="4" Margin="0,0,0,8">
+                            <TextBlock x:Name="TitleText" Style="{StaticResource TitleTextBlockStyle}" TextWrapping="Wrap"
+                                       AutomationProperties.HeadingLevel="Level1" AutomationProperties.LiveSetting="Polite" />
+                            <TextBlock x:Name="LeadText" Style="{StaticResource Muted}" />
+                        </StackPanel>
+
+                        <!-- intro -->
+                        <StackPanel x:Name="IntroPanel" Spacing="16" Visibility="Collapsed">
+                            <Border Style="{StaticResource Card}">
+                                <StackPanel>
+                                    <TextBlock Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2" Text="{local:Str Key=keysTitle}" />
+                                    <StackPanel x:Name="IntroKeys" Spacing="10" />
+                                </StackPanel>
+                            </Border>
+                            <Border Style="{StaticResource Card}">
+                                <StackPanel Spacing="8">
+                                    <TextBlock Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2" Text="{local:Str Key=localTitle}" />
+                                    <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=local_model}" />
+                                    <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=local_once}" />
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+
+                        <!-- model -->
+                        <StackPanel x:Name="ModelPanel" Spacing="16" Visibility="Collapsed">
+                            <Border x:Name="ComputerCard" Style="{StaticResource Card}" Visibility="Collapsed">
+                                <StackPanel>
+                                    <TextBlock Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2" Text="{local:Str Key=computer}" />
+                                    <VariableSizedWrapGrid x:Name="ComputerFacts" Orientation="Horizontal" ItemWidth="220" />
+                                </StackPanel>
+                            </Border>
+                            <StackPanel x:Name="ModelNotes" Spacing="8" />
+                            <Border x:Name="OfferCard" Style="{StaticResource Card}" Visibility="Collapsed">
+                                <StackPanel Spacing="4">
+                                    <TextBlock Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2" Text="{local:Str Key=offerTitle}" />
+                                    <TextBlock Style="{StaticResource Line}">
+                                        <Run x:Name="OfferText" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                        <Run x:Name="OfferName" FontWeight="SemiBold" />
+                                    </TextBlock>
+                                    <TextBlock x:Name="OfferNow" Style="{StaticResource Caption}" />
+                                    <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,8,0,0">
+                                        <Button x:Name="OfferTake" Style="{StaticResource AccentButtonStyle}" Click="Command_Click" />
+                                        <Button x:Name="OfferLater" Click="Command_Click" />
+                                    </StackPanel>
+                                </StackPanel>
+                            </Border>
+                            <Border x:Name="RecCard" Style="{StaticResource Card}" Visibility="Collapsed">
+                                <StackPanel Spacing="8">
+                                    <TextBlock x:Name="RecTitle" Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2" Margin="0" />
+                                    <Grid ColumnSpacing="24">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel>
+                                            <TextBlock x:Name="RecName" Style="{StaticResource BodyStrongTextBlockStyle}" TextWrapping="Wrap" />
+                                            <TextBlock x:Name="RecCaption" Style="{StaticResource Caption}" AutomationProperties.LiveSetting="Polite" />
+                                        </StackPanel>
+                                        <Button x:Name="RecButton" Grid.Column="1" VerticalAlignment="Center"
+                                                Style="{StaticResource AccentButtonStyle}" Click="Command_Click" />
+                                    </Grid>
+                                    <InfoBar x:Name="RecDisk" IsClosable="False" Severity="Error" />
+                                    <StackPanel x:Name="RecCaptions" Spacing="4" />
+                                </StackPanel>
+                            </Border>
+                            <HyperlinkButton x:Name="ListToggle" Padding="0" Click="ListToggle_Click" />
+                            <StackPanel x:Name="ListPanel" Spacing="8">
+                                <TextBox x:Name="SearchBox" PlaceholderText="{local:Str Key=findModel}"
+                                         AutomationProperties.Name="{local:Str Key=findModel}" TextChanged="SearchBox_TextChanged" />
+                                <ListView
+                                    x:Name="ModelList"
+                                    SelectionMode="None"
+                                    IsItemClickEnabled="True"
+                                    ItemClick="ModelList_ItemClick"
+                                    AutomationProperties.Name="{local:Str Key=colModel}"
+                                    BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}"
+                                    BorderThickness="1"
+                                    CornerRadius="{ThemeResource OverlayCornerRadius}"
+                                    Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+                                </ListView>
+                                <TextBlock x:Name="NothingFound" Style="{StaticResource Caption}" Text="{local:Str Key=nothingFound}" Visibility="Collapsed" />
+                                <StackPanel x:Name="RecLine" Spacing="8">
+                                    <Grid x:Name="PickedRow" ColumnSpacing="24">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock x:Name="PickedText" Style="{StaticResource Muted}" VerticalAlignment="Center" />
+                                        <Button x:Name="PickedButton" Grid.Column="1" Style="{StaticResource AccentButtonStyle}" Click="Command_Click" />
+                                    </Grid>
+                                    <InfoBar x:Name="LineDisk" IsClosable="False" Severity="Error" />
+                                    <InfoBar x:Name="LineWarning" IsClosable="False" Severity="Error" />
+                                    <Grid ColumnSpacing="24">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Style="{StaticResource Line}" VerticalAlignment="Center">
+                                            <Run Text="{local:Str Key=recLine}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                                            <Run x:Name="LineRecName" FontWeight="SemiBold" />
+                                        </TextBlock>
+                                        <Button x:Name="LineTake" Grid.Column="1" Click="Command_Click" />
+                                    </Grid>
+                                </StackPanel>
+                            </StackPanel>
+                        </StackPanel>
+
+                        <!-- download -->
+                        <StackPanel x:Name="DownloadPanel" Spacing="16" Visibility="Collapsed">
+                            <Border Style="{StaticResource Card}">
+                                <StackPanel Spacing="8">
+                                    <Grid ColumnSpacing="16">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel>
+                                            <TextBlock x:Name="TransferTitle" Style="{StaticResource SubtitleTextBlockStyle}" TextWrapping="Wrap" />
+                                            <TextBlock x:Name="TransferCaption" Style="{StaticResource Muted}" />
+                                        </StackPanel>
+                                        <TextBlock x:Name="TransferPercent" Grid.Column="1" Style="{StaticResource TitleTextBlockStyle}"
+                                                   VerticalAlignment="Center" AutomationProperties.LiveSetting="Polite" />
+                                    </Grid>
+                                    <ProgressBar x:Name="TransferBar" Maximum="100" />
+                                    <StackPanel x:Name="TransferStats" Spacing="2" />
+                                    <StackPanel x:Name="TransferCommands" Orientation="Horizontal" Spacing="8" />
+                                    <StackPanel x:Name="TransferNotes" Spacing="8" />
+                                </StackPanel>
+                            </Border>
+                            <StackPanel Spacing="4">
+                                <TextBlock x:Name="NextWhileText" Style="{StaticResource Muted}" Text="{local:Str Key=nextWhileDownloading}" />
+                                <HyperlinkButton Padding="0" Content="{local:Str Key=changeModel}" Click="ChangeModel_Click" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <!-- screen -->
+                        <StackPanel x:Name="ScreenPanel" Spacing="16" Visibility="Collapsed">
+                            <Border Style="{StaticResource Card}">
+                                <StackPanel Spacing="8">
+                                    <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=screen_local}" />
+                                    <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=screen_kept}" />
+                                    <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=screen_passwords}" />
+                                    <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=screen_later}" />
+                                </StackPanel>
+                            </Border>
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <Button Style="{StaticResource AccentButtonStyle}" Content="{local:Str Key=screenOn}" Tag="on" Click="Screen_Click" />
+                                <Button Content="{local:Str Key=screenSkip}" Tag="off" Click="Screen_Click" />
+                            </StackPanel>
+                            <InfoBar x:Name="ScreenNotice" IsClosable="False" Severity="Informational" />
+                            <InfoBar x:Name="ScreenError" IsClosable="False" Severity="Error" />
+                        </StackPanel>
+
+                        <!-- try -->
+                        <StackPanel x:Name="TryPanel" Spacing="16" Visibility="Collapsed">
+                            <Border Style="{StaticResource Card}">
+                                <StackPanel Spacing="12">
+                                    <TextBox x:Name="TryBox" AcceptsReturn="True" TextWrapping="Wrap" MinHeight="120"
+                                             IsSpellCheckEnabled="False" PlaceholderText="{local:Str Key=tryPlaceholder}"
+                                             AutomationProperties.Name="{local:Str Key=tryTitle}" KeyDown="TryBox_KeyDown" />
+                                    <InfoBar x:Name="TryWaiting" IsClosable="False" Severity="Informational" Message="{local:Str Key=tryWaiting}" />
+                                    <StackPanel x:Name="TryKeys" Spacing="10" />
+                                </StackPanel>
+                            </Border>
+                            <Border x:Name="WinCard" Style="{StaticResource Card}" Visibility="Collapsed">
+                                <StackPanel Spacing="12">
+                                    <TextBlock Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2" Margin="0" Text="{local:Str Key=winTitle}" />
+                                    <TextBlock x:Name="WinText" Style="{StaticResource Line}" />
+                                    <Button x:Name="WinTurnOff" Content="{local:Str Key=winTurnOff}" Click="TurnOff_Click" />
+                                </StackPanel>
+                            </Border>
+                            <InfoBar x:Name="TryError" IsClosable="False" Severity="Error" />
+                        </StackPanel>
+
+                        <!-- done -->
+                        <StackPanel x:Name="DonePanel" Spacing="16" Visibility="Collapsed">
+                            <Border Style="{StaticResource Card}">
+                                <StackPanel x:Name="DoneLines" Spacing="8" />
+                            </Border>
+                            <Border Style="{StaticResource Card}" Padding="0">
+                                <StackPanel>
+                                    <TextBlock Style="{StaticResource CardTitle}" AutomationProperties.HeadingLevel="Level2" Margin="16,16,16,8" Text="{local:Str Key=System_setup}" />
+                                    <Grid Padding="16,8" ColumnSpacing="16">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel>
+                                            <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=System_model}" />
+                                            <TextBlock x:Name="SetupModelDetail" Style="{StaticResource Caption}" />
+                                        </StackPanel>
+                                        <TextBlock x:Name="SetupModelState" Grid.Column="1" Style="{StaticResource Caption}" VerticalAlignment="Center"
+                                                   AutomationProperties.LiveSetting="Polite" />
+                                    </Grid>
+                                    <Rectangle Height="1" Fill="{ThemeResource CardStrokeColorDefaultBrush}" />
+                                    <StackPanel Padding="16,8">
+                                        <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=System_access}" />
+                                        <TextBlock Style="{StaticResource Caption}" Text="{local:Str Key=System_accessDetail}" />
+                                    </StackPanel>
+                                    <Rectangle Height="1" Fill="{ThemeResource CardStrokeColorDefaultBrush}" />
+                                    <Grid Padding="16,8" ColumnSpacing="16">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel>
+                                            <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=System_clipboard}" />
+                                            <TextBlock Style="{StaticResource Caption}" Text="{local:Str Key=System_clipboardDetail}" />
+                                        </StackPanel>
+                                        <ToggleSwitch x:Name="ClipboardToggle" Grid.Column="1" MinWidth="0"
+                                                      OnContent="{local:Str Key=System_on}" OffContent="{local:Str Key=System_off}"
+                                                      AutomationProperties.Name="{local:Str Key=System_clipboard}" Toggled="Clipboard_Toggled" />
+                                    </Grid>
+                                    <Rectangle Height="1" Fill="{ThemeResource CardStrokeColorDefaultBrush}" />
+                                    <StackPanel Padding="16,8,16,16" Spacing="8">
+                                        <TextBlock Style="{StaticResource Line}" Text="{local:Str Key=System_typing}" />
+                                        <TextBlock x:Name="TypingDetail" Style="{StaticResource Caption}" />
+                                        <StackPanel Orientation="Horizontal" Spacing="8">
+                                            <Button x:Name="TypingTurnOff" Content="{local:Str Key=System_typingTurnOff}" Click="TurnOff_Click" />
+                                            <Button Content="{local:Str Key=System_typingOpen}" Tag="open_typing_settings" Click="Command_Click" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </StackPanel>
+                </ScrollViewer>
+                <Border Grid.Row="1" BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="0,1,0,0" Padding="20,12">
+                    <Grid ColumnSpacing="8">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <!-- the step indicator: where the step is among the six; the steps are chosen in the pane, so
+                             the pips only show (no input, out of the tab order) -->
+                        <PipsPager x:Name="StepPips" VerticalAlignment="Center" IsHitTestVisible="False" IsTabStop="False"
+                                   PreviousButtonVisibility="Collapsed" NextButtonVisibility="Collapsed"
+                                   AutomationProperties.AccessibilityView="Raw" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8">
+                            <Button x:Name="BackButton" Content="{local:Str Key=back}" Click="Back_Click" />
+                            <Button x:Name="NextButton" Style="{StaticResource AccentButtonStyle}" Click="Next_Click" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
+            </Grid>
+        </NavigationView>
+    </Grid>
+</Page>

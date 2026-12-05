@@ -1,0 +1,53 @@
+[package]
+name = "overlay"
+version = "1.0.0"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "WritePilot suggestion display: the hint in the line, the mirror window above the field, the icon next to the field"
+
+# The layout (crate root, `look`, `geometry`) has no Windows dependency and is tested on any OS with
+# `cargo test -p overlay`; the windows themselves live in `win` (cfg(windows)).
+[dependencies]
+writepilot-core = { path = "../core" }
+
+[target.'cfg(windows)'.dependencies]
+windows-numerics = "0.3.1"
+# The screen strip for the baseline fit is taken the way the screen context takes its picture.
+writepilot-screen = { path = "../screen" }
+
+[target.'cfg(windows)'.dependencies.windows]
+version = "0.62.2"
+features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Direct2D",
+    "Win32_Graphics_Direct2D_Common",
+    "Win32_Graphics_DirectWrite",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_Graphics_DirectComposition",
+    "Win32_Graphics_Dwm",
+    "Win32_Security",
+    "Win32_System_Com",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Registry",
+    "Win32_System_Threading",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_System_WinRT",
+    "Win32_System_WinRT_Composition",
+    "Foundation",
+    "Graphics_DirectX",
+    "System",
+    "UI_Composition",
+    "UI_Composition_Desktop",
+]
+
+# The example `backdrop_shot` sets the monitor scale for its run.
+[target.'cfg(windows)'.dev-dependencies.windows]
+version = "0.62.2"
+features = ["Win32_Devices_Display"]

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="WritePilot.UI.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="WritePilot">
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+    <!-- The content goes into the title bar (a 48 px TitleBar with the icon, the name and the pane button), the
+         navigation and the page lie on Mica with no fill of their own. -->
+    <Grid x:Name="Root">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="48" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <TitleBar
+            x:Name="AppTitleBar"
+            Title="WritePilot"
+            IsBackButtonVisible="False"
+            IsPaneToggleButtonVisible="False"
+            IsTabStop="False"
+            PaneToggleRequested="AppTitleBar_PaneToggleRequested">
+            <TitleBar.IconSource>
+                <ImageIconSource ImageSource="ms-appx:///Assets/writepilot-mark-256.png" />
+            </TitleBar.IconSource>
+            <!-- «Find a setting» in the middle of the title bar, as Windows Settings; filled in SettingsSearch.cs -->
+            <TitleBar.Content>
+            <Grid x:Name="SearchHost" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <AutoSuggestBox
+                    x:Name="Search"
+                    UpdateTextOnSelect="False"
+                    GotFocus="Search_GotFocus"
+                    TextChanged="Search_TextChanged"
+                    QuerySubmitted="Search_QuerySubmitted" />
+                <FontIcon
+                    Margin="13,0,0,0"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    FontSize="14"
+                    Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                    Glyph="&#xE721;"
+                    IsHitTestVisible="False" />
+            </Grid>
+            </TitleBar.Content>
+        </TitleBar>
+        <InfoBar x:Name="GoneBar" Grid.Row="1" IsOpen="False" IsClosable="False" Severity="Informational" />
+        <NavigationView
+            x:Name="Nav"
+            Grid.Row="2"
+            CompactModeThresholdWidth="1007"
+            ExpandedModeThresholdWidth="1007"
+            IsSettingsVisible="False"
+            IsBackButtonVisible="Collapsed"
+            IsPaneToggleButtonVisible="False"
+            IsTitleBarAutoPaddingEnabled="False"
+            DisplayModeChanged="Nav_DisplayModeChanged"
+            SelectionChanged="Nav_SelectionChanged">
+            <NavigationView.Resources>
+                <SolidColorBrush x:Key="NavigationViewContentBackground" Color="Transparent" />
+                <SolidColorBrush x:Key="NavigationViewContentGridBorderBrush" Color="Transparent" />
+            </NavigationView.Resources>
+            <Frame x:Name="ContentFrame" />
+        </NavigationView>
+    </Grid>
+</Window>

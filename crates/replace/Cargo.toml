@@ -1,0 +1,24 @@
+[package]
+name = "writepilot-replace"
+version = "1.0.0"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Capture and safe text replacement for WritePilot Rewrite"
+
+[dependencies]
+writepilot-core = { path = "../core" }
+writepilot-field = { path = "../field" }
+writepilot-hook = { path = "../hook" }
+
+[target.'cfg(windows)'.dependencies]
+writepilot-engine = { path = "../engine" }
+windows = { version = "0.62.2", features = [
+  "Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Security", "Win32_System_Com", "Win32_System_Ole",
+  "Win32_System_DataExchange", "Win32_System_Memory", "Win32_System_Pipes",
+  "Win32_System_Threading", "Win32_System_SystemInformation", "Win32_System_JobObjects", "Win32_System_Variant", "Win32_UI_Accessibility", "Win32_UI_Controls",
+  "Win32_UI_WindowsAndMessaging", "Win32_UI_Controls_RichEdit", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_HiDpi",
+] }
+
+[target.'cfg(windows)'.dev-dependencies]
+windows = { version = "0.62.2", features = ["Win32_System_StationsAndDesktops", "Win32_Graphics_Gdi", "Win32_UI_HiDpi"] }

@@ -1,0 +1,8 @@
+{
+  "args": {
+    "patch": {
+      "wizard_done": true
+    }
+  },
+  "err": "the setting wizard_done is not changed here"
+}

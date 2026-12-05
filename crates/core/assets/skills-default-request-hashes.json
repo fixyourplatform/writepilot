@@ -1,0 +1,96 @@
+[
+  {
+    "action": {
+      "kind": "improve"
+    },
+    "sha256": "26125e1f838f76fffd297a00de4014d57b713a6058f7da470c0b6db420699111"
+  },
+  {
+    "action": {
+      "kind": "fix"
+    },
+    "sha256": "52b1be90c7119f694de3e6bfa672236a9934804806a97cb1900f48e58cd1ade6"
+  },
+  {
+    "action": {
+      "kind": "shorter"
+    },
+    "sha256": "04d0805e3405f5e904f628f6c55c27a6f472f29a74fb8e6a5971a04c082a5b3d"
+  },
+  {
+    "action": {
+      "kind": "longer"
+    },
+    "sha256": "cbdbdf75cc7441e0f6d3f04e8e4cbd51ab86fe3557c79f72ec73ec213b0e013f"
+  },
+  {
+    "action": {
+      "kind": "custom",
+      "value": "Сделай яснее"
+    },
+    "sha256": "17bc49a258d1bef80b5e06f2529eafe99c7d3516a595869a50bc31a0fbbbd770"
+  },
+  {
+    "action": {
+      "kind": "translate",
+      "value": "russian"
+    },
+    "sha256": "2f8bbec74f82a5bb249558b4e10e431304dca0800257d7774c6849e908a8f292"
+  },
+  {
+    "action": {
+      "kind": "translate",
+      "value": "english"
+    },
+    "sha256": "cd8683255b815985e064c4c4570d20b179ec702a3b76a486c48f8614c90a642c"
+  },
+  {
+    "action": {
+      "kind": "tone",
+      "value": "friendly"
+    },
+    "sha256": "0a655132e0029f422c5318c40ca7b3cbfa1b7cd95775e61613b49ecd9eed2328"
+  },
+  {
+    "action": {
+      "kind": "tone",
+      "value": "neutral"
+    },
+    "sha256": "b726d7780afe33c98c64e979d701127370802afc41ab98e17eb1140188ce046a"
+  },
+  {
+    "action": {
+      "kind": "tone",
+      "value": "professional"
+    },
+    "sha256": "7c91fbd38296f9ff289f93d018f5fd19a10929c6a6b4b4b3e6a580ef010db58d"
+  },
+  {
+    "action": {
+      "kind": "tone",
+      "value": "natural"
+    },
+    "sha256": "17669b4acc02fc6695e4b72673cdaf11a18f2a7dc2d47e1856c609cc511465f3"
+  },
+  {
+    "action": {
+      "kind": "tone",
+      "value": "concise"
+    },
+    "sha256": "7edfbb456f4930e3946ddbaa33bf26f07c86185ccc358459b3bc859360c2494f"
+  },
+  {
+    "action": {
+      "kind": "tone",
+      "value": "kind"
+    },
+    "sha256": "74e023e9138a30d8700037d986551911f873a62c76c0e4e3ddc69dba3a324575"
+  },
+  {
+    "action": {
+      "kind": "tone",
+      "value": "casual"
+    },
+    "sha256": "2ad72efea95d3cff8f01739cf93ff9bea88f74ce6a596d2618847afdf124416f"
+  }
+]

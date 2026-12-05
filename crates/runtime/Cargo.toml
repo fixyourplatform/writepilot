@@ -1,0 +1,27 @@
+[package]
+name = "writepilot-runtime"
+version = "1.0.0"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "WritePilot main-process loop: keyboard hook, field reader, engine and suggestion window around the suggestion logic"
+
+[lib]
+name = "writepilot_runtime"
+
+# The loop and its tests build on Linux too: the hook, the field reader and the replacement compile there
+# without their Windows parts and the store compiles SQLCipher everywhere; the engine client and the screen exist only
+# on Windows.
+[dependencies]
+writepilot-core = { path = "../core" }
+writepilot-hook = { path = "../hook" }
+writepilot-field = { path = "../field" }
+overlay = { path = "../overlay" }
+writepilot-replace = { path = "../replace" }
+writepilot-store = { path = "../store" }
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies]
+writepilot-engine = { path = "../engine" }
+writepilot-screen = { path = "../screen" }
+windows = { version = "0.62.2", features = ["Win32_UI_Shell"] }

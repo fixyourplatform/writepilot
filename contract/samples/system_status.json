@@ -1,0 +1,10 @@
+{
+  "args": {},
+  "ok": {
+    "launch_at_login": true,
+    "launch_at_login_error": null,
+    "launch_at_login_other": null,
+    "windows_suggestions": null,
+    "windows_suggestions_error": "Access is denied. (0x80070005)"
+  }
+}

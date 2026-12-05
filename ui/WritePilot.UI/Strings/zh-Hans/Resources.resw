@@ -1,0 +1,1807 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="step_intro" xml:space="preserve">
+    <value>简介</value>
+  </data>
+  <data name="step_model" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="step_download" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="step_screen" xml:space="preserve">
+    <value>屏幕上下文</value>
+  </data>
+  <data name="step_try" xml:space="preserve">
+    <value>试用</value>
+  </data>
+  <data name="step_done" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="nav_steps" xml:space="preserve">
+    <value>设置步骤</value>
+  </data>
+  <data name="back" xml:space="preserve">
+    <value>上一步</value>
+  </data>
+  <data name="next" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="downloadTitle" xml:space="preserve">
+    <value>正在下载模型</value>
+  </data>
+  <data name="noModelYet" xml:space="preserve">
+    <value>模型下载完成后即可使用输入建议。</value>
+  </data>
+  <data name="computer" xml:space="preserve">
+    <value>此电脑</value>
+  </data>
+  <data name="processor" xml:space="preserve">
+    <value>处理器</value>
+  </data>
+  <data name="memory" xml:space="preserve">
+    <value>内存</value>
+  </data>
+  <data name="videoCard" xml:space="preserve">
+    <value>显卡</value>
+  </data>
+  <data name="power" xml:space="preserve">
+    <value>电源</value>
+  </data>
+  <data name="battery" xml:space="preserve">
+    <value>使用电池</value>
+  </data>
+  <data name="videoMemory" xml:space="preserve">
+    <value>显存</value>
+  </data>
+  <data name="noCard" xml:space="preserve">
+    <value>无独立显卡</value>
+  </data>
+  <data name="stage_hardware" xml:space="preserve">
+    <value>正在检测本机硬件</value>
+  </data>
+  <data name="stage_libraries" xml:space="preserve">
+    <value>正在检查运行库</value>
+  </data>
+  <data name="stage_choice" xml:space="preserve">
+    <value>正在选择模型</value>
+  </data>
+  <data name="stage_download" xml:space="preserve">
+    <value>正在下载模型</value>
+  </data>
+  <data name="stage_speed_probe" xml:space="preserve">
+    <value>正在测量模型在此电脑上的响应速度</value>
+  </data>
+  <data name="stage_not_downloaded" xml:space="preserve">
+    <value>模型尚未下载</value>
+  </data>
+  <data name="stage_ready" xml:space="preserve">
+    <value>模型已就绪</value>
+  </data>
+  <data name="stage_error" xml:space="preserve">
+    <value>模型未加载</value>
+  </data>
+  <data name="stage_cancelled" xml:space="preserve">
+    <value>下载已停止</value>
+  </data>
+  <data name="librariesDownload" xml:space="preserve">
+    <value>显卡运行库</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>正在下载</value>
+  </data>
+  <data name="unpacking" xml:space="preserve">
+    <value>正在解压</value>
+  </data>
+  <data name="retrying" xml:space="preserve">
+    <value>连接已断开，正在重试</value>
+  </data>
+  <data name="nextLighter" xml:space="preserve">
+    <value>接下来将下载一个更小的模型。</value>
+  </data>
+  <data name="stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="resume" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="retry" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="loadFailed" xml:space="preserve">
+    <value>窗口未能从 WritePilot 获取数据。</value>
+  </data>
+  <data name="problem" xml:space="preserve">
+    <value>问题</value>
+  </data>
+  <data name="userChoiceProblem" xml:space="preserve">
+    <value>未使用所选模型</value>
+  </data>
+  <data name="colModel" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="colSize" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="colHere" xml:space="preserve">
+    <value>本机状态</value>
+  </data>
+  <data name="hintBase" xml:space="preserve">
+    <value>基础模型擅长自然地续写文本。改写需要指令模型。</value>
+  </data>
+  <data name="hintInstruct" xml:space="preserve">
+    <value>指令模型既能提供输入建议，也能改写文本。</value>
+  </data>
+  <data name="st_downloading" xml:space="preserve">
+    <value>正在下载</value>
+  </data>
+  <data name="st_onDisk" xml:space="preserve">
+    <value>已下载</value>
+  </data>
+  <data name="st_keepsUp" xml:space="preserve">
+    <value>能跟上输入速度</value>
+  </data>
+  <data name="st_slow" xml:space="preserve">
+    <value>跟不上输入速度</value>
+  </data>
+  <data name="st_noFit" xml:space="preserve">
+    <value>内存不足</value>
+  </data>
+  <data name="st_inUse" xml:space="preserve">
+    <value>已为此电脑选用</value>
+  </data>
+  <data name="st_chosen" xml:space="preserve">
+    <value>你选择的模型</value>
+  </data>
+  <data name="recTitle" xml:space="preserve">
+    <value>适合此电脑的推荐模型</value>
+  </data>
+  <data name="recDownload" xml:space="preserve">
+    <value>下载模型</value>
+  </data>
+  <data name="recLine" xml:space="preserve">
+    <value>为此电脑推荐：</value>
+  </data>
+  <data name="recTakeDownload" xml:space="preserve">
+    <value>下载推荐模型</value>
+  </data>
+  <data name="recTakeSelect" xml:space="preserve">
+    <value>使用推荐模型</value>
+  </data>
+  <data name="recWarnSlow" xml:space="preserve">
+    <value>所选模型在此电脑上跟不上输入速度。下方的推荐模型更合适。</value>
+  </data>
+  <data name="recWarnFit" xml:space="preserve">
+    <value>此电脑的内存不足以运行所选模型。下方的推荐模型更合适。</value>
+  </data>
+  <data name="yourChoice" xml:space="preserve">
+    <value>你选择的模型</value>
+  </data>
+  <data name="allModels" xml:space="preserve">
+    <value>选择其他模型</value>
+  </data>
+  <data name="hideModels" xml:space="preserve">
+    <value>收起模型列表</value>
+  </data>
+  <data name="notDownloadedLead" xml:space="preserve">
+    <value>模型下载完成后就会出现输入建议。</value>
+  </data>
+  <data name="diskTitle" xml:space="preserve">
+    <value>剩余磁盘空间可容纳的模型</value>
+  </data>
+  <data name="setupDownloadTitle" xml:space="preserve">
+    <value>模型下载</value>
+  </data>
+  <data name="yourChoiceTitle" xml:space="preserve">
+    <value>你选择的模型</value>
+  </data>
+  <data name="st_notOnDisk" xml:space="preserve">
+    <value>未下载</value>
+  </data>
+  <data name="chosenWaits" xml:space="preserve">
+    <value>所选模型尚未下载，当前继续使用以下模型提供输入建议：</value>
+  </data>
+  <data name="chosenWaitsNone" xml:space="preserve">
+    <value>所选模型尚未下载，暂时无法提供输入建议。</value>
+  </data>
+  <data name="setupDownloadText" xml:space="preserve">
+    <value>请下载模型。WritePilot 需要模型才能补全文本。</value>
+  </data>
+  <data name="diskShort" xml:space="preserve">
+    <value>剩余磁盘空间不足，无法下载</value>
+  </data>
+  <data name="diskNeed" xml:space="preserve">
+    <value>所需空间</value>
+  </data>
+  <data name="diskFree" xml:space="preserve">
+    <value>可用空间</value>
+  </data>
+  <data name="diskTaken" xml:space="preserve">
+    <value>已选用较小的模型：</value>
+  </data>
+  <data name="diskNone" xml:space="preserve">
+    <value>剩余磁盘空间不足以容纳列表中的任何模型，下载尚未开始。请释放空间后重新下载。</value>
+  </data>
+  <data name="diskUser" xml:space="preserve">
+    <value>无法开始下载。请释放磁盘空间或选择较小的模型。</value>
+  </data>
+  <data name="offerTitle" xml:space="preserve">
+    <value>有更适合此电脑的模型</value>
+  </data>
+  <data name="offerText" xml:space="preserve">
+    <value>现在为此电脑推荐：</value>
+  </data>
+  <data name="offerNow" xml:space="preserve">
+    <value>当前使用：</value>
+  </data>
+  <data name="offerLater" xml:space="preserve">
+    <value>暂时不用</value>
+  </data>
+  <data name="ownFile" xml:space="preserve">
+    <value>选择本地 .gguf 文件…</value>
+  </data>
+  <data name="findModel" xml:space="preserve">
+    <value>查找模型</value>
+  </data>
+  <data name="nothingFound" xml:space="preserve">
+    <value>未找到此名称的模型</value>
+  </data>
+  <data name="ms" xml:space="preserve">
+    <value>毫秒</value>
+  </data>
+  <data name="perSecond" xml:space="preserve">
+    <value>/秒</value>
+  </data>
+  <data name="accelerator_Cuda" xml:space="preserve">
+    <value>显卡（CUDA）</value>
+  </data>
+  <data name="accelerator_Vulkan" xml:space="preserve">
+    <value>显卡（Vulkan）</value>
+  </data>
+  <data name="accelerator_Cpu" xml:space="preserve">
+    <value>处理器</value>
+  </data>
+  <data name="introTitle" xml:space="preserve">
+    <value>WritePilot 的用途</value>
+  </data>
+  <data name="introLead" xml:space="preserve">
+    <value>在 Windows 应用中输入时，WritePilot 可以接着你写的内容补全句子，也可以改写选中的文本。</value>
+  </data>
+  <data name="keysTitle" xml:space="preserve">
+    <value>按键</value>
+  </data>
+  <data name="key_word" xml:space="preserve">
+    <value>接受建议中的下一个词</value>
+  </data>
+  <data name="key_whole" xml:space="preserve">
+    <value>接受整条建议</value>
+  </data>
+  <data name="key_rewrite" xml:space="preserve">
+    <value>改写选中的文本</value>
+  </data>
+  <data name="keyAboveTab" xml:space="preserve">
+    <value>`</value>
+  </data>
+  <data name="localTitle" xml:space="preserve">
+    <value>在此电脑上运行</value>
+  </data>
+  <data name="local_model" xml:space="preserve">
+    <value>模型在本机运行。你输入的文本保留在此电脑上，无需使用云服务或注册账户。</value>
+  </data>
+  <data name="local_once" xml:space="preserve">
+    <value>模型只需下载一次，之后即可离线使用。</value>
+  </data>
+  <data name="modelTitle" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="modelLead" xml:space="preserve">
+    <value>WritePilot 已根据此电脑的内存和输入速度选择模型，你也可以另选一个。</value>
+  </data>
+  <data name="changeModel" xml:space="preserve">
+    <value>更换模型</value>
+  </data>
+  <data name="nextWhileDownloading" xml:space="preserve">
+    <value>可以继续下一步，下载会在后台进行。</value>
+  </data>
+  <data name="screenTitle" xml:space="preserve">
+    <value>屏幕上下文</value>
+  </data>
+  <data name="screenLead" xml:space="preserve">
+    <value>WritePilot 可以读取输入框周围的文字，例如聊天记录、邮件或文档，让输入建议和改写更贴合上下文。</value>
+  </data>
+  <data name="screen_local" xml:space="preserve">
+    <value>Windows 在此电脑上识别屏幕文字。</value>
+  </data>
+  <data name="screen_kept" xml:space="preserve">
+    <value>屏幕截图不会保存或发送。</value>
+  </data>
+  <data name="screen_passwords" xml:space="preserve">
+    <value>截图始终排除密码管理器窗口。</value>
+  </data>
+  <data name="screen_later" xml:space="preserve">
+    <value>稍后可以在设置中关闭此功能。</value>
+  </data>
+  <data name="screenOn" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="screenSkip" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="screenIsOn" xml:space="preserve">
+    <value>屏幕上下文已启用。</value>
+  </data>
+  <data name="screenIsOff" xml:space="preserve">
+    <value>屏幕上下文已关闭。</value>
+  </data>
+  <data name="tryTitle" xml:space="preserve">
+    <value>试一试</value>
+  </data>
+  <data name="tryLead" xml:space="preserve">
+    <value>在下方输入框中写下句子开头，稍等片刻即可看到建议。</value>
+  </data>
+  <data name="tryPlaceholder" xml:space="preserve">
+    <value>在此开始输入</value>
+  </data>
+  <data name="tryWaiting" xml:space="preserve">
+    <value>模型下载完成后，输入建议会出现在这里。</value>
+  </data>
+  <data name="winTitle" xml:space="preserve">
+    <value>Windows 文本建议</value>
+  </data>
+  <data name="winOn" xml:space="preserve">
+    <value>你使用键盘输入时，Windows 也会显示文本建议。可以关闭此功能，以免两套建议相互遮挡。</value>
+  </data>
+  <data name="winTurnOff" xml:space="preserve">
+    <value>关闭 Windows 文本建议</value>
+  </data>
+  <data name="winIsOff" xml:space="preserve">
+    <value>已关闭。</value>
+  </data>
+  <data name="doneTitle" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="doneLead" xml:space="preserve">
+    <value>WritePilot 正在后台运行。</value>
+  </data>
+  <data name="done_icon" xml:space="preserve">
+    <value>WritePilot 图标位于任务栏右侧的通知区域。如果没看到，点击时钟旁的箭头即可查看隐藏的图标。</value>
+  </data>
+  <data name="done_settings" xml:space="preserve">
+    <value>要打开设置，请点击图标并选择“打开 WritePilot…”。</value>
+  </data>
+  <data name="done_download" xml:space="preserve">
+    <value>模型仍在下载，通知区域的图标会显示下载进度。</value>
+  </data>
+  <data name="done_notDownloaded" xml:space="preserve">
+    <value>模型尚未下载，暂时没有输入建议。可以在“下载”步骤或设置中开始下载。</value>
+  </data>
+  <data name="finish" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="settingsSearch" xml:space="preserve">
+    <value>查找设置</value>
+  </data>
+  <data name="settingsSearchNone" xml:space="preserve">
+    <value>未找到结果</value>
+  </data>
+  <data name="settingsNav" xml:space="preserve">
+    <value>设置类别</value>
+  </data>
+  <data name="sec_general" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="sec_context" xml:space="preserve">
+    <value>上下文</value>
+  </data>
+  <data name="sec_personalization" xml:space="preserve">
+    <value>个性化</value>
+  </data>
+  <data name="sec_apps" xml:space="preserve">
+    <value>应用设置</value>
+  </data>
+  <data name="sec_shortcuts" xml:space="preserve">
+    <value>快捷键</value>
+  </data>
+  <data name="sec_diagnostics" xml:space="preserve">
+    <value>诊断</value>
+  </data>
+  <data name="on" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="off" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="gen_suggestions" xml:space="preserve">
+    <value>输入建议</value>
+  </data>
+  <data name="gen_length" xml:space="preserve">
+    <value>最大补全长度</value>
+  </data>
+  <data name="len_short" xml:space="preserve">
+    <value>短</value>
+  </data>
+  <data name="len_medium" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="len_long" xml:space="preserve">
+    <value>长</value>
+  </data>
+  <data name="gen_inside" xml:space="preserve">
+    <value>在已有文本中补全</value>
+  </data>
+  <data name="gen_inside_detail" xml:space="preserve">
+    <value>当同一行中光标后面还有文字时，也提供补全。</value>
+  </data>
+  <data name="gen_capture" xml:space="preserve">
+    <value>在截图中隐藏输入建议</value>
+  </data>
+  <data name="gen_capture_detail" xml:space="preserve">
+    <value>截图和屏幕录像中不会显示输入建议。</value>
+  </data>
+  <data name="gen_icon" xml:space="preserve">
+    <value>在输入框旁显示图标</value>
+  </data>
+  <data name="gen_icon_detail" xml:space="preserve">
+    <value>点击可打开当前应用的设置。按住 Alt 并点击可发送普通的 Tab 按键。</value>
+  </data>
+  <data name="gen_window" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="gen_language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="lang_system" xml:space="preserve">
+    <value>跟随 Windows</value>
+  </data>
+  <data name="lang_en" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="lang_ru" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="lang_zh" xml:space="preserve">
+    <value>中文（简体）</value>
+  </data>
+  <data name="gen_wizard" xml:space="preserve">
+    <value>首次使用向导</value>
+  </data>
+  <data name="gen_wizard_detail" xml:space="preserve">
+    <value>重新查看模型选择、屏幕上下文和试用步骤。</value>
+  </data>
+  <data name="gen_updates" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="upd_auto" xml:space="preserve">
+    <value>自动更新</value>
+  </data>
+  <data name="upd_auto_detail" xml:space="preserve">
+    <value>自动安装已下载的新版本，在你暂停输入时重启应用。WritePilot 始终会从 goldenllama.lol 检查并下载新版本；关闭后，新版本会等待你点击“立即更新”。设置和数据都会保留。</value>
+  </data>
+  <data name="upd_current_version" xml:space="preserve">
+    <value>当前版本</value>
+  </data>
+  <data name="upd_available_version" xml:space="preserve">
+    <value>可用版本</value>
+  </data>
+  <data name="upd_development" xml:space="preserve">
+    <value>开发版</value>
+  </data>
+  <data name="upd_development_detail" xml:space="preserve">
+    <value>正式发布的版本支持更新。</value>
+  </data>
+  <data name="upd_apply" xml:space="preserve">
+    <value>立即更新</value>
+  </data>
+  <data name="upd_check" xml:space="preserve">
+    <value>立即检查</value>
+  </data>
+  <data name="upd_idle" xml:space="preserve">
+    <value>尚未检查</value>
+  </data>
+  <data name="upd_checking" xml:space="preserve">
+    <value>正在检查…</value>
+  </data>
+  <data name="upd_latest" xml:space="preserve">
+    <value>已是最新版本</value>
+  </data>
+  <data name="upd_downloading" xml:space="preserve">
+    <value>正在下载 {v}</value>
+  </data>
+  <data name="upd_ready" xml:space="preserve">
+    <value>版本 {v} 已准备好安装。</value>
+  </data>
+  <data name="upd_applying" xml:space="preserve">
+    <value>正在重启以更新到 {v}…</value>
+  </data>
+  <data name="upd_error" xml:space="preserve">
+    <value>错误：{v}</value>
+  </data>
+  <data name="upd_installer" xml:space="preserve">
+    <value>打开下载页面</value>
+  </data>
+  <data name="upd_failed" xml:space="preserve">
+    <value>更新未能完成。你可以改为从下载页面获取 WritePilot。</value>
+  </data>
+  <data name="open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="ctx_screen" xml:space="preserve">
+    <value>屏幕上下文</value>
+  </data>
+  <data name="ctx_screen_detail" xml:space="preserve">
+    <value>读取输入框周围的文字，为输入建议和改写提供上下文。</value>
+  </data>
+  <data name="pers_instructions" xml:space="preserve">
+    <value>自定义 AI 指令</value>
+  </data>
+  <data name="pers_instructions_detail" xml:space="preserve">
+    <value>用几句话介绍自己。每次生成输入建议都会参考这段说明，过长的说明可能让建议偏离重点。</value>
+  </data>
+  <data name="apps_lead" xml:space="preserve">
+    <value>为单个程序（.exe）或网站设置选项。</value>
+  </data>
+  <data name="apps_add_label" xml:space="preserve">
+    <value>程序的 .exe 文件名或网站地址</value>
+  </data>
+  <data name="apps_add_placeholder" xml:space="preserve">
+    <value>winword.exe 或 mail.google.com</value>
+  </data>
+  <data name="apps_add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="apps_pick" xml:space="preserve">
+    <value>选择程序…</value>
+  </data>
+  <data name="apps_empty" xml:space="preserve">
+    <value>还没有为任何程序或网站设置单独的规则。</value>
+  </data>
+  <data name="apps_remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="rule_suggest" xml:space="preserve">
+    <value>输入建议</value>
+  </data>
+  <data name="rule_suggest_app" xml:space="preserve">
+    <value>关闭后，WritePilot 在此程序中保持空闲。</value>
+  </data>
+  <data name="rule_suggest_site" xml:space="preserve">
+    <value>关闭后，WritePilot 在此网站上保持空闲。</value>
+  </data>
+  <data name="rule_tab" xml:space="preserve">
+    <value>按 Tab 接受下一个词</value>
+  </data>
+  <data name="rule_tab_detail" xml:space="preserve">
+    <value>仍可按 Tab 上方的键接受整条建议。</value>
+  </data>
+  <data name="rule_editor" xml:space="preserve">
+    <value>在编辑器的 AI 聊天中显示建议</value>
+  </data>
+  <data name="rule_editor_detail" xml:space="preserve">
+    <value>适用于侧边栏中的聊天面板。</value>
+  </data>
+  <data name="rule_code" xml:space="preserve">
+    <value>在代码编辑器中补全</value>
+  </data>
+  <data name="rule_code_detail" xml:space="preserve">
+    <value>也在编写代码的主编辑区中提供补全。</value>
+  </data>
+  <data name="rule_instructions" xml:space="preserve">
+    <value>自定义指令</value>
+  </data>
+  <data name="rule_instructions_detail" xml:space="preserve">
+    <value>这些指令会附加在通用指令之后。</value>
+  </data>
+  <data name="act_accept_word" xml:space="preserve">
+    <value>补全下一个词</value>
+  </data>
+  <data name="act_accept_all" xml:space="preserve">
+    <value>接受整条补全建议</value>
+  </data>
+  <data name="act_dismiss" xml:space="preserve">
+    <value>忽略建议</value>
+  </data>
+  <data name="act_force" xml:space="preserve">
+    <value>手动触发补全</value>
+  </data>
+  <data name="act_force_detail" xml:space="preserve">
+    <value>适用于终端等不会自动显示建议的位置。</value>
+  </data>
+  <data name="act_toggle_app" xml:space="preserve">
+    <value>临时切换当前应用的补全状态</value>
+  </data>
+  <data name="act_toggle_app_detail" xml:space="preserve">
+    <value>持续几分钟。</value>
+  </data>
+  <data name="act_toggle_global" xml:space="preserve">
+    <value>切换所有应用的补全状态</value>
+  </data>
+  <data name="act_plain_tab" xml:space="preserve">
+    <value>忽略建议，发送普通 Tab 按键</value>
+  </data>
+  <data name="act_rewrite" xml:space="preserve">
+    <value>改写选中的文本</value>
+  </data>
+  <data name="sc_unassigned" xml:space="preserve">
+    <value>未设置</value>
+  </data>
+  <data name="sc_change" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="sc_clear" xml:space="preserve">
+    <value>取消分配</value>
+  </data>
+  <data name="sc_cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="sc_press" xml:space="preserve">
+    <value>请按下按键组合</value>
+  </data>
+  <data name="sc_esc_twice" xml:space="preserve">
+    <value>按两次 Esc 取消录制。单按一次 Esc 会被录制为按键。</value>
+  </data>
+  <data name="sc_taken" xml:space="preserve">
+    <value>此组合已用于</value>
+  </data>
+  <data name="sc_rw_win" xml:space="preserve">
+    <value>含 Win 键的组合由 Windows 保留。请选择含 Ctrl 或 Alt 的组合。</value>
+  </data>
+  <data name="sc_rw_no_modifier" xml:space="preserve">
+    <value>不带 Ctrl 或 Alt 时，此键用于输入或编辑文本。请选择含 Ctrl 或 Alt 的组合，或使用 F1–F12。</value>
+  </data>
+  <data name="sc_rw_system" xml:space="preserve">
+    <value>此组合由 Windows 保留。</value>
+  </data>
+  <data name="sc_rw_editing" xml:space="preserve">
+    <value>此组合在各应用中用于复制、粘贴、选择或撤销。</value>
+  </data>
+  <data name="sc_physical" xml:space="preserve">
+    <value>记录的是按键在键盘上的位置，切换布局后仍使用同一个键。</value>
+  </data>
+  <data name="sc_tab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="tab_enabled" xml:space="preserve">
+    <value>按 Tab 接受下一个词</value>
+  </data>
+  <data name="tab_enabled_detail" xml:space="preserve">
+    <value>关闭后，Tab 在任何应用中都不会接受建议中的词。仍可按 Tab 上方的键接受整条建议。</value>
+  </data>
+  <data name="sc_space" xml:space="preserve">
+    <value>补全单个词后添加空格</value>
+  </data>
+  <data name="sc_esc" xml:space="preserve">
+    <value>Esc 键</value>
+  </data>
+  <data name="esc_pause" xml:space="preserve">
+    <value>忽略建议，并在此输入框中暂停补全几秒钟</value>
+  </data>
+  <data name="esc_off_in_app" xml:space="preserve">
+    <value>忽略建议，并关闭当前应用的补全，直到切换应用</value>
+  </data>
+  <data name="esc_ignore" xml:space="preserve">
+    <value>由当前应用处理 Esc</value>
+  </data>
+  <data name="sec_labs" xml:space="preserve">
+    <value>实验室</value>
+  </data>
+  <data name="sec_statistics" xml:space="preserve">
+    <value>统计</value>
+  </data>
+  <data name="sec_rewrite" xml:space="preserve">
+    <value>改写</value>
+  </data>
+  <data name="ctx_clipboard" xml:space="preserve">
+    <value>使用剪贴板提供上下文</value>
+  </data>
+  <data name="ctx_clipboard_detail" xml:space="preserve">
+    <value>复制的文本会用于改进输入建议，只在内存中读取，不会保存。使用云模型改写时，剪贴板文本会随请求发送给该服务商。</value>
+  </data>
+  <data name="gen_autocorrect" xml:space="preserve">
+    <value>自动更正</value>
+  </data>
+  <data name="ac_fixes" xml:space="preserve">
+    <value>显示纠错建议</value>
+  </data>
+  <data name="ac_fixes_detail" xml:space="preserve">
+    <value>正在输入的词有拼写错误时，纠错建议会替代补全建议。按 Tab 即可应用。</value>
+  </data>
+  <data name="ac_hold" xml:space="preserve">
+    <value>疑似拼写错误时暂停补全</value>
+  </data>
+  <data name="ac_hold_detail" xml:space="preserve">
+    <value>更正该词后再显示下一条补全建议。</value>
+  </data>
+  <data name="ac_period" xml:space="preserve">
+    <value>连按两次空格输入句号</value>
+  </data>
+  <data name="ac_period_detail" xml:space="preserve">
+    <value>在词后快速连按两次空格，以句点和空格结束句子。</value>
+  </data>
+  <data name="gen_battery" xml:space="preserve">
+    <value>电池</value>
+  </data>
+  <data name="bat_on_demand" xml:space="preserve">
+    <value>仅在我请求时显示补全</value>
+  </data>
+  <data name="bat_on_demand_detail" xml:space="preserve">
+    <value>使用电池供电时，只有按下手动触发键才会显示输入建议。</value>
+  </data>
+  <data name="bat_lighter" xml:space="preserve">
+    <value>切换到更轻量的模型</value>
+  </data>
+  <data name="bat_lighter_detail" xml:space="preserve">
+    <value>使用电池供电时，使用已下载到此电脑的较小模型。</value>
+  </data>
+  <data name="bat_shorter" xml:space="preserve">
+    <value>提供较短的补全建议</value>
+  </data>
+  <data name="bat_shorter_detail" xml:space="preserve">
+    <value>使用电池供电时，补全长度缩短一档。</value>
+  </data>
+  <data name="pers_record" xml:space="preserve">
+    <value>记录输入内容用于个性化</value>
+  </data>
+  <data name="pers_record_detail" xml:space="preserve">
+    <value>你输入的文本会保存在此电脑上的加密数据库中，以便输入建议采用你惯用的词。</value>
+  </data>
+  <data name="pers_record_all" xml:space="preserve">
+    <value>即使未接受建议也记录文本</value>
+  </data>
+  <data name="pers_record_all_detail" xml:space="preserve">
+    <value>关闭后，只记录你接受过输入建议的文本。</value>
+  </data>
+  <data name="pers_strength" xml:space="preserve">
+    <value>用词个性化程度</value>
+  </data>
+  <data name="pers_strength_detail" xml:space="preserve">
+    <value>控制已记录的文字对建议用词的影响。可以先试试“中”。</value>
+  </data>
+  <data name="str_off" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="str_low" xml:space="preserve">
+    <value>低</value>
+  </data>
+  <data name="str_medium" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="str_strong" xml:space="preserve">
+    <value>高</value>
+  </data>
+  <data name="pers_never" xml:space="preserve">
+    <value>以下内容不会被记录：密码框中的内容、搜索词等短文本，以及文本中识别出的密码、API 密钥和其他凭据。</value>
+  </data>
+  <data name="pers_reset" xml:space="preserve">
+    <value>恢复示例</value>
+  </data>
+  <data name="pers_instructions_about" xml:space="preserve">
+    <value>关于你</value>
+  </data>
+  <data name="pers_data" xml:space="preserve">
+    <value>已有数据</value>
+  </data>
+  <data name="pers_saved" xml:space="preserve">
+    <value>已保存的文本</value>
+  </data>
+  <data name="pers_store_unavailable" xml:space="preserve">
+    <value>无法读取已保存的数据</value>
+  </data>
+  <data name="pers_store_failed" xml:space="preserve">
+    <value>数据存储不可用</value>
+  </data>
+  <data name="pers_store_fix" xml:space="preserve">
+    <value>在点击“全部删除…”并重新创建数据存储之前，应用会暂停记录和统计。</value>
+  </data>
+  <data name="pers_delete_all" xml:space="preserve">
+    <value>全部删除…</value>
+  </data>
+  <data name="pers_confirm" xml:space="preserve">
+    <value>删除所有已保存的文本？</value>
+  </data>
+  <data name="pers_confirm_detail" xml:space="preserve">
+    <value>根据这些文本生成的个人写作档案也会删除。此操作无法撤销。</value>
+  </data>
+  <data name="pers_delete_all_now" xml:space="preserve">
+    <value>全部删除</value>
+  </data>
+  <data name="pers_delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="pers_data_note" xml:space="preserve">
+    <value>关闭记录会保留已有数据。统计数据也会保留。</value>
+  </data>
+  <data name="rule_language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="rule_language_detail" xml:space="preserve">
+    <value>在此处写作时使用的语言。</value>
+  </data>
+  <data name="rule_language_none" xml:space="preserve">
+    <value>未设置</value>
+  </data>
+  <data name="rule_record" xml:space="preserve">
+    <value>记录此处的输入内容</value>
+  </data>
+  <data name="rule_record_detail" xml:space="preserve">
+    <value>关闭后，此处输入的内容不会用于个性化记录。</value>
+  </data>
+  <data name="rule_saved" xml:space="preserve">
+    <value>已保存的文本</value>
+  </data>
+  <data name="rule_font" xml:space="preserve">
+    <value>建议字体</value>
+  </data>
+  <data name="rule_font_detail" xml:space="preserve">
+    <value>可为未提供字体信息的输入框指定字体，也可在此处使用不同的字体显示建议。</value>
+  </data>
+  <data name="rule_font_field" xml:space="preserve">
+    <value>与输入框一致（默认）</value>
+  </data>
+  <data name="rule_compat" xml:space="preserve">
+    <value>改善与此应用的兼容性</value>
+  </data>
+  <data name="rule_compat_detail" xml:space="preserve">
+    <value>使用其他方式读取输入框并插入文本。如果输入建议无法使用，可以试试此选项，尤其是在 Electron 应用中。</value>
+  </data>
+  <data name="labs_lead" xml:space="preserve">
+    <value>在此试用实验性功能。可以在“快捷键”中设置调出列表的按键。</value>
+  </data>
+  <data name="labs_alt" xml:space="preserve">
+    <value>建议栏（备选词）</value>
+  </data>
+  <data name="labs_alt_detail" xml:space="preserve">
+    <value>建议栏显示在光标下方。可用项包括改写、出现纠错建议时原先输入的词、Tab 将接受的内容、其他词或更正，以及与该词相关的表情符号。按数字 1、2、3 或点击对应项即可选择。将建议栏拖到屏幕上的某处即可固定位置。</value>
+  </data>
+  <data name="labs_strip_place" xml:space="preserve">
+    <value>建议栏位置</value>
+  </data>
+  <data name="labs_strip_place_caret" xml:space="preserve">
+    <value>建议栏显示在光标下方。</value>
+  </data>
+  <data name="labs_strip_place_moved" xml:space="preserve">
+    <value>建议栏固定在你拖放的位置。如果该位置已不在任何屏幕上，建议栏将显示在光标下方。</value>
+  </data>
+  <data name="labs_strip_place_reset" xml:space="preserve">
+    <value>移回光标下方</value>
+  </data>
+  <data name="labs_show" xml:space="preserve">
+    <value>显示时机</value>
+  </data>
+  <data name="labs_alt_pause" xml:space="preserve">
+    <value>暂停输入片刻后</value>
+  </data>
+  <data name="labs_on_key" xml:space="preserve">
+    <value>仅在按下指定键时</value>
+  </data>
+  <data name="labs_syn" xml:space="preserve">
+    <value>近义词</value>
+  </data>
+  <data name="labs_syn_detail" xml:space="preserve">
+    <value>选中一个词或短语后，下方会显示近义词。按数字即可替换选中的内容。</value>
+  </data>
+  <data name="labs_syn_pause" xml:space="preserve">
+    <value>选中的内容保持片刻后</value>
+  </data>
+  <data name="labs_delay" xml:space="preserve">
+    <value>延迟</value>
+  </data>
+  <data name="labs_delay_detail" xml:space="preserve">
+    <value>选中的内容保持多久后显示近义词。</value>
+  </data>
+  <data name="labs_keys_note" xml:space="preserve">
+    <value>选择暂停后显示时，按指定键仍可立即打开列表。</value>
+  </data>
+  <data name="labs_lists" xml:space="preserve">
+    <value>两个列表的通用设置</value>
+  </data>
+  <data name="labs_digits" xml:space="preserve">
+    <value>按数字选择</value>
+  </data>
+  <data name="labs_digits_detail" xml:space="preserve">
+    <value>列表显示时，按主键盘上的数字键或数字小键盘上的数字键（需开启 Num Lock）即可选择。关闭此选项后，列表不显示编号，数字键照常输入。</value>
+  </data>
+  <data name="act_labs_alt" xml:space="preserve">
+    <value>显示备选词</value>
+  </data>
+  <data name="act_labs_syn" xml:space="preserve">
+    <value>显示近义词</value>
+  </data>
+  <data name="st_period" xml:space="preserve">
+    <value>时间范围</value>
+  </data>
+  <data name="st_week" xml:space="preserve">
+    <value>7 天</value>
+  </data>
+  <data name="st_month" xml:space="preserve">
+    <value>30 天</value>
+  </data>
+  <data name="st_year" xml:space="preserve">
+    <value>一年</value>
+  </data>
+  <data name="st_completed" xml:space="preserve">
+    <value>补全词数</value>
+  </data>
+  <data name="st_rewritten" xml:space="preserve">
+    <value>改写词数</value>
+  </data>
+  <data name="st_by_day" xml:space="preserve">
+    <value>按天</value>
+  </data>
+  <data name="st_day" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="st_by_place" xml:space="preserve">
+    <value>按应用和网站</value>
+  </data>
+  <data name="st_place" xml:space="preserve">
+    <value>应用或网站</value>
+  </data>
+  <data name="st_empty" xml:space="preserve">
+    <value>此时段尚无记录。</value>
+  </data>
+  <data name="st_note" xml:space="preserve">
+    <value>补全词数统计已接受建议中的词。改写词数统计已替换原文的改写结果中的词。仅保存数量，不保存文本。</value>
+  </data>
+  <data name="rw_lead" xml:space="preserve">
+    <value>按 {key} 可改写选中的文本。可以在“快捷键”中更改按键。改写功能已启用，可在此选择模型。</value>
+  </data>
+  <data name="rw_lead_unassigned" xml:space="preserve">
+    <value>尚未设置改写快捷键。请在“快捷键”中分配按键，并在此选择改写使用的模型。</value>
+  </data>
+  <data name="rw_model" xml:space="preserve">
+    <value>改写模型</value>
+  </data>
+  <data name="rw_profile" xml:space="preserve">
+    <value>在 Rewrite 中使用你的写作档案</value>
+  </data>
+  <data name="rw_profile_detail" xml:space="preserve">
+    <value>你记录的文字会与草稿一并提供；有了它们，Rewrite 更常让草稿几乎保持原样。</value>
+  </data>
+  <data name="rw_now_local" xml:space="preserve">
+    <value>当前使用本地模型改写。</value>
+  </data>
+  <data name="rw_now_cloud" xml:space="preserve">
+    <value>当前使用以下云模型改写：</value>
+  </data>
+  <data name="rw_local" xml:space="preserve">
+    <value>本地模型，与输入建议使用同一模型</value>
+  </data>
+  <data name="rw_cloud" xml:space="preserve">
+    <value>云模型</value>
+  </data>
+  <data name="rw_cloud_title" xml:space="preserve">
+    <value>云模型</value>
+  </data>
+  <data name="rw_provider" xml:space="preserve">
+    <value>服务商</value>
+  </data>
+  <data name="rw_model_id" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="rw_model_id_detail" xml:space="preserve">
+    <value>填写服务商提供的模型 ID。</value>
+  </data>
+  <data name="rw_key" xml:space="preserve">
+    <value>API 密钥文件</value>
+  </data>
+  <data name="rw_key_detail" xml:space="preserve">
+    <value>密钥保留在该文件中。WritePilot 只保存文件路径，每次请求时才读取密钥。</value>
+  </data>
+  <data name="rw_key_placeholder" xml:space="preserve">
+    <value>D:\keys\provider.txt</value>
+  </data>
+  <data name="rw_key_pick" xml:space="preserve">
+    <value>选择…</value>
+  </data>
+  <data name="rw_key_ends" xml:space="preserve">
+    <value>密钥末尾字符</value>
+  </data>
+  <data name="rw_address" xml:space="preserve">
+    <value>自定义地址</value>
+  </data>
+  <data name="rw_address_detail" xml:space="preserve">
+    <value>留空以使用服务商的默认地址。</value>
+  </data>
+  <data name="rw_sends" xml:space="preserve">
+    <value>发送给服务商的内容</value>
+  </data>
+  <data name="rw_sends_detail" xml:space="preserve">
+    <value>使用云模型时，Rewrite 会把选中的文本、指令、屏幕上下文发送给所选服务商；启用“在 Rewrite 中使用你的写作档案”时还会发送个人写作档案，启用“使用剪贴板提供上下文”时还会发送剪贴板文本。</value>
+  </data>
+  <data name="rw_use" xml:space="preserve">
+    <value>使用此模型</value>
+  </data>
+  <data name="rule_saved_delete" xml:space="preserve">
+    <value>删除文本</value>
+  </data>
+  <data name="labs_enabled" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="rw_change_note" xml:space="preserve">
+    <value>更换服务商或地址后，改写将切回本地模型，直到你再次选择使用云模型。</value>
+  </data>
+  <data name="rw_local_note" xml:space="preserve">
+    <value>输入建议、备选词和近义词始终使用本地模型。</value>
+  </data>
+  <data name="dg_firstrun" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="dg_log" xml:space="preserve">
+    <value>应用日志</value>
+  </data>
+  <data name="dg_log_detail" xml:space="preserve">
+    <value>查看启动记录、错误和组件状态。可在此阅读日志，也可以打开所在文件夹查看完整文件。</value>
+  </data>
+  <data name="dg_open_log" xml:space="preserve">
+    <value>打开日志</value>
+  </data>
+  <data name="dg_close_log" xml:space="preserve">
+    <value>关闭日志</value>
+  </data>
+  <data name="dg_refresh_log" xml:space="preserve">
+    <value>刷新日志</value>
+  </data>
+  <data name="dg_log_contents" xml:space="preserve">
+    <value>应用日志内容</value>
+  </data>
+  <data name="dg_log_truncated" xml:space="preserve">
+    <value>仅显示日志末尾的 128 KiB。更早的记录可在完整文件中查看。</value>
+  </data>
+  <data name="dg_log_empty" xml:space="preserve">
+    <value>日志为空。</value>
+  </data>
+  <data name="dg_open_log_folder" xml:space="preserve">
+    <value>打开日志文件夹</value>
+  </data>
+  <data name="dg_reporting" xml:space="preserve">
+    <value>技术诊断</value>
+  </data>
+  <data name="dg_send_diagnostics" xml:space="preserve">
+    <value>发送技术诊断数据</value>
+  </data>
+  <data name="dg_send_diagnostics_detail" xml:space="preserve">
+    <value>版本、错误和组件状态会发送到 goldenllama.lol，并保留 14 天。不会发送输入的文本、剪贴板内容或屏幕截图。</value>
+  </data>
+  <data name="dg_report_status" xml:space="preserve">
+    <value>发送状态</value>
+  </data>
+  <data name="dg_report_last" xml:space="preserve">
+    <value>上次发送</value>
+  </data>
+  <data name="dg_report_unknown" xml:space="preserve">
+    <value>状态暂不可用</value>
+  </data>
+  <data name="dg_report_disabled" xml:space="preserve">
+    <value>已关闭</value>
+  </data>
+  <data name="dg_report_retry" xml:space="preserve">
+    <value>发送失败，将重试</value>
+  </data>
+  <data name="dg_report_pending" xml:space="preserve">
+    <value>等待发送</value>
+  </data>
+  <data name="dg_report_paused" xml:space="preserve">
+    <value>已暂停，等待你的选择</value>
+  </data>
+  <data name="dg_send_unconfirmed" xml:space="preserve">
+    <value>设置文件已损坏并被替换，因此无法得知你是否同意发送技术诊断信息。在你选择“发送”或“不发送”之前，不会发送任何内容。</value>
+  </data>
+  <data name="dg_send_choose_on" xml:space="preserve">
+    <value>发送</value>
+  </data>
+  <data name="dg_send_choose_off" xml:space="preserve">
+    <value>不发送</value>
+  </data>
+  <data name="dg_stage" xml:space="preserve">
+    <value>阶段</value>
+  </data>
+  <data name="dg_model" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="dg_accel" xml:space="preserve">
+    <value>运行设备</value>
+  </data>
+  <data name="dg_keeps" xml:space="preserve">
+    <value>能否跟上输入速度</value>
+  </data>
+  <data name="yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="no" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="dg_not_measured" xml:space="preserve">
+    <value>尚未测量</value>
+  </data>
+  <data name="dg_measure" xml:space="preserve">
+    <value>首词延迟（第 95 百分位）</value>
+  </data>
+  <data name="dg_target" xml:space="preserve">
+    <value>目标</value>
+  </data>
+  <data name="dg_pipeline" xml:space="preserve">
+    <value>输入建议状态</value>
+  </data>
+  <data name="dg_off" xml:space="preserve">
+    <value>输入建议不可用</value>
+  </data>
+  <data name="dg_no_model" xml:space="preserve">
+    <value>模型尚未加载。</value>
+  </data>
+  <data name="dg_not_started" xml:space="preserve">
+    <value>输入建议处理循环尚未启动。</value>
+  </data>
+  <data name="dg_config" xml:space="preserve">
+    <value>无法启动引擎。</value>
+  </data>
+  <data name="dg_engine" xml:space="preserve">
+    <value>引擎</value>
+  </data>
+  <data name="eng_starting" xml:space="preserve">
+    <value>正在启动</value>
+  </data>
+  <data name="eng_ready" xml:space="preserve">
+    <value>运行中</value>
+  </data>
+  <data name="eng_restarting" xml:space="preserve">
+    <value>正在重启</value>
+  </data>
+  <data name="eng_stopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="eng_unavailable" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="dg_hook" xml:space="preserve">
+    <value>键盘钩子</value>
+  </data>
+  <data name="dg_input_withheld" xml:space="preserve">
+    <value>建议草稿尚未移除，已暂停向该输入框写入内容</value>
+  </data>
+  <data name="hook_installed" xml:space="preserve">
+    <value>运行中</value>
+  </data>
+  <data name="hook_reinstalled" xml:space="preserve">
+    <value>已重新安装</value>
+  </data>
+  <data name="hook_unavailable" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="hook_stopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="dg_app" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="dg_site" xml:space="preserve">
+    <value>网站</value>
+  </data>
+  <data name="dg_level" xml:space="preserve">
+    <value>输入框读取方式</value>
+  </data>
+  <data name="level_uia" xml:space="preserve">
+    <value>UI Automation</value>
+  </data>
+  <data name="level_msaa" xml:space="preserve">
+    <value>MSAA</value>
+  </data>
+  <data name="level_gui_thread_info" xml:space="preserve">
+    <value>GetGUIThreadInfo，仅获取光标位置</value>
+  </data>
+  <data name="level_none" xml:space="preserve">
+    <value>无法读取</value>
+  </data>
+  <data name="dg_caret" xml:space="preserve">
+    <value>光标位置</value>
+  </data>
+  <data name="caret_known" xml:space="preserve">
+    <value>已知</value>
+  </data>
+  <data name="caret_unknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="dg_last" xml:space="preserve">
+    <value>上次输入建议</value>
+  </data>
+  <data name="dg_none_yet" xml:space="preserve">
+    <value>暂无</value>
+  </data>
+  <data name="dg_ago" xml:space="preserve">
+    <value>前</value>
+  </data>
+  <data name="dg_in" xml:space="preserve">
+    <value>耗时</value>
+  </data>
+  <data name="dg_silence" xml:space="preserve">
+    <value>未显示输入建议的原因</value>
+  </data>
+  <data name="dg_silence_on" xml:space="preserve">
+    <value>无，输入建议已启用</value>
+  </data>
+  <data name="dg_silence_unknown" xml:space="preserve">
+    <value>尚未读取输入框</value>
+  </data>
+  <data name="dg_input_failed" xml:space="preserve">
+    <value>输入失败</value>
+  </data>
+  <data name="dg_access" xml:space="preserve">
+    <value>辅助功能</value>
+  </data>
+  <data name="dg_access_off" xml:space="preserve">
+    <value>以下应用已关闭辅助功能：</value>
+  </data>
+  <data name="dg_access_editor" xml:space="preserve">
+    <value>以下编辑器未提供文本：</value>
+  </data>
+  <data name="dg_access_how_editor" xml:space="preserve">
+    <value>在 VS Code、Cursor 或 Windsurf 中打开设置，将“Editor: Accessibility Support”（editor.accessibilitySupport）设为“on”，然后回到编辑器重新输入。</value>
+  </data>
+  <data name="dg_access_how_chromium" xml:space="preserve">
+    <value>WritePilot 无法为此应用启用辅助功能。在 Chrome、Edge 或其他 Chromium 浏览器中打开 chrome://accessibility（Edge 中为 edge://accessibility），启用“Native accessibility API support”和“Web accessibility”；也可以使用 --force-renderer-accessibility 参数启动应用。</value>
+  </data>
+  <data name="dg_store" xml:space="preserve">
+    <value>个性化数据</value>
+  </data>
+  <data name="store_ready" xml:space="preserve">
+    <value>就绪</value>
+  </data>
+  <data name="store_unavailable" xml:space="preserve">
+    <value>无法读取</value>
+  </data>
+  <data name="store_failed" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="dg_screen_problem" xml:space="preserve">
+    <value>未能识别屏幕文字</value>
+  </data>
+  <data name="dg_reason" xml:space="preserve">
+    <value>原因</value>
+  </data>
+  <data name="seconds" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>分钟</value>
+  </data>
+  <data name="rw_actions" xml:space="preserve">
+    <value>快捷操作</value>
+  </data>
+  <data name="rw_improve" xml:space="preserve">
+    <value>润色</value>
+  </data>
+  <data name="rw_fix" xml:space="preserve">
+    <value>纠错</value>
+  </data>
+  <data name="rw_tone" xml:space="preserve">
+    <value>风格</value>
+  </data>
+  <data name="rw_translate" xml:space="preserve">
+    <value>翻译</value>
+  </data>
+  <data name="rw_edit_ai" xml:space="preserve">
+    <value>用 AI 编辑</value>
+  </data>
+  <data name="rw_action_key" xml:space="preserve">
+    <value>键</value>
+  </data>
+  <data name="rw_next_action" xml:space="preserve">
+    <value>下一个操作</value>
+  </data>
+  <data name="rw_back_to_actions" xml:space="preserve">
+    <value>返回操作</value>
+  </data>
+  <data name="rw_ai_prompt" xml:space="preserve">
+    <value>告诉 AI 如何改写选中的文本，例如：用程序员的口吻来写。</value>
+  </data>
+  <data name="rw_ai_hint" xml:space="preserve">
+    <value>按 Enter 改写并替换选中的文本，按 Shift+Enter 换行。</value>
+  </data>
+  <data name="rw_ai_working" xml:space="preserve">
+    <value>正在改写并应用…</value>
+  </data>
+  <data name="translation_russian" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="translation_english" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="rw_shorter" xml:space="preserve">
+    <value>精简</value>
+  </data>
+  <data name="rw_longer" xml:space="preserve">
+    <value>扩写</value>
+  </data>
+  <data name="tone_friendly" xml:space="preserve">
+    <value>友好</value>
+  </data>
+  <data name="tone_neutral" xml:space="preserve">
+    <value>中性</value>
+  </data>
+  <data name="tone_professional" xml:space="preserve">
+    <value>专业</value>
+  </data>
+  <data name="tone_natural" xml:space="preserve">
+    <value>自然</value>
+  </data>
+  <data name="tone_concise" xml:space="preserve">
+    <value>简洁</value>
+  </data>
+  <data name="tone_kind" xml:space="preserve">
+    <value>温和</value>
+  </data>
+  <data name="tone_casual" xml:space="preserve">
+    <value>随意</value>
+  </data>
+  <data name="rw_writing" xml:space="preserve">
+    <value>正在生成改写结果</value>
+  </data>
+  <data name="rw_instruction" xml:space="preserve">
+    <value>输入指令，例如：语气更礼貌</value>
+  </data>
+  <data name="rw_instruction_label" xml:space="preserve">
+    <value>你的指令</value>
+  </data>
+  <data name="rw_replace" xml:space="preserve">
+    <value>替换</value>
+  </data>
+  <data name="rw_close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="rw_apply" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="rw_copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="rw_copied" xml:space="preserve">
+    <value>已复制</value>
+  </data>
+  <data name="rw_copy_failed" xml:space="preserve">
+    <value>剪贴板正被占用，请重试。</value>
+  </data>
+  <data name="rw_dictionary_add" xml:space="preserve">
+    <value>添加到拼写词典</value>
+  </data>
+  <data name="rw_dictionary_remove" xml:space="preserve">
+    <value>从拼写词典中移除</value>
+  </data>
+  <data name="rw_dictionary_scope" xml:space="preserve">
+    <value>保存在本机，对所有应用生效</value>
+  </data>
+  <data name="rw_dictionary_language" xml:space="preserve">
+    <value>词语语言</value>
+  </data>
+  <data name="rw_dictionary_all_languages" xml:space="preserve">
+    <value>所有语言</value>
+  </data>
+  <data name="rw_dictionary_unknown_language" xml:space="preserve">
+    <value>未知语言</value>
+  </data>
+  <data name="rw_dictionary_guessed" xml:space="preserve">
+    <value>这是推测的语言，你可以更改。</value>
+  </data>
+  <data name="rw_dictionary_error" xml:space="preserve">
+    <value>无法保存词典，请重试。</value>
+  </data>
+  <data name="rw_dictionary_changed" xml:space="preserve">
+    <value>改写结果更改了拼写词典中的词，因此未显示或应用。请重试，或选择“用 AI 编辑”。</value>
+  </data>
+  <data name="rw_kept" xml:space="preserve">
+    <value>改写结果保留在这里，可以复制。</value>
+  </data>
+  <data name="rf_field_changed" xml:space="preserve">
+    <value>输入框中的文本已更改，本次未替换。</value>
+  </data>
+  <data name="rf_multiline" xml:space="preserve">
+    <value>无法在此输入框中验证多行替换的结果，本次未替换。</value>
+  </data>
+  <data name="rf_field_unavailable" xml:space="preserve">
+    <value>输入框已不可用，本次未替换文本。</value>
+  </data>
+  <data name="rf_unsupported" xml:space="preserve">
+    <value>此输入框不支持安全替换。</value>
+  </data>
+  <data name="rf_input_failed" xml:space="preserve">
+    <value>无法向输入框写入内容，本次未替换文本。</value>
+  </data>
+  <data name="rf_partial" xml:space="preserve">
+    <value>只有部分改写结果写入了输入框，请检查其中的文本。</value>
+  </data>
+  <data name="rf_in_clipboard" xml:space="preserve">
+    <value>未能确认替换是否成功。改写结果已复制到剪贴板。请检查输入框，如果尚未替换，请按 Ctrl+V 粘贴。</value>
+  </data>
+  <data name="rw_failed" xml:space="preserve">
+    <value>未收到改写结果。</value>
+  </data>
+  <data name="rw_empty" xml:space="preserve">
+    <value>模型返回了空的改写结果。</value>
+  </data>
+  <data name="Emoji_title" xml:space="preserve">
+    <value>表情符号</value>
+  </data>
+  <data name="Emoji_enabled" xml:space="preserve">
+    <value>启用表情符号建议</value>
+  </data>
+  <data name="Emoji_trigger" xml:space="preserve">
+    <value>输入英文冒号“:”打开表情符号列表。继续输入可筛选建议，选中表情符号即可插入。</value>
+  </data>
+  <data name="Emoji_customization" xml:space="preserve">
+    <value>自定义表情符号</value>
+  </data>
+  <data name="Emoji_skinTone" xml:space="preserve">
+    <value>首选肤色</value>
+  </data>
+  <data name="Emoji_skinToneDetail" xml:space="preserve">
+    <value>适用于支持肤色修饰符的表情符号。</value>
+  </data>
+  <data name="Emoji_neutral" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="Emoji_light" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="Emoji_mediumLight" xml:space="preserve">
+    <value>中等偏浅</value>
+  </data>
+  <data name="Emoji_medium" xml:space="preserve">
+    <value>中等</value>
+  </data>
+  <data name="Emoji_mediumDark" xml:space="preserve">
+    <value>中等偏深</value>
+  </data>
+  <data name="Emoji_dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="Emoji_includeNeutral" xml:space="preserve">
+    <value>包含默认肤色</value>
+  </data>
+  <data name="Emoji_includeNeutralDetail" xml:space="preserve">
+    <value>除首选肤色外，同时显示默认肤色的表情符号。</value>
+  </data>
+  <data name="Emoji_gender" xml:space="preserve">
+    <value>首选性别</value>
+  </data>
+  <data name="Emoji_genderDetail" xml:space="preserve">
+    <value>适用于有不同性别版本的人物表情符号，例如消防员、医护人员和艺术家。</value>
+  </data>
+  <data name="Emoji_female" xml:space="preserve">
+    <value>女</value>
+  </data>
+  <data name="Emoji_male" xml:space="preserve">
+    <value>男</value>
+  </data>
+  <data name="System_title" xml:space="preserve">
+    <value>Windows 集成</value>
+  </data>
+  <data name="System_on" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="System_off" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="System_checking" xml:space="preserve">
+    <value>正在检查…</value>
+  </data>
+  <data name="System_unknown" xml:space="preserve">
+    <value>无法读取 Windows 设置。请刷新后重试。</value>
+  </data>
+  <data name="System_refresh" xml:space="preserve">
+    <value>刷新状态</value>
+  </data>
+  <data name="System_launchOther" xml:space="preserve">
+    <value>已为另一个 WritePilot 副本设置自动启动：</value>
+  </data>
+  <data name="System_launch" xml:space="preserve">
+    <value>登录时启动</value>
+  </data>
+  <data name="System_launchDetail" xml:space="preserve">
+    <value>登录 Windows 时启动当前这份 WritePilot。此处显示 Windows 中的实际设置。</value>
+  </data>
+  <data name="System_tray" xml:space="preserve">
+    <value>显示通知区域图标</value>
+  </data>
+  <data name="System_trayDetail" xml:space="preserve">
+    <value>在通知区域显示 WritePilot。隐藏图标后，可再次启动 WritePilot 打开设置。</value>
+  </data>
+  <data name="System_folder" xml:space="preserve">
+    <value>模型文件</value>
+  </data>
+  <data name="System_folderDetail" xml:space="preserve">
+    <value>打开存放已下载本地模型的文件夹。</value>
+  </data>
+  <data name="System_openFolder" xml:space="preserve">
+    <value>打开模型文件夹</value>
+  </data>
+  <data name="System_typing" xml:space="preserve">
+    <value>Windows 文本建议</value>
+  </data>
+  <data name="System_typingOn" xml:space="preserve">
+    <value>已启用 Windows 实体键盘文本建议。可关闭它，以免与 WritePilot 的建议重叠。</value>
+  </data>
+  <data name="System_typingOff" xml:space="preserve">
+    <value>已关闭 Windows 实体键盘文本建议。</value>
+  </data>
+  <data name="System_typingUnknown" xml:space="preserve">
+    <value>无法读取 Windows 文本建议的状态。请在 Windows 设置中查看。</value>
+  </data>
+  <data name="System_typingDetail" xml:space="preserve">
+    <value>此项仅控制 Windows 文本建议。应用自身的建议可在各应用中设置。</value>
+  </data>
+  <data name="System_typingTurnOff" xml:space="preserve">
+    <value>关闭 Windows 文本建议</value>
+  </data>
+  <data name="System_typingOpen" xml:space="preserve">
+    <value>打开输入设置</value>
+  </data>
+  <data name="System_setup" xml:space="preserve">
+    <value>设置状态</value>
+  </data>
+  <data name="System_model" xml:space="preserve">
+    <value>本地模型</value>
+  </data>
+  <data name="System_modelReady" xml:space="preserve">
+    <value>已就绪</value>
+  </data>
+  <data name="System_modelWaiting" xml:space="preserve">
+    <value>尚未就绪</value>
+  </data>
+  <data name="System_modelWaitingDetail" xml:space="preserve">
+    <value>加载本地模型后才能显示建议。请查看上方的下载进度和模型状态。</value>
+  </data>
+  <data name="System_access" xml:space="preserve">
+    <value>访问文本输入框</value>
+  </data>
+  <data name="System_accessDetail" xml:space="preserve">
+    <value>WritePilot 通过 Windows UI 自动化读取支持的可编辑输入框。可用性取决于输入框类型。密码输入框和以管理员身份运行的应用除外。</value>
+  </data>
+  <data name="System_clipboard" xml:space="preserve">
+    <value>使用剪贴板作为上下文</value>
+  </data>
+  <data name="System_clipboardDetail" xml:space="preserve">
+    <value>可选。使用剪贴板文本为本地补全建议提供上下文。文本保留在内存中。如需使用此来源，请启用此项。</value>
+  </data>
+  <data name="Apps_search" xml:space="preserve">
+    <value>搜索应用和网站</value>
+  </data>
+  <data name="Apps_searchPlaceholder" xml:space="preserve">
+    <value>程序名称或域名</value>
+  </data>
+  <data name="Apps_noMatches" xml:space="preserve">
+    <value>未找到匹配的应用或网站。</value>
+  </data>
+  <data name="Apps_default" xml:space="preserve">
+    <value>使用默认设置</value>
+  </data>
+  <data name="Apps_enableDefault" xml:space="preserve">
+    <value>默认启用补全</value>
+  </data>
+  <data name="Apps_enableDefaultDetail" xml:space="preserve">
+    <value>此设置适用于没有单独规则的应用和网站。关闭后，只有在下方明确启用的项目才会显示补全建议。</value>
+  </data>
+  <data name="Apps_inheritance" xml:space="preserve">
+    <value>“使用默认设置”沿用全局设置。如果应用或网站任一方设为关闭，补全就会关闭。受保护的来源始终不可用。</value>
+  </data>
+  <data name="Apps_custom" xml:space="preserve">
+    <value>自定义设置</value>
+  </data>
+  <data name="Apps_builtins" xml:space="preserve">
+    <value>内置设置</value>
+  </data>
+  <data name="Apps_customize" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="Apps_reset" xml:space="preserve">
+    <value>重置自定义设置</value>
+  </data>
+  <data name="Apps_resetDetail" xml:space="preserve">
+    <value>移除自定义设置后，将恢复内置设置。</value>
+  </data>
+  <data name="Apps_terminal" xml:space="preserve">
+    <value>只有在识别到 AI 智能体的提示输入框时，才会自动显示建议。</value>
+  </data>
+  <data name="Apps_code_editor" xml:space="preserve">
+    <value>启用此编辑器前，补全建议保持关闭。代码区域可单独设置。</value>
+  </data>
+  <data name="Apps_password_manager" xml:space="preserve">
+    <value>密码管理器属于受保护的来源，WritePilot 不会读取其中的输入框。</value>
+  </data>
+  <data name="Apps_remote_desktop" xml:space="preserve">
+    <value>不支持远程桌面和虚拟机。WritePilot 不会读取其中的输入框。</value>
+  </data>
+  <data name="Apps_protected" xml:space="preserve">
+    <value>受保护</value>
+  </data>
+  <data name="Apps_builtinBadge" xml:space="preserve">
+    <value>内置</value>
+  </data>
+  <data name="Apps_customBadge" xml:space="preserve">
+    <value>已自定义</value>
+  </data>
+  <data name="Apps_icon" xml:space="preserve">
+    <value>应用图标</value>
+  </data>
+  <data name="ModelHint_gemma-4-e2b" xml:space="preserve">
+    <value>体积小、速度快，支持多种语言。</value>
+  </data>
+  <data name="ModelHint_gemma-4-e4b" xml:space="preserve">
+    <value>写作质量优于 E2B，所需内存约为 E2B 的 1.5 倍，支持多种语言。</value>
+  </data>
+  <data name="ModelHint_gemma-4-26b-a4b" xml:space="preserve">
+    <value>混合专家模型，约 15 GB，适合显存至少为 16 GB 的显卡。</value>
+  </data>
+  <data name="ModelHint_qwen3-1_7b" xml:space="preserve">
+    <value>小巧快速，支持 119 种语言。</value>
+  </data>
+  <data name="ModelHint_qwen3-4b" xml:space="preserve">
+    <value>写作质量优于 1.7B，响应稍慢，支持 119 种语言。</value>
+  </data>
+  <data name="ModelHint_qwen3-8b" xml:space="preserve">
+    <value>列表中最大的常规 Qwen 模型，适合性能较强的显卡，支持 119 种语言。</value>
+  </data>
+  <data name="ModelHint_qwen3-30b-a3b" xml:space="preserve">
+    <value>混合专家模型，约 19 GB，在同等规模的模型中速度较快，内存需求较高。</value>
+  </data>
+  <data name="ModelHint_gemma-3-1b" xml:space="preserve">
+    <value>轻量模型，适合没有独立显卡的电脑。</value>
+  </data>
+  <data name="ModelHint_gemma-3-4b" xml:space="preserve">
+    <value>中等规模，支持多种语言。</value>
+  </data>
+  <data name="ModelHint_qwen3-0_6b" xml:space="preserve">
+    <value>体积很小，速度很快，生成的文本较简单，支持 119 种语言。</value>
+  </data>
+  <data name="ModelHint_qwen3-0_6b-base" xml:space="preserve">
+    <value>体积很小，速度很快，生成的文本较简单，支持 119 种语言。</value>
+  </data>
+  <data name="ModelHint_qwen3-1_7b-base" xml:space="preserve">
+    <value>小巧快速，支持 119 种语言。</value>
+  </data>
+  <data name="ModelHint_qwen3-4b-base" xml:space="preserve">
+    <value>写作质量优于 1.7B，响应稍慢，支持 119 种语言。</value>
+  </data>
+  <data name="ModelHint_qwen3-8b-base" xml:space="preserve">
+    <value>适合性能较强的显卡，支持 119 种语言。</value>
+  </data>
+  <data name="ModelHint_qwen3-30b-a3b-base" xml:space="preserve">
+    <value>混合专家模型，约 15 GB，在同等规模的模型中速度较快，内存需求较高。</value>
+  </data>
+  <data name="ModelHint_gemma-3-270m" xml:space="preserve">
+    <value>列表中最小的模型，响应几乎即时，生成的文本较简单。</value>
+  </data>
+  <data name="ModelHint_gemma-3-1b-pt" xml:space="preserve">
+    <value>轻量模型，适合没有独立显卡的电脑。</value>
+  </data>
+  <data name="ModelHint_gemma-3-4b-pt" xml:space="preserve">
+    <value>中等规模，支持多种语言。</value>
+  </data>
+  <data name="ModelHint_smollm3-3b-base" xml:space="preserve">
+    <value>中等规模，支持英语、法语、西班牙语、德语、意大利语和葡萄牙语。</value>
+  </data>
+  <data name="ModelHint_ministral-3-3b-base" xml:space="preserve">
+    <value>Mistral AI 的中等规模模型。</value>
+  </data>
+  <data name="ModelHint_phi-4-mini" xml:space="preserve">
+    <value>微软的中等规模模型。</value>
+  </data>
+  <data name="ModelHint_gemma-4-e2b-base" xml:space="preserve">
+    <value>轻量模型，支持多种语言。公开的模型权重文件。</value>
+  </data>
+  <data name="ModelHint_gemma-4-e4b-base" xml:space="preserve">
+    <value>写作质量优于 E2B，需要更多内存，支持多种语言。公开的模型权重文件。</value>
+  </data>
+  <data name="ModelHint_gemma-4-26b-a4b-base" xml:space="preserve">
+    <value>混合专家模型，约 17 GB，适合大显存显卡。公开的模型权重文件。</value>
+  </data>
+  <data name="General_enabledByDefault" xml:space="preserve">
+    <value>默认启用补全</value>
+  </data>
+  <data name="General_enabledByDefaultDetail" xml:space="preserve">
+    <value>可在应用设置中为个别应用和网站单独更改此设置。</value>
+  </data>
+  <data name="Context_improvePositioning" xml:space="preserve">
+    <value>改善建议的显示位置</value>
+  </data>
+  <data name="Context_improvePositioningDetail" xml:space="preserve">
+    <value>读取当前文本行的像素，使建议与正文对齐。此项与屏幕上下文分开设置，不会保存图像。</value>
+  </data>
+  <data name="Fmt_GB" xml:space="preserve">
+    <value>GB</value>
+  </data>
+  <data name="Fmt_MB" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="Fmt_receivedOf" xml:space="preserve">
+    <value>{got} / {total}</value>
+  </data>
+  <data name="Fmt_percent" xml:space="preserve">
+    <value>{p}%</value>
+  </data>
+  <data name="Fmt_lessThanMinute" xml:space="preserve">
+    <value>不到 1 分钟</value>
+  </data>
+  <data name="Fmt_aboutMinutes_one" xml:space="preserve">
+    <value>约 {m} 分钟</value>
+  </data>
+  <data name="Fmt_aboutMinutes_many" xml:space="preserve">
+    <value>约 {m} 分钟</value>
+  </data>
+  <data name="Fmt_aboutHours_one" xml:space="preserve">
+    <value>约 {h} 小时</value>
+  </data>
+  <data name="Fmt_aboutHours_many" xml:space="preserve">
+    <value>约 {h} 小时</value>
+  </data>
+  <data name="Fmt_remainingSentence" xml:space="preserve">
+    <value>剩余 {r}</value>
+  </data>
+  <data name="Shell_mainGone" xml:space="preserve">
+    <value>WritePilot 已退出。此窗口将关闭。</value>
+  </data>
+  <data name="sc_assign" xml:space="preserve">
+    <value>设置快捷键</value>
+  </data>
+  <data name="sc_save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="System_launchReplace" xml:space="preserve">
+    <value>改用此副本</value>
+  </data>
+  <data name="sec_home" xml:space="preserve">
+    <value>主页</value>
+  </data>
+  <data name="modelPick" xml:space="preserve">
+    <value>用于生成建议的模型。</value>
+  </data>
+  <data name="secRecommended" xml:space="preserve">
+    <value>推荐</value>
+  </data>
+  <data name="secOther" xml:space="preserve">
+    <value>其他模型</value>
+  </data>
+  <data name="secCustom" xml:space="preserve">
+    <value>自定义模型</value>
+  </data>
+  <data name="warnShare" xml:space="preserve">
+    <value>此模型会占用这台电脑很大一部分内存（{0}）。</value>
+  </data>
+  <data name="warnMemory" xml:space="preserve">
+    <value>这台电脑的内存可能不足以运行此模型。</value>
+  </data>
+  <data name="warnDisk" xml:space="preserve">
+    <value>磁盘可用空间可能不足以存放此模型。</value>
+  </data>
+  <data name="rule_saved_confirm" xml:space="preserve">
+    <value>要删除 {0} 中保存的文字吗？此操作无法撤消。</value>
+  </data>
+  <data name="home_all_set" xml:space="preserve">
+    <value>一切就绪！</value>
+  </data>
+  <data name="home_all_set_detail" xml:space="preserve">
+    <value>WritePilot 已设置完毕，可以使用了。你可以关闭此窗口，或继续进行其他设置。</value>
+  </data>
+  <data name="home_todo" xml:space="preserve">
+    <value>即将完成</value>
+  </data>
+  <data name="home_todo_detail" xml:space="preserve">
+    <value>完成下方带有按钮的步骤后，WritePilot 即可使用。</value>
+  </data>
+  <data name="home_model_detail" xml:space="preserve">
+    <value>在这台电脑上生成建议的语言模型。</value>
+  </data>
+  <data name="home_engine_detail" xml:space="preserve">
+    <value>在单独的进程中运行模型，并在你键入时作出响应。</value>
+  </data>
+  <data name="home_typing_detail" xml:space="preserve">
+    <value>关闭它们，避免同一位置出现两条建议。</value>
+  </data>
+  <data name="home_enable" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="home_turn_off" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+</root>

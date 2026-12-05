@@ -1,0 +1,8 @@
+{
+  "args": {
+    "toSource": false,
+    "expectedSessionId": 17,
+    "expectedRevision": 2
+  },
+  "err": "the Rewrite selection or action changed; focus was not moved"
+}

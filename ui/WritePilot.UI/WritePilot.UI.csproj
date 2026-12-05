@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The windows a person opens: WinUI 3, unpackaged (no MSIX), self-contained .NET and Windows App SDK. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <RootNamespace>WritePilot.UI</RootNamespace>
+    <AssemblyName>WritePilot.UI</AssemblyName>
+    <!-- The file description (AssemblyTitle) is what the taskbar shows for the window process's windows. -->
+    <AssemblyTitle>WritePilot</AssemblyTitle>
+    <Product>WritePilot</Product>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x64</Platforms>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <SelfContained>true</SelfContained>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.2.251219" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WritePilot.UI.Core\WritePilot.UI.Core.csproj" />
+  </ItemGroup>
+  <!-- The product icon: icon.ico for the window (AppWindow.SetIcon: taskbar, Alt+Tab); the 256-px mark for the title bar
+       and the General header, which XAML decodes to the drawn size at the window's scale. -->
+  <ItemGroup>
+    <Content Include="..\..\app\icons\icon.ico" Link="Assets\icon.ico" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Assets\writepilot-mark-256.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- Section icons: Fluent Color and own drawings in their style, colour and -mono pairs, MIT licence beside them. -->
+  <ItemGroup>
+    <Content Include="Assets\Sections\**" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- Release trimming: the WinRT interop and the WinUI/Windows SDK projections stay whole. Trimmed, the
+       first Frame.Navigate(Type) of the settings window crashed the process in coreclr (0xc0000005). -->
+  <ItemGroup Condition="'$(PublishTrimmed)' == 'true'">
+    <TrimmerRootAssembly Include="WinRT.Runtime" />
+    <TrimmerRootAssembly Include="Microsoft.Windows.SDK.NET" />
+    <TrimmerRootAssembly Include="Microsoft.WinUI" />
+  </ItemGroup>
+</Project>

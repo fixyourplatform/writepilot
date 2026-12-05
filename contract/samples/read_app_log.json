@@ -1,0 +1,7 @@
+{
+  "args": {},
+  "ok": {
+    "text": "{\"event\":\"start\",\"version\":\"0.4.1\"}\n{\"event\":\"ui_connected\",\"pid\":4242}\n",
+    "truncated": false
+  }
+}

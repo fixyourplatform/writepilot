@@ -1,0 +1,1807 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="step_intro" xml:space="preserve">
+    <value>What it is</value>
+  </data>
+  <data name="step_model" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="step_download" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="step_screen" xml:space="preserve">
+    <value>Screen context</value>
+  </data>
+  <data name="step_try" xml:space="preserve">
+    <value>Try it</value>
+  </data>
+  <data name="step_done" xml:space="preserve">
+    <value>Done</value>
+  </data>
+  <data name="nav_steps" xml:space="preserve">
+    <value>Setup steps</value>
+  </data>
+  <data name="back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="next" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="downloadTitle" xml:space="preserve">
+    <value>Downloading the model</value>
+  </data>
+  <data name="noModelYet" xml:space="preserve">
+    <value>There are no suggestions until the model is downloaded.</value>
+  </data>
+  <data name="computer" xml:space="preserve">
+    <value>This computer</value>
+  </data>
+  <data name="processor" xml:space="preserve">
+    <value>Processor</value>
+  </data>
+  <data name="memory" xml:space="preserve">
+    <value>Memory</value>
+  </data>
+  <data name="videoCard" xml:space="preserve">
+    <value>Video card</value>
+  </data>
+  <data name="power" xml:space="preserve">
+    <value>Power</value>
+  </data>
+  <data name="battery" xml:space="preserve">
+    <value>On battery</value>
+  </data>
+  <data name="videoMemory" xml:space="preserve">
+    <value>video memory</value>
+  </data>
+  <data name="noCard" xml:space="preserve">
+    <value>No discrete video card</value>
+  </data>
+  <data name="stage_hardware" xml:space="preserve">
+    <value>Detecting this computer</value>
+  </data>
+  <data name="stage_libraries" xml:space="preserve">
+    <value>Checking the libraries</value>
+  </data>
+  <data name="stage_choice" xml:space="preserve">
+    <value>Choosing a model</value>
+  </data>
+  <data name="stage_download" xml:space="preserve">
+    <value>Downloading the model</value>
+  </data>
+  <data name="stage_speed_probe" xml:space="preserve">
+    <value>Measuring how fast the model answers here</value>
+  </data>
+  <data name="stage_not_downloaded" xml:space="preserve">
+    <value>The model is not downloaded</value>
+  </data>
+  <data name="stage_ready" xml:space="preserve">
+    <value>The model is ready</value>
+  </data>
+  <data name="stage_error" xml:space="preserve">
+    <value>The model is not loaded</value>
+  </data>
+  <data name="stage_cancelled" xml:space="preserve">
+    <value>The download is stopped</value>
+  </data>
+  <data name="librariesDownload" xml:space="preserve">
+    <value>Libraries for the video card</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>Downloading</value>
+  </data>
+  <data name="unpacking" xml:space="preserve">
+    <value>Unpacking</value>
+  </data>
+  <data name="retrying" xml:space="preserve">
+    <value>Connection lost, trying again</value>
+  </data>
+  <data name="nextLighter" xml:space="preserve">
+    <value>A lighter model is downloaded next.</value>
+  </data>
+  <data name="stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="resume" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="retry" xml:space="preserve">
+    <value>Try again</value>
+  </data>
+  <data name="loadFailed" xml:space="preserve">
+    <value>The window could not get its data from WritePilot.</value>
+  </data>
+  <data name="problem" xml:space="preserve">
+    <value>Problem</value>
+  </data>
+  <data name="userChoiceProblem" xml:space="preserve">
+    <value>Your choice is not used</value>
+  </data>
+  <data name="colModel" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="colSize" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="colHere" xml:space="preserve">
+    <value>On this computer</value>
+  </data>
+  <data name="hintBase" xml:space="preserve">
+    <value>Base model: continues your text most naturally; Rewrite needs an instruct model.</value>
+  </data>
+  <data name="hintInstruct" xml:space="preserve">
+    <value>Instruct model: suggests and also does Rewrite.</value>
+  </data>
+  <data name="st_downloading" xml:space="preserve">
+    <value>Downloading</value>
+  </data>
+  <data name="st_onDisk" xml:space="preserve">
+    <value>Downloaded</value>
+  </data>
+  <data name="st_keepsUp" xml:space="preserve">
+    <value>Keeps up with typing</value>
+  </data>
+  <data name="st_slow" xml:space="preserve">
+    <value>Does not keep up with typing</value>
+  </data>
+  <data name="st_noFit" xml:space="preserve">
+    <value>Does not fit the memory</value>
+  </data>
+  <data name="st_inUse" xml:space="preserve">
+    <value>Chosen for this computer</value>
+  </data>
+  <data name="st_chosen" xml:space="preserve">
+    <value>Your choice</value>
+  </data>
+  <data name="recTitle" xml:space="preserve">
+    <value>Recommended for this computer</value>
+  </data>
+  <data name="recDownload" xml:space="preserve">
+    <value>Download the model</value>
+  </data>
+  <data name="recLine" xml:space="preserve">
+    <value>Recommended for this computer:</value>
+  </data>
+  <data name="recTakeDownload" xml:space="preserve">
+    <value>Download the recommended model</value>
+  </data>
+  <data name="recTakeSelect" xml:space="preserve">
+    <value>Use the recommended model</value>
+  </data>
+  <data name="recWarnSlow" xml:space="preserve">
+    <value>The chosen model does not keep up with typing on this computer; the recommended model below suits it better.</value>
+  </data>
+  <data name="recWarnFit" xml:space="preserve">
+    <value>The chosen model does not fit the memory of this computer; the recommended model below suits it better.</value>
+  </data>
+  <data name="yourChoice" xml:space="preserve">
+    <value>Your choice</value>
+  </data>
+  <data name="allModels" xml:space="preserve">
+    <value>Choose another model</value>
+  </data>
+  <data name="hideModels" xml:space="preserve">
+    <value>Hide the list of models</value>
+  </data>
+  <data name="notDownloadedLead" xml:space="preserve">
+    <value>Suggestions start once the model is downloaded.</value>
+  </data>
+  <data name="diskTitle" xml:space="preserve">
+    <value>A model that fits the free disk space</value>
+  </data>
+  <data name="setupDownloadTitle" xml:space="preserve">
+    <value>Model download</value>
+  </data>
+  <data name="yourChoiceTitle" xml:space="preserve">
+    <value>Your choice</value>
+  </data>
+  <data name="st_notOnDisk" xml:space="preserve">
+    <value>Not downloaded</value>
+  </data>
+  <data name="chosenWaits" xml:space="preserve">
+    <value>The chosen model is not downloaded yet; suggestions go on</value>
+  </data>
+  <data name="chosenWaitsNone" xml:space="preserve">
+    <value>The chosen model is not downloaded yet: no suggestions.</value>
+  </data>
+  <data name="setupDownloadText" xml:space="preserve">
+    <value>Download the model: without it WritePilot does not complete text.</value>
+  </data>
+  <data name="diskShort" xml:space="preserve">
+    <value>Not enough free disk space for</value>
+  </data>
+  <data name="diskNeed" xml:space="preserve">
+    <value>needed</value>
+  </data>
+  <data name="diskFree" xml:space="preserve">
+    <value>free</value>
+  </data>
+  <data name="diskTaken" xml:space="preserve">
+    <value>A smaller model was taken:</value>
+  </data>
+  <data name="diskNone" xml:space="preserve">
+    <value>No model of the list fits the disk, nothing is downloaded. Free some space and start the download again.</value>
+  </data>
+  <data name="diskUser" xml:space="preserve">
+    <value>The download does not start: free some space or choose a smaller model.</value>
+  </data>
+  <data name="offerTitle" xml:space="preserve">
+    <value>A better model for this computer</value>
+  </data>
+  <data name="offerText" xml:space="preserve">
+    <value>Now recommended for this computer:</value>
+  </data>
+  <data name="offerNow" xml:space="preserve">
+    <value>In use now:</value>
+  </data>
+  <data name="offerLater" xml:space="preserve">
+    <value>Not now</value>
+  </data>
+  <data name="ownFile" xml:space="preserve">
+    <value>Own .gguf file…</value>
+  </data>
+  <data name="findModel" xml:space="preserve">
+    <value>Find a model</value>
+  </data>
+  <data name="nothingFound" xml:space="preserve">
+    <value>No model with this name</value>
+  </data>
+  <data name="ms" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="perSecond" xml:space="preserve">
+    <value>/s</value>
+  </data>
+  <data name="accelerator_Cuda" xml:space="preserve">
+    <value>video card (CUDA)</value>
+  </data>
+  <data name="accelerator_Vulkan" xml:space="preserve">
+    <value>video card (Vulkan)</value>
+  </data>
+  <data name="accelerator_Cpu" xml:space="preserve">
+    <value>processor</value>
+  </data>
+  <data name="introTitle" xml:space="preserve">
+    <value>What WritePilot does</value>
+  </data>
+  <data name="introLead" xml:space="preserve">
+    <value>WritePilot continues your sentence while you type in any Windows application and rewrites the text you select.</value>
+  </data>
+  <data name="keysTitle" xml:space="preserve">
+    <value>Keys</value>
+  </data>
+  <data name="key_word" xml:space="preserve">
+    <value>Take the next word of the suggestion</value>
+  </data>
+  <data name="key_whole" xml:space="preserve">
+    <value>Take the whole suggestion</value>
+  </data>
+  <data name="key_rewrite" xml:space="preserve">
+    <value>Rewrite the selected text</value>
+  </data>
+  <data name="keyAboveTab" xml:space="preserve">
+    <value>`</value>
+  </data>
+  <data name="localTitle" xml:space="preserve">
+    <value>On this computer</value>
+  </data>
+  <data name="local_model" xml:space="preserve">
+    <value>The model runs on this computer. The text you type stays here, no cloud and no account.</value>
+  </data>
+  <data name="local_once" xml:space="preserve">
+    <value>The model is downloaded once; after that everything works without the internet.</value>
+  </data>
+  <data name="modelTitle" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="modelLead" xml:space="preserve">
+    <value>WritePilot picked a model for this computer by its memory and the speed of typing here. You can choose another one.</value>
+  </data>
+  <data name="changeModel" xml:space="preserve">
+    <value>Change the model</value>
+  </data>
+  <data name="nextWhileDownloading" xml:space="preserve">
+    <value>You can go on: the download continues in the background.</value>
+  </data>
+  <data name="screenTitle" xml:space="preserve">
+    <value>Screen context</value>
+  </data>
+  <data name="screenLead" xml:space="preserve">
+    <value>WritePilot can take a short look at the text around the field you type in: a chat, an email, a document. The suggestions and Rewrite then fit it better.</value>
+  </data>
+  <data name="screen_local" xml:space="preserve">
+    <value>The text is recognized on this computer by Windows.</value>
+  </data>
+  <data name="screen_kept" xml:space="preserve">
+    <value>The snapshots are not saved and not sent anywhere.</value>
+  </data>
+  <data name="screen_passwords" xml:space="preserve">
+    <value>Windows of password managers never get into a snapshot.</value>
+  </data>
+  <data name="screen_later" xml:space="preserve">
+    <value>You can turn it off later in the settings.</value>
+  </data>
+  <data name="screenOn" xml:space="preserve">
+    <value>Turn on</value>
+  </data>
+  <data name="screenSkip" xml:space="preserve">
+    <value>Skip</value>
+  </data>
+  <data name="screenIsOn" xml:space="preserve">
+    <value>Screen context is on.</value>
+  </data>
+  <data name="screenIsOff" xml:space="preserve">
+    <value>Screen context is off.</value>
+  </data>
+  <data name="tryTitle" xml:space="preserve">
+    <value>Try it</value>
+  </data>
+  <data name="tryLead" xml:space="preserve">
+    <value>Type the beginning of a sentence in the field and wait for a suggestion.</value>
+  </data>
+  <data name="tryPlaceholder" xml:space="preserve">
+    <value>Start typing here</value>
+  </data>
+  <data name="tryWaiting" xml:space="preserve">
+    <value>Suggestions appear here once the model is downloaded.</value>
+  </data>
+  <data name="winTitle" xml:space="preserve">
+    <value>Text suggestions of Windows</value>
+  </data>
+  <data name="winOn" xml:space="preserve">
+    <value>Windows shows its own text suggestions while you type on the keyboard. Turn them off so the two suggestions do not fight over the same place.</value>
+  </data>
+  <data name="winTurnOff" xml:space="preserve">
+    <value>Turn off the suggestions of Windows</value>
+  </data>
+  <data name="winIsOff" xml:space="preserve">
+    <value>Turned off.</value>
+  </data>
+  <data name="doneTitle" xml:space="preserve">
+    <value>Done</value>
+  </data>
+  <data name="doneLead" xml:space="preserve">
+    <value>WritePilot works in the background.</value>
+  </data>
+  <data name="done_icon" xml:space="preserve">
+    <value>The WritePilot icon is in the notification area at the right end of the taskbar. If you do not see it, it is in the hidden part: click the arrow next to the clock.</value>
+  </data>
+  <data name="done_settings" xml:space="preserve">
+    <value>To open the settings, click the icon and choose “Open WritePilot…”.</value>
+  </data>
+  <data name="done_download" xml:space="preserve">
+    <value>The model is still downloading; the icon shows how far it is.</value>
+  </data>
+  <data name="done_notDownloaded" xml:space="preserve">
+    <value>The model is not downloaded, so there are no suggestions yet: the step «Download» and the settings have the button.</value>
+  </data>
+  <data name="finish" xml:space="preserve">
+    <value>Done</value>
+  </data>
+  <data name="settingsSearch" xml:space="preserve">
+    <value>Find a setting</value>
+  </data>
+  <data name="settingsSearchNone" xml:space="preserve">
+    <value>No results found</value>
+  </data>
+  <data name="settingsNav" xml:space="preserve">
+    <value>Sections</value>
+  </data>
+  <data name="sec_general" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="sec_context" xml:space="preserve">
+    <value>Context</value>
+  </data>
+  <data name="sec_personalization" xml:space="preserve">
+    <value>Personalization</value>
+  </data>
+  <data name="sec_apps" xml:space="preserve">
+    <value>App Settings</value>
+  </data>
+  <data name="sec_shortcuts" xml:space="preserve">
+    <value>Shortcuts</value>
+  </data>
+  <data name="sec_diagnostics" xml:space="preserve">
+    <value>Diagnostics</value>
+  </data>
+  <data name="on" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="gen_suggestions" xml:space="preserve">
+    <value>Suggestions</value>
+  </data>
+  <data name="gen_length" xml:space="preserve">
+    <value>Maximum Completion Length</value>
+  </data>
+  <data name="len_short" xml:space="preserve">
+    <value>Short</value>
+  </data>
+  <data name="len_medium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="len_long" xml:space="preserve">
+    <value>Long</value>
+  </data>
+  <data name="gen_inside" xml:space="preserve">
+    <value>Complete inside existing text</value>
+  </data>
+  <data name="gen_inside_detail" xml:space="preserve">
+    <value>When there is text after the cursor in the same line.</value>
+  </data>
+  <data name="gen_capture" xml:space="preserve">
+    <value>Hide suggestions from screenshots</value>
+  </data>
+  <data name="gen_capture_detail" xml:space="preserve">
+    <value>Suggestions will not appear in screenshots and screen recordings.</value>
+  </data>
+  <data name="gen_icon" xml:space="preserve">
+    <value>Show the icon next to the text field</value>
+  </data>
+  <data name="gen_icon_detail" xml:space="preserve">
+    <value>Click it for this app's settings; Alt+click types a plain Tab.</value>
+  </data>
+  <data name="gen_window" xml:space="preserve">
+    <value>Window</value>
+  </data>
+  <data name="gen_language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="lang_system" xml:space="preserve">
+    <value>As in Windows</value>
+  </data>
+  <data name="lang_en" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="lang_ru" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="lang_zh" xml:space="preserve">
+    <value>中文（简体）</value>
+  </data>
+  <data name="gen_wizard" xml:space="preserve">
+    <value>First-run wizard</value>
+  </data>
+  <data name="gen_wizard_detail" xml:space="preserve">
+    <value>The steps of the first start: the model, the screen context, trying it.</value>
+  </data>
+  <data name="gen_updates" xml:space="preserve">
+    <value>Updates</value>
+  </data>
+  <data name="upd_auto" xml:space="preserve">
+    <value>Update automatically</value>
+  </data>
+  <data name="upd_auto_detail" xml:space="preserve">
+    <value>Installs a downloaded new version by itself, restarting when you are not typing. WritePilot always checks goldenllama.lol and downloads new versions; with this off, they wait for «Update now». Settings and data stay.</value>
+  </data>
+  <data name="upd_current_version" xml:space="preserve">
+    <value>Current version</value>
+  </data>
+  <data name="upd_available_version" xml:space="preserve">
+    <value>Available version</value>
+  </data>
+  <data name="upd_development" xml:space="preserve">
+    <value>Development build</value>
+  </data>
+  <data name="upd_development_detail" xml:space="preserve">
+    <value>Updates are available in release builds.</value>
+  </data>
+  <data name="upd_apply" xml:space="preserve">
+    <value>Update now</value>
+  </data>
+  <data name="upd_check" xml:space="preserve">
+    <value>Check now</value>
+  </data>
+  <data name="upd_idle" xml:space="preserve">
+    <value>Not checked yet</value>
+  </data>
+  <data name="upd_checking" xml:space="preserve">
+    <value>Checking…</value>
+  </data>
+  <data name="upd_latest" xml:space="preserve">
+    <value>This is the latest version</value>
+  </data>
+  <data name="upd_downloading" xml:space="preserve">
+    <value>Downloading {v}</value>
+  </data>
+  <data name="upd_ready" xml:space="preserve">
+    <value>Version {v} is ready to install.</value>
+  </data>
+  <data name="upd_applying" xml:space="preserve">
+    <value>Restarting to update to {v}…</value>
+  </data>
+  <data name="upd_error" xml:space="preserve">
+    <value>Error: {v}</value>
+  </data>
+  <data name="upd_installer" xml:space="preserve">
+    <value>Open the download page</value>
+  </data>
+  <data name="upd_failed" xml:space="preserve">
+    <value>The update did not go through. You can download WritePilot from its page instead.</value>
+  </data>
+  <data name="open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="ctx_screen" xml:space="preserve">
+    <value>Screen context</value>
+  </data>
+  <data name="ctx_screen_detail" xml:space="preserve">
+    <value>A short look at the text around the field you type in, for the suggestions and Rewrite.</value>
+  </data>
+  <data name="pers_instructions" xml:space="preserve">
+    <value>Custom AI Instructions</value>
+  </data>
+  <data name="pers_instructions_detail" xml:space="preserve">
+    <value>A short note about you, it goes into every suggestion. A few sentences are enough: too much text dilutes the focus.</value>
+  </data>
+  <data name="apps_lead" xml:space="preserve">
+    <value>Settings of one program (.exe) or one site.</value>
+  </data>
+  <data name="apps_add_label" xml:space="preserve">
+    <value>Program .exe or site address</value>
+  </data>
+  <data name="apps_add_placeholder" xml:space="preserve">
+    <value>winword.exe or mail.google.com</value>
+  </data>
+  <data name="apps_add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="apps_pick" xml:space="preserve">
+    <value>Choose a program…</value>
+  </data>
+  <data name="apps_empty" xml:space="preserve">
+    <value>No program or site has settings of its own yet.</value>
+  </data>
+  <data name="apps_remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="rule_suggest" xml:space="preserve">
+    <value>Suggestions</value>
+  </data>
+  <data name="rule_suggest_app" xml:space="preserve">
+    <value>When off, WritePilot stays idle in this program.</value>
+  </data>
+  <data name="rule_suggest_site" xml:space="preserve">
+    <value>When off, WritePilot stays idle on this site.</value>
+  </data>
+  <data name="rule_tab" xml:space="preserve">
+    <value>Accept words with Tab</value>
+  </data>
+  <data name="rule_tab_detail" xml:space="preserve">
+    <value>The key above Tab still takes the whole suggestion.</value>
+  </data>
+  <data name="rule_editor" xml:space="preserve">
+    <value>Suggestions in the AI chats of the editor</value>
+  </data>
+  <data name="rule_editor_detail" xml:space="preserve">
+    <value>In the side chat panels.</value>
+  </data>
+  <data name="rule_code" xml:space="preserve">
+    <value>Complete in Code Editors</value>
+  </data>
+  <data name="rule_code_detail" xml:space="preserve">
+    <value>Also in the main area with the code.</value>
+  </data>
+  <data name="rule_instructions" xml:space="preserve">
+    <value>Custom Instructions</value>
+  </data>
+  <data name="rule_instructions_detail" xml:space="preserve">
+    <value>Added after the general instructions.</value>
+  </data>
+  <data name="act_accept_word" xml:space="preserve">
+    <value>Complete the next word</value>
+  </data>
+  <data name="act_accept_all" xml:space="preserve">
+    <value>Accept the full completion</value>
+  </data>
+  <data name="act_dismiss" xml:space="preserve">
+    <value>Dismiss suggestion</value>
+  </data>
+  <data name="act_force" xml:space="preserve">
+    <value>Force-activate completions</value>
+  </data>
+  <data name="act_force_detail" xml:space="preserve">
+    <value>In terminals and other places where suggestions do not appear by themselves.</value>
+  </data>
+  <data name="act_toggle_app" xml:space="preserve">
+    <value>Temporarily toggle completions in the current app</value>
+  </data>
+  <data name="act_toggle_app_detail" xml:space="preserve">
+    <value>For a few minutes.</value>
+  </data>
+  <data name="act_toggle_global" xml:space="preserve">
+    <value>Toggle completions globally</value>
+  </data>
+  <data name="act_plain_tab" xml:space="preserve">
+    <value>Ordinary Tab past the suggestion</value>
+  </data>
+  <data name="act_rewrite" xml:space="preserve">
+    <value>Rewrite the selected text</value>
+  </data>
+  <data name="sc_unassigned" xml:space="preserve">
+    <value>Not assigned</value>
+  </data>
+  <data name="sc_change" xml:space="preserve">
+    <value>Change</value>
+  </data>
+  <data name="sc_clear" xml:space="preserve">
+    <value>Unassign</value>
+  </data>
+  <data name="sc_cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="sc_press" xml:space="preserve">
+    <value>Press the keys</value>
+  </data>
+  <data name="sc_esc_twice" xml:space="preserve">
+    <value>Esc twice cancels. A single Esc is recorded as the key.</value>
+  </data>
+  <data name="sc_taken" xml:space="preserve">
+    <value>This combination is already used for</value>
+  </data>
+  <data name="sc_rw_win" xml:space="preserve">
+    <value>Windows keeps combinations with Win: choose one with Ctrl or Alt.</value>
+  </data>
+  <data name="sc_rw_no_modifier" xml:space="preserve">
+    <value>Without Ctrl or Alt this key types or edits text. Choose a combination with Ctrl or Alt, or F1–F12.</value>
+  </data>
+  <data name="sc_rw_system" xml:space="preserve">
+    <value>Windows keeps this combination for itself.</value>
+  </data>
+  <data name="sc_rw_editing" xml:space="preserve">
+    <value>This combination copies, pastes, selects or undoes in every application.</value>
+  </data>
+  <data name="sc_physical" xml:space="preserve">
+    <value>A key is recorded by its place on the keyboard: it stays the same in every layout.</value>
+  </data>
+  <data name="sc_tab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="tab_enabled" xml:space="preserve">
+    <value>Accept words with Tab</value>
+  </data>
+  <data name="tab_enabled_detail" xml:space="preserve">
+    <value>When off, Tab takes no words anywhere; the key above Tab still takes the whole suggestion.</value>
+  </data>
+  <data name="sc_space" xml:space="preserve">
+    <value>Include trailing space after single-word completions</value>
+  </data>
+  <data name="sc_esc" xml:space="preserve">
+    <value>Esc key</value>
+  </data>
+  <data name="esc_pause" xml:space="preserve">
+    <value>Dismiss the suggestion and pause completions in this field for a few seconds</value>
+  </data>
+  <data name="esc_off_in_app" xml:space="preserve">
+    <value>Dismiss the suggestion and turn completions off in the current app until you switch apps</value>
+  </data>
+  <data name="esc_ignore" xml:space="preserve">
+    <value>Leave Esc to the application</value>
+  </data>
+  <data name="sec_labs" xml:space="preserve">
+    <value>Labs</value>
+  </data>
+  <data name="sec_statistics" xml:space="preserve">
+    <value>Statistics</value>
+  </data>
+  <data name="sec_rewrite" xml:space="preserve">
+    <value>Rewrite</value>
+  </data>
+  <data name="ctx_clipboard" xml:space="preserve">
+    <value>Use clipboard for context</value>
+  </data>
+  <data name="ctx_clipboard_detail" xml:space="preserve">
+    <value>What you copied helps the suggestions. It is read in memory only and never saved; with the cloud model of Rewrite it goes to that provider with the request.</value>
+  </data>
+  <data name="gen_autocorrect" xml:space="preserve">
+    <value>Autocorrect</value>
+  </data>
+  <data name="ac_fixes" xml:space="preserve">
+    <value>Show suggested fixes</value>
+  </data>
+  <data name="ac_fixes_detail" xml:space="preserve">
+    <value>A typo in the word you are typing gets its fix in place of the suggestion; Tab applies it.</value>
+  </data>
+  <data name="ac_hold" xml:space="preserve">
+    <value>Don't show completions when typo suspected</value>
+  </data>
+  <data name="ac_hold_detail" xml:space="preserve">
+    <value>The next suggestion waits until the word is fixed.</value>
+  </data>
+  <data name="ac_period" xml:space="preserve">
+    <value>Add period with double-space</value>
+  </data>
+  <data name="ac_period_detail" xml:space="preserve">
+    <value>Two quick spaces after a word end the sentence: a period and a space.</value>
+  </data>
+  <data name="gen_battery" xml:space="preserve">
+    <value>Battery</value>
+  </data>
+  <data name="bat_on_demand" xml:space="preserve">
+    <value>Show completions only when I ask</value>
+  </data>
+  <data name="bat_on_demand_detail" xml:space="preserve">
+    <value>On battery, suggestions appear only by the force key.</value>
+  </data>
+  <data name="bat_lighter" xml:space="preserve">
+    <value>Switch to a lighter model</value>
+  </data>
+  <data name="bat_lighter_detail" xml:space="preserve">
+    <value>On battery, a smaller model already on this computer is used.</value>
+  </data>
+  <data name="bat_shorter" xml:space="preserve">
+    <value>Suggest shorter completions</value>
+  </data>
+  <data name="bat_shorter_detail" xml:space="preserve">
+    <value>On battery, the completion length is one step shorter.</value>
+  </data>
+  <data name="pers_record" xml:space="preserve">
+    <value>Record your writing for personalization</value>
+  </data>
+  <data name="pers_record_detail" xml:space="preserve">
+    <value>What you type is kept in an encrypted database on this computer, and suggestions pick up your words.</value>
+  </data>
+  <data name="pers_record_all" xml:space="preserve">
+    <value>Record text even when you accept no suggestion</value>
+  </data>
+  <data name="pers_record_all_detail" xml:space="preserve">
+    <value>When off, only texts in which you accepted a suggestion are recorded.</value>
+  </data>
+  <data name="pers_strength" xml:space="preserve">
+    <value>Personalize word choice</value>
+  </data>
+  <data name="pers_strength_detail" xml:space="preserve">
+    <value>How much your recorded writing shapes the suggestions. Medium is a good starting point.</value>
+  </data>
+  <data name="str_off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="str_low" xml:space="preserve">
+    <value>Low</value>
+  </data>
+  <data name="str_medium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="str_strong" xml:space="preserve">
+    <value>Strong</value>
+  </data>
+  <data name="pers_never" xml:space="preserve">
+    <value>Never recorded: password fields, short texts such as searches, and passwords, API keys and other credentials found in the text.</value>
+  </data>
+  <data name="pers_reset" xml:space="preserve">
+    <value>Reset to Default</value>
+  </data>
+  <data name="pers_instructions_about" xml:space="preserve">
+    <value>About you</value>
+  </data>
+  <data name="pers_data" xml:space="preserve">
+    <value>Existing data</value>
+  </data>
+  <data name="pers_saved" xml:space="preserve">
+    <value>Saved texts</value>
+  </data>
+  <data name="pers_store_unavailable" xml:space="preserve">
+    <value>The saved data cannot be read</value>
+  </data>
+  <data name="pers_store_failed" xml:space="preserve">
+    <value>The saved data does not work</value>
+  </data>
+  <data name="pers_store_fix" xml:space="preserve">
+    <value>Nothing is recorded and Statistics do not count until “Delete All…” makes the data anew.</value>
+  </data>
+  <data name="pers_delete_all" xml:space="preserve">
+    <value>Delete All…</value>
+  </data>
+  <data name="pers_confirm" xml:space="preserve">
+    <value>Delete all saved texts?</value>
+  </data>
+  <data name="pers_confirm_detail" xml:space="preserve">
+    <value>The profile built from them goes too. This cannot be undone.</value>
+  </data>
+  <data name="pers_delete_all_now" xml:space="preserve">
+    <value>Delete all</value>
+  </data>
+  <data name="pers_delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="pers_data_note" xml:space="preserve">
+    <value>Turning recording off deletes nothing. Statistics are kept.</value>
+  </data>
+  <data name="rule_language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="rule_language_detail" xml:space="preserve">
+    <value>The language you write in here.</value>
+  </data>
+  <data name="rule_language_none" xml:space="preserve">
+    <value>Not set</value>
+  </data>
+  <data name="rule_record" xml:space="preserve">
+    <value>Record writing here</value>
+  </data>
+  <data name="rule_record_detail" xml:space="preserve">
+    <value>When off, nothing typed here is recorded for personalization.</value>
+  </data>
+  <data name="rule_saved" xml:space="preserve">
+    <value>Saved texts</value>
+  </data>
+  <data name="rule_font" xml:space="preserve">
+    <value>Suggestion font</value>
+  </data>
+  <data name="rule_font_detail" xml:space="preserve">
+    <value>For fields that do not tell their font, or to draw suggestions in another one here.</value>
+  </data>
+  <data name="rule_font_field" xml:space="preserve">
+    <value>As the field (default)</value>
+  </data>
+  <data name="rule_compat" xml:space="preserve">
+    <value>Improve Compatibility With This App</value>
+  </data>
+  <data name="rule_compat_detail" xml:space="preserve">
+    <value>Other ways to read the field and insert text. Try it where suggestions do not work, especially in Electron apps.</value>
+  </data>
+  <data name="labs_lead" xml:space="preserve">
+    <value>Experimental features. The keys that show their lists are assigned in Shortcuts.</value>
+  </data>
+  <data name="labs_alt" xml:space="preserve">
+    <value>Suggestion strip (Word Alternatives)</value>
+  </data>
+  <data name="labs_alt_detail" xml:space="preserve">
+    <value>A strip under the cursor: Rewrite, the typed word when a typo fix is shown, what Tab takes, another word or fix, an emoji for the word. The shown places are numbered 1, 2, 3; press the number or click the place. Drag the strip to keep it in one place of the screen.</value>
+  </data>
+  <data name="labs_strip_place" xml:space="preserve">
+    <value>Strip position</value>
+  </data>
+  <data name="labs_strip_place_caret" xml:space="preserve">
+    <value>The strip appears under the cursor.</value>
+  </data>
+  <data name="labs_strip_place_moved" xml:space="preserve">
+    <value>The strip stays where you dragged it. If that place is on no screen, it appears under the cursor.</value>
+  </data>
+  <data name="labs_strip_place_reset" xml:space="preserve">
+    <value>Return to the cursor</value>
+  </data>
+  <data name="labs_show" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="labs_alt_pause" xml:space="preserve">
+    <value>After a short pause in typing</value>
+  </data>
+  <data name="labs_on_key" xml:space="preserve">
+    <value>Only when I press the assigned key</value>
+  </data>
+  <data name="labs_syn" xml:space="preserve">
+    <value>Synonyms</value>
+  </data>
+  <data name="labs_syn_detail" xml:space="preserve">
+    <value>Select a word or a short phrase: synonyms appear under it. Press the number to replace the selection.</value>
+  </data>
+  <data name="labs_syn_pause" xml:space="preserve">
+    <value>Once the selection stayed put for a moment</value>
+  </data>
+  <data name="labs_delay" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="labs_delay_detail" xml:space="preserve">
+    <value>How long the selection stays put before the synonyms appear.</value>
+  </data>
+  <data name="labs_keys_note" xml:space="preserve">
+    <value>With the pause mode, the assigned key shows the list at once.</value>
+  </data>
+  <data name="labs_lists" xml:space="preserve">
+    <value>Both lists</value>
+  </data>
+  <data name="labs_digits" xml:space="preserve">
+    <value>Choose with a digit</value>
+  </data>
+  <data name="labs_digits_detail" xml:space="preserve">
+    <value>The digit keys (top row, or the numpad with Num Lock on) pick an item of a visible list. Off, the lists come without numbers and the digits type as usual.</value>
+  </data>
+  <data name="act_labs_alt" xml:space="preserve">
+    <value>Show word alternatives</value>
+  </data>
+  <data name="act_labs_syn" xml:space="preserve">
+    <value>Show synonyms</value>
+  </data>
+  <data name="st_period" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="st_week" xml:space="preserve">
+    <value>7 days</value>
+  </data>
+  <data name="st_month" xml:space="preserve">
+    <value>30 days</value>
+  </data>
+  <data name="st_year" xml:space="preserve">
+    <value>Year</value>
+  </data>
+  <data name="st_completed" xml:space="preserve">
+    <value>Words completed</value>
+  </data>
+  <data name="st_rewritten" xml:space="preserve">
+    <value>Words rewritten</value>
+  </data>
+  <data name="st_by_day" xml:space="preserve">
+    <value>By day</value>
+  </data>
+  <data name="st_day" xml:space="preserve">
+    <value>Day</value>
+  </data>
+  <data name="st_by_place" xml:space="preserve">
+    <value>By app and site</value>
+  </data>
+  <data name="st_place" xml:space="preserve">
+    <value>App or site</value>
+  </data>
+  <data name="st_empty" xml:space="preserve">
+    <value>No words in this period yet.</value>
+  </data>
+  <data name="st_note" xml:space="preserve">
+    <value>Completed: words of accepted suggestions. Rewritten: words of Rewrite variants that replaced text. Only numbers are kept, never the text.</value>
+  </data>
+  <data name="rw_lead" xml:space="preserve">
+    <value>{key} rewrites the selected text; the key is changed in Shortcuts. Rewrite is on; here you choose the model it uses.</value>
+  </data>
+  <data name="rw_lead_unassigned" xml:space="preserve">
+    <value>Rewrite has no key: assign one in Shortcuts. Here you choose the model it uses.</value>
+  </data>
+  <data name="rw_model" xml:space="preserve">
+    <value>Model for Rewrite</value>
+  </data>
+  <data name="rw_profile" xml:space="preserve">
+    <value>Use your writing profile in Rewrite</value>
+  </data>
+  <data name="rw_profile_detail" xml:space="preserve">
+    <value>Texts from your recorded writing go next to the draft; with them Rewrite more often leaves the draft almost unchanged.</value>
+  </data>
+  <data name="rw_now_local" xml:space="preserve">
+    <value>Rewrite uses the local model now.</value>
+  </data>
+  <data name="rw_now_cloud" xml:space="preserve">
+    <value>Rewrite uses the cloud model now:</value>
+  </data>
+  <data name="rw_local" xml:space="preserve">
+    <value>Local model, the same as for suggestions</value>
+  </data>
+  <data name="rw_cloud" xml:space="preserve">
+    <value>Cloud model</value>
+  </data>
+  <data name="rw_cloud_title" xml:space="preserve">
+    <value>Cloud model</value>
+  </data>
+  <data name="rw_provider" xml:space="preserve">
+    <value>Provider</value>
+  </data>
+  <data name="rw_model_id" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="rw_model_id_detail" xml:space="preserve">
+    <value>The model ID as the provider names it.</value>
+  </data>
+  <data name="rw_key" xml:space="preserve">
+    <value>File with the API key</value>
+  </data>
+  <data name="rw_key_detail" xml:space="preserve">
+    <value>The key stays in this file; WritePilot reads it for each request and keeps only the path.</value>
+  </data>
+  <data name="rw_key_placeholder" xml:space="preserve">
+    <value>D:\keys\provider.txt</value>
+  </data>
+  <data name="rw_key_pick" xml:space="preserve">
+    <value>Choose…</value>
+  </data>
+  <data name="rw_key_ends" xml:space="preserve">
+    <value>The key ends with</value>
+  </data>
+  <data name="rw_address" xml:space="preserve">
+    <value>Own address</value>
+  </data>
+  <data name="rw_address_detail" xml:space="preserve">
+    <value>Leave empty for the provider's own address.</value>
+  </data>
+  <data name="rw_sends" xml:space="preserve">
+    <value>What goes to the provider</value>
+  </data>
+  <data name="rw_sends_detail" xml:space="preserve">
+    <value>With the cloud model, the selected text, the instructions, with “Use your writing profile in Rewrite” the personalization profile, the screen context and, with “Use clipboard for context”, the clipboard text of Rewrite go to the chosen provider.</value>
+  </data>
+  <data name="rw_use" xml:space="preserve">
+    <value>Use this model</value>
+  </data>
+  <data name="rule_saved_delete" xml:space="preserve">
+    <value>Delete texts</value>
+  </data>
+  <data name="labs_enabled" xml:space="preserve">
+    <value>Turn on</value>
+  </data>
+  <data name="rw_change_note" xml:space="preserve">
+    <value>Another provider or address brings Rewrite back to the local model until you choose the cloud model again.</value>
+  </data>
+  <data name="rw_local_note" xml:space="preserve">
+    <value>Suggestions while typing, Word Alternatives and Synonyms always use the local model.</value>
+  </data>
+  <data name="dg_firstrun" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="dg_log" xml:space="preserve">
+    <value>Application log</value>
+  </data>
+  <data name="dg_log_detail" xml:space="preserve">
+    <value>Startup, errors and component status. Read the log here or open its folder to access the full file.</value>
+  </data>
+  <data name="dg_open_log" xml:space="preserve">
+    <value>Open log</value>
+  </data>
+  <data name="dg_close_log" xml:space="preserve">
+    <value>Close log</value>
+  </data>
+  <data name="dg_refresh_log" xml:space="preserve">
+    <value>Refresh log</value>
+  </data>
+  <data name="dg_log_contents" xml:space="preserve">
+    <value>Application log contents</value>
+  </data>
+  <data name="dg_log_truncated" xml:space="preserve">
+    <value>Showing the latest 128 KiB of the log. Earlier entries are available in the full file.</value>
+  </data>
+  <data name="dg_log_empty" xml:space="preserve">
+    <value>The log is empty.</value>
+  </data>
+  <data name="dg_open_log_folder" xml:space="preserve">
+    <value>Open log folder</value>
+  </data>
+  <data name="dg_reporting" xml:space="preserve">
+    <value>Technical diagnostics</value>
+  </data>
+  <data name="dg_send_diagnostics" xml:space="preserve">
+    <value>Send technical diagnostics</value>
+  </data>
+  <data name="dg_send_diagnostics_detail" xml:space="preserve">
+    <value>Version, errors and component status go to goldenllama.lol for 14 days. No text, clipboard contents or screenshots.</value>
+  </data>
+  <data name="dg_report_status" xml:space="preserve">
+    <value>Delivery status</value>
+  </data>
+  <data name="dg_report_last" xml:space="preserve">
+    <value>Last sent</value>
+  </data>
+  <data name="dg_report_unknown" xml:space="preserve">
+    <value>Status not available yet</value>
+  </data>
+  <data name="dg_report_disabled" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="dg_report_retry" xml:space="preserve">
+    <value>Delivery failed; will retry</value>
+  </data>
+  <data name="dg_report_pending" xml:space="preserve">
+    <value>Waiting to send</value>
+  </data>
+  <data name="dg_report_paused" xml:space="preserve">
+    <value>Paused until you choose</value>
+  </data>
+  <data name="dg_send_unconfirmed" xml:space="preserve">
+    <value>The settings file was damaged and replaced, so your choice about technical diagnostics is unknown. Nothing is sent until you choose Send or Don't send.</value>
+  </data>
+  <data name="dg_send_choose_on" xml:space="preserve">
+    <value>Send</value>
+  </data>
+  <data name="dg_send_choose_off" xml:space="preserve">
+    <value>Don't send</value>
+  </data>
+  <data name="dg_stage" xml:space="preserve">
+    <value>Stage</value>
+  </data>
+  <data name="dg_model" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="dg_accel" xml:space="preserve">
+    <value>Runs on</value>
+  </data>
+  <data name="dg_keeps" xml:space="preserve">
+    <value>Keeps up with typing</value>
+  </data>
+  <data name="yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="no" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="dg_not_measured" xml:space="preserve">
+    <value>Not measured yet</value>
+  </data>
+  <data name="dg_measure" xml:space="preserve">
+    <value>Worst 5 % to the first word</value>
+  </data>
+  <data name="dg_target" xml:space="preserve">
+    <value>Target</value>
+  </data>
+  <data name="dg_pipeline" xml:space="preserve">
+    <value>Suggestion status</value>
+  </data>
+  <data name="dg_off" xml:space="preserve">
+    <value>Suggestions do not work</value>
+  </data>
+  <data name="dg_no_model" xml:space="preserve">
+    <value>the model is not loaded yet.</value>
+  </data>
+  <data name="dg_not_started" xml:space="preserve">
+    <value>the suggestion loop is not started.</value>
+  </data>
+  <data name="dg_config" xml:space="preserve">
+    <value>the engine cannot be started.</value>
+  </data>
+  <data name="dg_engine" xml:space="preserve">
+    <value>Engine</value>
+  </data>
+  <data name="eng_starting" xml:space="preserve">
+    <value>Starting</value>
+  </data>
+  <data name="eng_ready" xml:space="preserve">
+    <value>Running</value>
+  </data>
+  <data name="eng_restarting" xml:space="preserve">
+    <value>Restarting</value>
+  </data>
+  <data name="eng_stopped" xml:space="preserve">
+    <value>Stopped</value>
+  </data>
+  <data name="eng_unavailable" xml:space="preserve">
+    <value>Unavailable</value>
+  </data>
+  <data name="dg_hook" xml:space="preserve">
+    <value>Keyboard hook</value>
+  </data>
+  <data name="dg_input_withheld" xml:space="preserve">
+    <value>Input to the field with the draft is held: the suggestion draft has not been removed yet</value>
+  </data>
+  <data name="hook_installed" xml:space="preserve">
+    <value>Running</value>
+  </data>
+  <data name="hook_reinstalled" xml:space="preserve">
+    <value>Installed again</value>
+  </data>
+  <data name="hook_unavailable" xml:space="preserve">
+    <value>Unavailable</value>
+  </data>
+  <data name="hook_stopped" xml:space="preserve">
+    <value>Stopped</value>
+  </data>
+  <data name="dg_app" xml:space="preserve">
+    <value>App</value>
+  </data>
+  <data name="dg_site" xml:space="preserve">
+    <value>Site</value>
+  </data>
+  <data name="dg_level" xml:space="preserve">
+    <value>Field reading</value>
+  </data>
+  <data name="level_uia" xml:space="preserve">
+    <value>UI Automation</value>
+  </data>
+  <data name="level_msaa" xml:space="preserve">
+    <value>MSAA</value>
+  </data>
+  <data name="level_gui_thread_info" xml:space="preserve">
+    <value>GetGUIThreadInfo, caret position only</value>
+  </data>
+  <data name="level_none" xml:space="preserve">
+    <value>Not readable</value>
+  </data>
+  <data name="dg_caret" xml:space="preserve">
+    <value>Caret position</value>
+  </data>
+  <data name="caret_known" xml:space="preserve">
+    <value>Known</value>
+  </data>
+  <data name="caret_unknown" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="dg_last" xml:space="preserve">
+    <value>Last suggestion</value>
+  </data>
+  <data name="dg_none_yet" xml:space="preserve">
+    <value>None yet</value>
+  </data>
+  <data name="dg_ago" xml:space="preserve">
+    <value>ago</value>
+  </data>
+  <data name="dg_in" xml:space="preserve">
+    <value>in</value>
+  </data>
+  <data name="dg_silence" xml:space="preserve">
+    <value>Why no suggestion</value>
+  </data>
+  <data name="dg_silence_on" xml:space="preserve">
+    <value>None, suggestions are on</value>
+  </data>
+  <data name="dg_silence_unknown" xml:space="preserve">
+    <value>No field read yet</value>
+  </data>
+  <data name="dg_input_failed" xml:space="preserve">
+    <value>Input failed</value>
+  </data>
+  <data name="dg_access" xml:space="preserve">
+    <value>Accessibility</value>
+  </data>
+  <data name="dg_access_off" xml:space="preserve">
+    <value>is off in</value>
+  </data>
+  <data name="dg_access_editor" xml:space="preserve">
+    <value>the editor does not give its text in</value>
+  </data>
+  <data name="dg_access_how_editor" xml:space="preserve">
+    <value>In VS Code, Cursor or Windsurf open Settings and set “Editor: Accessibility Support” (editor.accessibilitySupport) to “on”, then type in the editor again.</value>
+  </data>
+  <data name="dg_access_how_chromium" xml:space="preserve">
+    <value>WritePilot could not turn accessibility on in this app. In Chrome, Edge and other Chromium browsers open chrome://accessibility (edge://accessibility in Edge) and turn on “Native accessibility API support” and “Web accessibility”, or start the app with --force-renderer-accessibility.</value>
+  </data>
+  <data name="dg_store" xml:space="preserve">
+    <value>Personalization data</value>
+  </data>
+  <data name="store_ready" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="store_unavailable" xml:space="preserve">
+    <value>Cannot be read</value>
+  </data>
+  <data name="store_failed" xml:space="preserve">
+    <value>Not working</value>
+  </data>
+  <data name="dg_screen_problem" xml:space="preserve">
+    <value>Screen text not recognized</value>
+  </data>
+  <data name="dg_reason" xml:space="preserve">
+    <value>Reason</value>
+  </data>
+  <data name="seconds" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>min</value>
+  </data>
+  <data name="rw_actions" xml:space="preserve">
+    <value>Quick actions</value>
+  </data>
+  <data name="rw_improve" xml:space="preserve">
+    <value>Improve</value>
+  </data>
+  <data name="rw_fix" xml:space="preserve">
+    <value>Fix</value>
+  </data>
+  <data name="rw_tone" xml:space="preserve">
+    <value>Style</value>
+  </data>
+  <data name="rw_translate" xml:space="preserve">
+    <value>Translate</value>
+  </data>
+  <data name="rw_edit_ai" xml:space="preserve">
+    <value>Edit with AI</value>
+  </data>
+  <data name="rw_action_key" xml:space="preserve">
+    <value>key</value>
+  </data>
+  <data name="rw_next_action" xml:space="preserve">
+    <value>Next action</value>
+  </data>
+  <data name="rw_back_to_actions" xml:space="preserve">
+    <value>Back to the actions</value>
+  </data>
+  <data name="rw_ai_prompt" xml:space="preserve">
+    <value>Tell the AI how to rewrite the selected text, for example: rewrite it like a programmer.</value>
+  </data>
+  <data name="rw_ai_hint" xml:space="preserve">
+    <value>Enter edits and replaces the selection · Shift+Enter adds a line</value>
+  </data>
+  <data name="rw_ai_working" xml:space="preserve">
+    <value>Editing and applying…</value>
+  </data>
+  <data name="translation_russian" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="translation_english" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="rw_shorter" xml:space="preserve">
+    <value>Shorter</value>
+  </data>
+  <data name="rw_longer" xml:space="preserve">
+    <value>Longer</value>
+  </data>
+  <data name="tone_friendly" xml:space="preserve">
+    <value>Friendly</value>
+  </data>
+  <data name="tone_neutral" xml:space="preserve">
+    <value>Neutral</value>
+  </data>
+  <data name="tone_professional" xml:space="preserve">
+    <value>Professional</value>
+  </data>
+  <data name="tone_natural" xml:space="preserve">
+    <value>Natural</value>
+  </data>
+  <data name="tone_concise" xml:space="preserve">
+    <value>Concise</value>
+  </data>
+  <data name="tone_kind" xml:space="preserve">
+    <value>Kind</value>
+  </data>
+  <data name="tone_casual" xml:space="preserve">
+    <value>Casual</value>
+  </data>
+  <data name="rw_writing" xml:space="preserve">
+    <value>Writing a variant</value>
+  </data>
+  <data name="rw_instruction" xml:space="preserve">
+    <value>Your instruction, for example: more polite</value>
+  </data>
+  <data name="rw_instruction_label" xml:space="preserve">
+    <value>Your instruction</value>
+  </data>
+  <data name="rw_replace" xml:space="preserve">
+    <value>Replace</value>
+  </data>
+  <data name="rw_close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="rw_apply" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="rw_copy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="rw_copied" xml:space="preserve">
+    <value>Copied</value>
+  </data>
+  <data name="rw_copy_failed" xml:space="preserve">
+    <value>The clipboard is busy, try again.</value>
+  </data>
+  <data name="rw_dictionary_add" xml:space="preserve">
+    <value>Add to spelling dictionary</value>
+  </data>
+  <data name="rw_dictionary_remove" xml:space="preserve">
+    <value>Remove from spelling dictionary</value>
+  </data>
+  <data name="rw_dictionary_scope" xml:space="preserve">
+    <value>Local, for all apps</value>
+  </data>
+  <data name="rw_dictionary_language" xml:space="preserve">
+    <value>Word language</value>
+  </data>
+  <data name="rw_dictionary_all_languages" xml:space="preserve">
+    <value>All languages</value>
+  </data>
+  <data name="rw_dictionary_unknown_language" xml:space="preserve">
+    <value>Language unknown</value>
+  </data>
+  <data name="rw_dictionary_guessed" xml:space="preserve">
+    <value>Language is a suggestion; you can change it.</value>
+  </data>
+  <data name="rw_dictionary_error" xml:space="preserve">
+    <value>The dictionary could not be saved. Try again.</value>
+  </data>
+  <data name="rw_dictionary_changed" xml:space="preserve">
+    <value>The variant changed a word from your spelling dictionary, so it was not shown or applied. Try again or use Edit with AI.</value>
+  </data>
+  <data name="rw_kept" xml:space="preserve">
+    <value>The variant stays here, you can copy it.</value>
+  </data>
+  <data name="rf_field_changed" xml:space="preserve">
+    <value>The text in the field changed, so it was not replaced.</value>
+  </data>
+  <data name="rf_multiline" xml:space="preserve">
+    <value>This field does not let a multi-line replacement be checked, so it was not made.</value>
+  </data>
+  <data name="rf_field_unavailable" xml:space="preserve">
+    <value>The field is no longer available, so the text was not replaced.</value>
+  </data>
+  <data name="rf_unsupported" xml:space="preserve">
+    <value>This field does not support a safe replacement.</value>
+  </data>
+  <data name="rf_input_failed" xml:space="preserve">
+    <value>Typing into the field failed, so the text was not replaced.</value>
+  </data>
+  <data name="rf_partial" xml:space="preserve">
+    <value>Only part of the variant went into the field. Check the text there.</value>
+  </data>
+  <data name="rf_in_clipboard" xml:space="preserve">
+    <value>The replacement was not confirmed. The variant is in the clipboard: check the field and paste it with Ctrl+V if it is not there.</value>
+  </data>
+  <data name="rw_failed" xml:space="preserve">
+    <value>No variant came.</value>
+  </data>
+  <data name="rw_empty" xml:space="preserve">
+    <value>The model returned an empty variant.</value>
+  </data>
+  <data name="Emoji_title" xml:space="preserve">
+    <value>Emoji</value>
+  </data>
+  <data name="Emoji_enabled" xml:space="preserve">
+    <value>Enable Emoji Suggestions</value>
+  </data>
+  <data name="Emoji_trigger" xml:space="preserve">
+    <value>Type ":" to open the emoji list. Keep typing to filter suggestions, then choose an emoji to insert it.</value>
+  </data>
+  <data name="Emoji_customization" xml:space="preserve">
+    <value>Emoji Customization</value>
+  </data>
+  <data name="Emoji_skinTone" xml:space="preserve">
+    <value>Preferred Skin Tone</value>
+  </data>
+  <data name="Emoji_skinToneDetail" xml:space="preserve">
+    <value>Applied to emoji that support skin tone modifiers.</value>
+  </data>
+  <data name="Emoji_neutral" xml:space="preserve">
+    <value>Neutral</value>
+  </data>
+  <data name="Emoji_light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Emoji_mediumLight" xml:space="preserve">
+    <value>Medium Light</value>
+  </data>
+  <data name="Emoji_medium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="Emoji_mediumDark" xml:space="preserve">
+    <value>Medium Dark</value>
+  </data>
+  <data name="Emoji_dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Emoji_includeNeutral" xml:space="preserve">
+    <value>Include Neutral Variant</value>
+  </data>
+  <data name="Emoji_includeNeutralDetail" xml:space="preserve">
+    <value>Also suggest the neutral skin tone alongside your preferred skin tone.</value>
+  </data>
+  <data name="Emoji_gender" xml:space="preserve">
+    <value>Preferred Gender</value>
+  </data>
+  <data name="Emoji_genderDetail" xml:space="preserve">
+    <value>Applied to people emoji with separate gender variants, such as firefighters, health workers and artists.</value>
+  </data>
+  <data name="Emoji_female" xml:space="preserve">
+    <value>Female</value>
+  </data>
+  <data name="Emoji_male" xml:space="preserve">
+    <value>Male</value>
+  </data>
+  <data name="System_title" xml:space="preserve">
+    <value>Windows integration</value>
+  </data>
+  <data name="System_on" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="System_off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="System_checking" xml:space="preserve">
+    <value>Checking…</value>
+  </data>
+  <data name="System_unknown" xml:space="preserve">
+    <value>Could not read the Windows setting. Refresh to try again.</value>
+  </data>
+  <data name="System_refresh" xml:space="preserve">
+    <value>Refresh status</value>
+  </data>
+  <data name="System_launchOther" xml:space="preserve">
+    <value>Set up for another copy of WritePilot:</value>
+  </data>
+  <data name="System_launch" xml:space="preserve">
+    <value>Launch at login</value>
+  </data>
+  <data name="System_launchDetail" xml:space="preserve">
+    <value>Start this copy of WritePilot when you sign in to Windows. This setting is read from Windows.</value>
+  </data>
+  <data name="System_tray" xml:space="preserve">
+    <value>Show status item</value>
+  </data>
+  <data name="System_trayDetail" xml:space="preserve">
+    <value>Show WritePilot in the notification area. To reopen settings while it is hidden, launch WritePilot again.</value>
+  </data>
+  <data name="System_folder" xml:space="preserve">
+    <value>Model files</value>
+  </data>
+  <data name="System_folderDetail" xml:space="preserve">
+    <value>Open the folder used for downloaded local models.</value>
+  </data>
+  <data name="System_openFolder" xml:space="preserve">
+    <value>Open model files folder</value>
+  </data>
+  <data name="System_typing" xml:space="preserve">
+    <value>Windows text suggestions</value>
+  </data>
+  <data name="System_typingOn" xml:space="preserve">
+    <value>Windows text suggestions for the physical keyboard are on. You can turn them off to avoid overlapping suggestions.</value>
+  </data>
+  <data name="System_typingOff" xml:space="preserve">
+    <value>Windows text suggestions for the physical keyboard are off.</value>
+  </data>
+  <data name="System_typingUnknown" xml:space="preserve">
+    <value>The Windows text suggestions setting could not be read. Check it in Windows Settings.</value>
+  </data>
+  <data name="System_typingDetail" xml:space="preserve">
+    <value>Applies to Windows text suggestions. Suggestions provided by individual apps have their own settings.</value>
+  </data>
+  <data name="System_typingTurnOff" xml:space="preserve">
+    <value>Turn off Windows text suggestions</value>
+  </data>
+  <data name="System_typingOpen" xml:space="preserve">
+    <value>Open typing settings</value>
+  </data>
+  <data name="System_setup" xml:space="preserve">
+    <value>Setup status</value>
+  </data>
+  <data name="System_model" xml:space="preserve">
+    <value>Local model</value>
+  </data>
+  <data name="System_modelReady" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="System_modelWaiting" xml:space="preserve">
+    <value>Not ready yet</value>
+  </data>
+  <data name="System_modelWaitingDetail" xml:space="preserve">
+    <value>Suggestions need a loaded local model. Check the download and model status above.</value>
+  </data>
+  <data name="System_access" xml:space="preserve">
+    <value>Access to text fields</value>
+  </data>
+  <data name="System_accessDetail" xml:space="preserve">
+    <value>On Windows, WritePilot reads supported editable fields through UI Automation. Availability depends on the field; password fields and apps running as administrator are excluded.</value>
+  </data>
+  <data name="System_clipboard" xml:space="preserve">
+    <value>Use clipboard for context</value>
+  </data>
+  <data name="System_clipboardDetail" xml:space="preserve">
+    <value>Optional. Use text from the clipboard as context for local suggestions. It stays in memory. Enable only if you want this source included.</value>
+  </data>
+  <data name="Apps_search" xml:space="preserve">
+    <value>Search apps and sites</value>
+  </data>
+  <data name="Apps_searchPlaceholder" xml:space="preserve">
+    <value>Program name or domain</value>
+  </data>
+  <data name="Apps_noMatches" xml:space="preserve">
+    <value>No matching apps or sites.</value>
+  </data>
+  <data name="Apps_default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="Apps_enableDefault" xml:space="preserve">
+    <value>Enable completions by default</value>
+  </data>
+  <data name="Apps_enableDefaultDetail" xml:space="preserve">
+    <value>Applies to apps and sites without an explicit override. Turn this off to enable only the entries you choose below.</value>
+  </data>
+  <data name="Apps_inheritance" xml:space="preserve">
+    <value>Default follows the global setting. Off in either the app or site takes priority over On. Protected sources remain unavailable.</value>
+  </data>
+  <data name="Apps_custom" xml:space="preserve">
+    <value>Custom settings</value>
+  </data>
+  <data name="Apps_builtins" xml:space="preserve">
+    <value>Built-in settings</value>
+  </data>
+  <data name="Apps_customize" xml:space="preserve">
+    <value>Customize</value>
+  </data>
+  <data name="Apps_reset" xml:space="preserve">
+    <value>Reset custom settings</value>
+  </data>
+  <data name="Apps_resetDetail" xml:space="preserve">
+    <value>Removing custom settings restores the built-in behavior.</value>
+  </data>
+  <data name="Apps_terminal" xml:space="preserve">
+    <value>Automatic suggestions are limited to recognized AI agent prompts.</value>
+  </data>
+  <data name="Apps_code_editor" xml:space="preserve">
+    <value>Suggestions stay off until you enable this editor; code areas have a separate switch.</value>
+  </data>
+  <data name="Apps_password_manager" xml:space="preserve">
+    <value>Protected source: password managers are never read.</value>
+  </data>
+  <data name="Apps_remote_desktop" xml:space="preserve">
+    <value>Remote desktops and virtual machines are unsupported. Their fields are never read.</value>
+  </data>
+  <data name="Apps_protected" xml:space="preserve">
+    <value>Protected</value>
+  </data>
+  <data name="Apps_builtinBadge" xml:space="preserve">
+    <value>Built-in</value>
+  </data>
+  <data name="Apps_customBadge" xml:space="preserve">
+    <value>Customized</value>
+  </data>
+  <data name="Apps_icon" xml:space="preserve">
+    <value>Application icon</value>
+  </data>
+  <data name="ModelHint_gemma-4-e2b" xml:space="preserve">
+    <value>Light and quick, many languages.</value>
+  </data>
+  <data name="ModelHint_gemma-4-e4b" xml:space="preserve">
+    <value>Writes better than E2B, needs about half as much memory again; many languages.</value>
+  </data>
+  <data name="ModelHint_gemma-4-26b-a4b" xml:space="preserve">
+    <value>Mixture of experts, about 15 GB: for a video card with 16 GB or more.</value>
+  </data>
+  <data name="ModelHint_qwen3-1_7b" xml:space="preserve">
+    <value>Small and quick; 119 languages.</value>
+  </data>
+  <data name="ModelHint_qwen3-4b" xml:space="preserve">
+    <value>Writes better than 1.7B, answers slower; 119 languages.</value>
+  </data>
+  <data name="ModelHint_qwen3-8b" xml:space="preserve">
+    <value>The largest ordinary Qwen here: for a strong video card; 119 languages.</value>
+  </data>
+  <data name="ModelHint_qwen3-30b-a3b" xml:space="preserve">
+    <value>Mixture of experts, about 19 GB: quick for its size, needs a lot of memory.</value>
+  </data>
+  <data name="ModelHint_gemma-3-1b" xml:space="preserve">
+    <value>Light: for a computer without a video card.</value>
+  </data>
+  <data name="ModelHint_gemma-3-4b" xml:space="preserve">
+    <value>Middle size, many languages.</value>
+  </data>
+  <data name="ModelHint_qwen3-0_6b" xml:space="preserve">
+    <value>Tiny and very quick, the text is simpler; 119 languages.</value>
+  </data>
+  <data name="ModelHint_qwen3-0_6b-base" xml:space="preserve">
+    <value>Tiny and very quick, the text is simpler; 119 languages.</value>
+  </data>
+  <data name="ModelHint_qwen3-1_7b-base" xml:space="preserve">
+    <value>Small and quick; 119 languages.</value>
+  </data>
+  <data name="ModelHint_qwen3-4b-base" xml:space="preserve">
+    <value>Writes better than 1.7B, answers slower; 119 languages.</value>
+  </data>
+  <data name="ModelHint_qwen3-8b-base" xml:space="preserve">
+    <value>For a strong video card; 119 languages.</value>
+  </data>
+  <data name="ModelHint_qwen3-30b-a3b-base" xml:space="preserve">
+    <value>Mixture of experts, about 15 GB: quick for its size, needs a lot of memory.</value>
+  </data>
+  <data name="ModelHint_gemma-3-270m" xml:space="preserve">
+    <value>The smallest in the list: instant, but the text is simple.</value>
+  </data>
+  <data name="ModelHint_gemma-3-1b-pt" xml:space="preserve">
+    <value>Light: for a computer without a video card.</value>
+  </data>
+  <data name="ModelHint_gemma-3-4b-pt" xml:space="preserve">
+    <value>Middle size, many languages.</value>
+  </data>
+  <data name="ModelHint_smollm3-3b-base" xml:space="preserve">
+    <value>Middle size; English, French, Spanish, German, Italian, Portuguese.</value>
+  </data>
+  <data name="ModelHint_ministral-3-3b-base" xml:space="preserve">
+    <value>Middle size, by Mistral AI.</value>
+  </data>
+  <data name="ModelHint_phi-4-mini" xml:space="preserve">
+    <value>Middle size, by Microsoft.</value>
+  </data>
+  <data name="ModelHint_gemma-4-e2b-base" xml:space="preserve">
+    <value>Light, many languages. A public file of the model weights.</value>
+  </data>
+  <data name="ModelHint_gemma-4-e4b-base" xml:space="preserve">
+    <value>Writes better than E2B, more memory; many languages. A public file of the model weights.</value>
+  </data>
+  <data name="ModelHint_gemma-4-26b-a4b-base" xml:space="preserve">
+    <value>Mixture of experts, about 17 GB: for a large video card. A public file of the model weights.</value>
+  </data>
+  <data name="General_enabledByDefault" xml:space="preserve">
+    <value>Enable completions by default</value>
+  </data>
+  <data name="General_enabledByDefaultDetail" xml:space="preserve">
+    <value>Individual apps and sites can override this in App Settings.</value>
+  </data>
+  <data name="Context_improvePositioning" xml:space="preserve">
+    <value>Improve suggestion positioning</value>
+  </data>
+  <data name="Context_improvePositioningDetail" xml:space="preserve">
+    <value>Read the text row pixels to align the suggestion. Independent of screen context; images are not stored.</value>
+  </data>
+  <data name="Fmt_GB" xml:space="preserve">
+    <value>GB</value>
+  </data>
+  <data name="Fmt_MB" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="Fmt_receivedOf" xml:space="preserve">
+    <value>{got} of {total}</value>
+  </data>
+  <data name="Fmt_percent" xml:space="preserve">
+    <value>{p}%</value>
+  </data>
+  <data name="Fmt_lessThanMinute" xml:space="preserve">
+    <value>less than a minute</value>
+  </data>
+  <data name="Fmt_aboutMinutes_one" xml:space="preserve">
+    <value>about {m} minute</value>
+  </data>
+  <data name="Fmt_aboutMinutes_many" xml:space="preserve">
+    <value>about {m} minutes</value>
+  </data>
+  <data name="Fmt_aboutHours_one" xml:space="preserve">
+    <value>about {h} hour</value>
+  </data>
+  <data name="Fmt_aboutHours_many" xml:space="preserve">
+    <value>about {h} hours</value>
+  </data>
+  <data name="Fmt_remainingSentence" xml:space="preserve">
+    <value>{r} left</value>
+  </data>
+  <data name="Shell_mainGone" xml:space="preserve">
+    <value>WritePilot has quit. This window closes.</value>
+  </data>
+  <data name="sc_assign" xml:space="preserve">
+    <value>Assign shortcut</value>
+  </data>
+  <data name="sc_save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="System_launchReplace" xml:space="preserve">
+    <value>Use this copy</value>
+  </data>
+  <data name="sec_home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="modelPick" xml:space="preserve">
+    <value>The model that writes the suggestions.</value>
+  </data>
+  <data name="secRecommended" xml:space="preserve">
+    <value>Recommended</value>
+  </data>
+  <data name="secOther" xml:space="preserve">
+    <value>Other models</value>
+  </data>
+  <data name="secCustom" xml:space="preserve">
+    <value>Custom models</value>
+  </data>
+  <data name="warnShare" xml:space="preserve">
+    <value>This model takes a large part ({0}) of this computer's memory.</value>
+  </data>
+  <data name="warnMemory" xml:space="preserve">
+    <value>This computer may not have enough memory for this model.</value>
+  </data>
+  <data name="warnDisk" xml:space="preserve">
+    <value>There may not be enough free disk space for this model.</value>
+  </data>
+  <data name="rule_saved_confirm" xml:space="preserve">
+    <value>Delete the texts saved in {0}? This cannot be undone.</value>
+  </data>
+  <data name="home_all_set" xml:space="preserve">
+    <value>All set!</value>
+  </data>
+  <data name="home_all_set_detail" xml:space="preserve">
+    <value>WritePilot is set up and ready to use. You can close this window or continue to the other settings.</value>
+  </data>
+  <data name="home_todo" xml:space="preserve">
+    <value>Almost there</value>
+  </data>
+  <data name="home_todo_detail" xml:space="preserve">
+    <value>Finish the steps with a button below, and WritePilot is ready to use.</value>
+  </data>
+  <data name="home_model_detail" xml:space="preserve">
+    <value>The language model that writes the suggestions, on this computer.</value>
+  </data>
+  <data name="home_engine_detail" xml:space="preserve">
+    <value>Runs the model in a separate process and answers while you type.</value>
+  </data>
+  <data name="home_typing_detail" xml:space="preserve">
+    <value>Turn them off to avoid two suggestions at the same place.</value>
+  </data>
+  <data name="home_enable" xml:space="preserve">
+    <value>Enable</value>
+  </data>
+  <data name="home_turn_off" xml:space="preserve">
+    <value>Turn off</value>
+  </data>
+</root>

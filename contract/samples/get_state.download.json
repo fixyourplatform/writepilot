@@ -1,0 +1,100 @@
+{
+  "args": {},
+  "ok": {
+    "accelerator": null,
+    "disk": null,
+    "disk_free_bytes": 107374182400,
+    "download_next": null,
+    "hardware": {
+      "cpu": {
+        "logical_processors": 16,
+        "name": "AMD Ryzen 7 5800X 8-Core Processor",
+        "performance_cores": null,
+        "physical_cores": 8
+      },
+      "gpus": [
+        {
+          "dedicated_memory_bytes": 12884901888,
+          "dedicated_used_bytes": 1073741824,
+          "driver_version": "32.0.15.6094",
+          "kind": "Discrete",
+          "luid": 70123,
+          "name": "NVIDIA GeForce RTX 3060",
+          "shared_memory_bytes": 17179869184,
+          "vendor": "Nvidia"
+        }
+      ],
+      "memory": {
+        "available_bytes": 19327352832,
+        "total_bytes": 34359738368
+      },
+      "power": "Ac"
+    },
+    "keeps_up": null,
+    "model": "gemma-4-e4b",
+    "model_name": "Gemma 4 Instruct E4B",
+    "models": [
+      {
+        "downloading": false,
+        "fits": true,
+        "group": "Light",
+        "id": "gemma-4-e2b",
+        "in_table": true,
+        "in_use": true,
+        "keeps_up": true,
+        "name": "Gemma 4 Instruct E2B",
+        "on_disk": true,
+        "p95_ms": 84.5,
+        "selected": false,
+        "size_bytes": 2841481184
+      },
+      {
+        "downloading": true,
+        "fits": true,
+        "group": "Medium",
+        "id": "gemma-4-e4b",
+        "in_table": true,
+        "in_use": false,
+        "keeps_up": null,
+        "name": "Gemma 4 Instruct E4B",
+        "on_disk": false,
+        "p95_ms": null,
+        "selected": true,
+        "size_bytes": 4590807392
+      },
+      {
+        "downloading": false,
+        "fits": true,
+        "group": "Light",
+        "id": "qwen3-1.7b",
+        "in_table": true,
+        "in_use": false,
+        "keeps_up": null,
+        "name": "Qwen 3 Instruct 1.7B",
+        "on_disk": false,
+        "p95_ms": null,
+        "selected": false,
+        "size_bytes": 1282439264
+      }
+    ],
+    "own_file": null,
+    "pending": null,
+    "problem": null,
+    "progress": {
+      "all_received": 734003200,
+      "all_total": 4590807392,
+      "bytes_per_s": 12582912.0,
+      "eta_s": 41.0,
+      "item": "gemma-4-e4b",
+      "item_received": 734003200,
+      "item_total": 4590807392,
+      "unpacking": false
+    },
+    "recommended": "gemma-4-e2b",
+    "retrying": null,
+    "stage": "download",
+    "switch_offer": null,
+    "target_p95_ms": 150.0,
+    "user_choice_problem": null
+  }
+}

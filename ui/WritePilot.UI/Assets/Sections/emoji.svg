@@ -1,0 +1,21 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="10" cy="10" r="8" fill="url(#wp_emoji_face)"/>
+<circle cx="10" cy="10" r="8" fill="url(#wp_emoji_shade)" fill-opacity="0.5"/>
+<ellipse cx="7.25" cy="7.75" rx="1.25" ry="1.5" fill="url(#wp_emoji_ink)"/>
+<ellipse cx="12.75" cy="7.75" rx="1.25" ry="1.5" fill="url(#wp_emoji_ink)"/>
+<path d="M5.75 10.75H14.25C14.25 13.1 12.35 15 10 15C7.65 15 5.75 13.1 5.75 10.75Z" fill="url(#wp_emoji_ink)"/>
+<defs>
+<linearGradient id="wp_emoji_face" x1="5" y1="2.5" x2="14.5" y2="18" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE06B"/>
+<stop offset="1" stop-color="#FAB500"/>
+</linearGradient>
+<radialGradient id="wp_emoji_shade" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(15 16) rotate(-135) scale(9 9)">
+<stop stop-color="#FF921F"/>
+<stop offset="1" stop-color="#FF921F" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="wp_emoji_ink" x1="10" y1="6" x2="10" y2="15" gradientUnits="userSpaceOnUse">
+<stop stop-color="#944600"/>
+<stop offset="1" stop-color="#6B3300"/>
+</linearGradient>
+</defs>
+</svg>

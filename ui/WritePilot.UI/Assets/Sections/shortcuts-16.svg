@@ -1,0 +1,24 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="2" width="14" height="12" rx="1.5" fill="url(#wp_kb_body)"/>
+<rect x="3" y="4" width="2" height="2" rx="0.5" fill="url(#wp_kb_key)"/>
+<rect x="7" y="4" width="2" height="2" rx="0.5" fill="url(#wp_kb_key)"/>
+<rect x="11" y="4" width="2" height="2" rx="0.5" fill="url(#wp_kb_accent)"/>
+<rect x="3" y="7" width="2" height="2" rx="0.5" fill="url(#wp_kb_key)"/>
+<rect x="7" y="7" width="2" height="2" rx="0.5" fill="url(#wp_kb_key)"/>
+<rect x="11" y="7" width="2" height="2" rx="0.5" fill="url(#wp_kb_key)"/>
+<rect x="4" y="10" width="8" height="2" rx="0.5" fill="url(#wp_kb_key)"/>
+<defs>
+<linearGradient id="wp_kb_body" x1="3" y1="2" x2="11.5" y2="15" gradientUnits="userSpaceOnUse">
+<stop stop-color="#889096"/>
+<stop offset="1" stop-color="#55595E"/>
+</linearGradient>
+<linearGradient id="wp_kb_key" x1="8" y1="4" x2="8" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FDFDFD"/>
+<stop offset="1" stop-color="#E3E8EC"/>
+</linearGradient>
+<linearGradient id="wp_kb_accent" x1="11" y1="4" x2="13" y2="6" gradientUnits="userSpaceOnUse">
+<stop stop-color="#36DFF1"/>
+<stop offset="1" stop-color="#0094F0"/>
+</linearGradient>
+</defs>
+</svg>

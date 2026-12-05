@@ -1,0 +1,6 @@
+{
+  "args": {
+    "id": "no-such-model"
+  },
+  "err": "the model no-such-model is not in the catalog"
+}

@@ -1,0 +1,35 @@
+#cursor 30 49
+                                                            │bash-5.2$ git status
+ ▐▛███▛█   Claude Code v2.1.321                             │
+▝▜██████▀  Opus 5.5 · Claude Ultra                          │
+ ▝▝   ▝▝   ~/project                                        │
+                                                            │
+  Fable 5.2 is here for your longest and toughest coding    │
+  tasks. It draws down usage faster than Opus 5.5. Switch   │
+  with /model.                                              │
+  1 more notice hidden                                      │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+                                                            │
+  tmux detected · scroll with PgUp/PgDn · or add 'set -g …  │
+────────────────────────────────────────────────────────────│
+❯ please write a short note to the team about the           │
+────────────────────────────────────────────────────────────│
+  ⏵⏵ auto mode on (shift+tab to cycle)                      │
+[in] 0:claude*                                                                              "host" 18:48 12-Nov-26

@@ -1,0 +1,20 @@
+[package]
+name = "writepilot-store"
+version = "1.0.0"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "WritePilot personalization store: SQLCipher database built from source with libtomcrypt, key under DPAPI"
+
+# No dependency on the `windows` crate: these tests also run on Linux.
+# SQLCipher and libtomcrypt are compiled by cc from sqlcipher-src: no OpenSSL, Perl, NASM or CMake, no DLL.
+# The few Windows functions (DPAPI, BCryptGenRandom) are declared by hand under cfg(windows).
+[dependencies]
+
+[build-dependencies]
+cc = "1"
+sqlcipher-src = "=420.0.0"
+
+# The end-to-end test (tests/personalization.rs) runs the recorder and the profile of the core on a real database.
+[dev-dependencies]
+writepilot-core = { path = "../core" }

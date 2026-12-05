@@ -1,0 +1,43 @@
+{
+  "args": {
+    "days": 7
+  },
+  "ok": {
+    "by_day": [
+      [
+        "2026-11-28",
+        {
+          "completed": 412,
+          "rewritten": 96
+        }
+      ],
+      [
+        "2026-11-27",
+        {
+          "completed": 230,
+          "rewritten": 0
+        }
+      ]
+    ],
+    "by_place": [
+      [
+        "winword",
+        {
+          "completed": 500,
+          "rewritten": 60
+        }
+      ],
+      [
+        "mail.example.com",
+        {
+          "completed": 142,
+          "rewritten": 36
+        }
+      ]
+    ],
+    "total": {
+      "completed": 642,
+      "rewritten": 96
+    }
+  }
+}

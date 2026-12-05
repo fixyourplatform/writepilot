@@ -1,0 +1,10 @@
+{
+  "args": {
+    "action": {
+      "kind": "fix"
+    },
+    "expectedSessionId": 16,
+    "expectedRevision": 1
+  },
+  "err": "the Rewrite selection or action changed"
+}

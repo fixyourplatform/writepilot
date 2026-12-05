@@ -1,0 +1,2 @@
+Settings saved. Your changes will apply after the next restart of the application.
+Show suggestions only in text fields that are larger than one line.

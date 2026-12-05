@@ -1,0 +1,10 @@
+{
+  "args": {},
+  "ok": {
+    "screen_context": false,
+    "clipboard_context": false,
+    "engine_ready": true,
+    "engine_problem": null,
+    "windows_suggestions": true
+  }
+}

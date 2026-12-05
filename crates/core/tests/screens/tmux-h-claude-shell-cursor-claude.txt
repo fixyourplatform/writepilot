@@ -1,0 +1,35 @@
+#cursor 13 31
+
+ ▐▛███▛█   Claude Code v2.1.321
+▝▜██████▀  Opus 5.5 · Claude Ultra
+ ▝▝   ▝▝   ~/project
+
+▎ [✻] [✻] [✻] · Share Claude Code and earn $10 in usage credits · /passes
+
+
+
+
+
+  You've used 81% of your weekly limit · resets Nov 17, 10pm · /usage-credits to keep using Claude Code
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ summarize the open issues and
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ auto mode on (shift+tab to cycle)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+bash-5.2$ make test
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[in] 0:claude*                                                                              "host" 18:49 12-Nov-26

@@ -1,0 +1,12 @@
+{
+  "args": {},
+  "ok": {
+    "mode": "portable",
+    "version": "0.4.1",
+    "latest_version": "0.4.2",
+    "status": {
+      "state": "ready",
+      "version": "0.4.2"
+    }
+  }
+}

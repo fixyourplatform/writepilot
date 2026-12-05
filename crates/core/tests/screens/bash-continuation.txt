@@ -1,0 +1,3 @@
+#cursor 1 19
+user@host:~/project$ echo "first line
+> second words here

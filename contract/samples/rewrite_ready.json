@@ -1,0 +1,21 @@
+{
+  "args": {
+    "hwnd": 3412530
+  },
+  "ok": {
+    "acknowledged_revision": 0,
+    "action": null,
+    "failure": null,
+    "open": false,
+    "phase": "writing",
+    "refusal": null,
+    "revision": 0,
+    "seq": 0,
+    "session_id": 0,
+    "source": "",
+    "source_chars": 0,
+    "spelling_language": "und",
+    "text": "",
+    "word_selected": false
+  }
+}

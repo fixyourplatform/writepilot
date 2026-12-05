@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0-20261120-bbbbbbb",
+  "build_time": 1800000000,
+  "pub_date": "2027-01-15T08:00:00Z",
+  "notes": "Test notes",
+  "platforms": {
+    "windows-x86_64-portable": {
+      "url": "https://goldenllama.lol/writepilot/releases/x/v2.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIFdyaXRlUGlsb3QgcmVsZWFzZSBrZXkKUlVTT3NDVjdVT1VFOHdNamErSmlJelJZNGwyRnlUc295Q2d4cnBScVh6ZC9ZUkJvT1FrdmYyYkdNQnBPWmFDRytQQkMzWStIY2c5OW9wWHpOaUJFRGVEYlNhVDI0SWtQcGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYyOTkyCWZpbGU6djIuemlwCXZlcnNpb246MC4yLjAtMjAyNjExMjAtYmJiYmJiYgpDVGVjT2dSK2xUSFpFTC9aWC9pOFgvRVFoVGtNcVZ2L2lvRk40R2hkZjZzU1lRSnc3UHpFdHV6ekNURHN1eXJNYk1jWHF4bnp0aG8wNEs5QkwrdWtDZz09Cg==",
+      "sha256": "23adf7029693f3f6261465658c4dfb429c8563317bd0b5cdef5aab7f1dfaec99",
+      "size": 999
+    },
+    "windows-x86_64-setup": {
+      "url": "https://goldenllama.lol/writepilot/releases/x/v2-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIFdyaXRlUGlsb3QgcmVsZWFzZSBrZXkKUlVTT3NDVjdVT1VFOHdnQlVGRTZtbkxLYTBDcGNFYWlGdHk1bC9GRk83UTVnM2xuZlBEak50TDdoamNsT0duTHVta2R5MWV6MHBjdUZyNmZRa2RmcjlRWHRxUWRKWHo0QVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTYyOTkzCWZpbGU6djItc2V0dXAuZXhlCXZlcnNpb246MC4yLjAtMjAyNjExMjAtYmJiYmJiYgpVMTlNNWVCN2daVTVqa3hPNlh1K3lLU2xZZHhkWjcvYjV4Y1dZUUpWcUNOSDFkTVZneUFFaXRHVUl4dHdwS1Q4ZTJ2aHlkNjRRcThoTUN3MUk4N0hCUT09Cg==",
+      "sha256": "2ad0edaf0e9a2e1c335e4e8ef2fedb3f11945171168cb0bd8dfb0cc02966f9f5",
+      "size": 11
+    }
+  }
+}

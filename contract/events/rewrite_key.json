@@ -1,0 +1,11 @@
+{
+  "payload": {
+    "session_id": 17,
+    "key": {
+      "action": {
+        "kind": "fix"
+      },
+      "key": "run"
+    }
+  }
+}

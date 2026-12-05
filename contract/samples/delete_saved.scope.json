@@ -1,0 +1,18 @@
+{
+  "args": {
+    "scope": "winword"
+  },
+  "ok": {
+    "total": 48,
+    "by_scope": [
+      [
+        "mail.example.com",
+        48
+      ]
+    ],
+    "store": {
+      "state": "ready",
+      "reason": null
+    }
+  }
+}

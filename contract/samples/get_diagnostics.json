@@ -1,0 +1,44 @@
+{
+  "args": {},
+  "ok": {
+    "loop_state": "running",
+    "loop_problem": null,
+    "engine": {
+      "state": "ready",
+      "accelerator": "Cuda",
+      "device": "CUDA0",
+      "reason": null
+    },
+    "hook": {
+      "state": "installed",
+      "reason": null
+    },
+    "input_withheld": false,
+    "field": {
+      "app": "winword",
+      "domain": null,
+      "level": "uia",
+      "caret_known": true
+    },
+    "silence_known": true,
+    "silence": null,
+    "last_suggestion": {
+      "age_ms": 1200,
+      "latency_ms": 86
+    },
+    "input_failed": {
+      "action": "insert",
+      "error": "SendInput inserted 0 of 4 events",
+      "age_ms": 65000
+    },
+    "accessibility": null,
+    "store": {
+      "state": "ready",
+      "reason": null
+    },
+    "screen_problem": {
+      "reason": "the window is minimized",
+      "age_ms": 30000
+    }
+  }
+}

@@ -1,0 +1,5 @@
+* text=auto
+# Terminal screen samples are compared character by character: LF on every machine
+crates/core/tests/screens/*.txt text eol=lf
+# Signed update fixtures: the signatures cover the exact bytes, no line-ending conversion
+crates/core/tests/data/update/** -text

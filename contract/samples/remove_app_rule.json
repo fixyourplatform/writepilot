@@ -1,0 +1,193 @@
+{
+  "args": {
+    "key": {
+      "Site": "mail.example.com"
+    }
+  },
+  "ok": {
+    "settings": {
+      "auto_update": true,
+      "clipboard_context": false,
+      "cloud": {
+        "base_url": "",
+        "consent": null,
+        "enabled": false,
+        "key_file": null,
+        "model": "",
+        "provider": "openai",
+        "workspace_id": ""
+      },
+      "download_asked": false,
+      "download_model": null,
+      "improve_positioning": null,
+      "language": "system",
+      "model": null,
+      "recommended_dismissed": null,
+      "recommended_seen": null,
+      "remote_diagnostics": true,
+      "screen_context": false,
+      "show_status_item": true,
+      "spellcheck_words": [],
+      "strip_at": null,
+      "suggest": {
+        "autocorrect": {
+          "hold_back": true,
+          "show_fixes": true
+        },
+        "battery": {
+          "lighter_model": false,
+          "on_demand_only": false,
+          "shorter": false
+        },
+        "bindings": {
+          "accept_all": {
+            "mods": {
+              "alt": false,
+              "ctrl": false,
+              "shift": false,
+              "win": false
+            },
+            "scan": 41
+          },
+          "accept_word": {
+            "mods": {
+              "alt": false,
+              "ctrl": false,
+              "shift": false,
+              "win": false
+            },
+            "scan": 15
+          },
+          "dismiss": {
+            "mods": {
+              "alt": false,
+              "ctrl": false,
+              "shift": false,
+              "win": false
+            },
+            "scan": 1
+          },
+          "force": {
+            "mods": {
+              "alt": false,
+              "ctrl": true,
+              "shift": false,
+              "win": false
+            },
+            "scan": 41
+          },
+          "plain_tab": null,
+          "rewrite": {
+            "mods": {
+              "alt": false,
+              "ctrl": true,
+              "shift": false,
+              "win": false
+            },
+            "scan": 32
+          },
+          "toggle_app": {
+            "mods": {
+              "alt": true,
+              "ctrl": true,
+              "shift": false,
+              "win": false
+            },
+            "scan": 41
+          },
+          "toggle_global": null
+        },
+        "complete_inside": false,
+        "double_space_period": true,
+        "emoji": {
+          "enabled": true,
+          "include_neutral_variant": false,
+          "preferred_gender": "neutral",
+          "preferred_skin_tone": "neutral"
+        },
+        "enabled_by_default": true,
+        "esc_mode": "pause",
+        "hide_from_capture": true,
+        "instructions": "",
+        "labs": {
+          "alternatives": {
+            "delay_ms": 2000,
+            "enabled": false,
+            "key": null,
+            "mode": "pause"
+          },
+          "digits": true,
+          "synonyms": {
+            "delay_ms": 1500,
+            "enabled": true,
+            "key": null,
+            "mode": "pause"
+          }
+        },
+        "length": "medium",
+        "personalize": "medium",
+        "record": false,
+        "record_unaccepted": false,
+        "rewrite_profile": false,
+        "rules": [],
+        "show_field_icon": true,
+        "tab_enabled": true,
+        "trailing_space": false
+      },
+      "wizard_done": false
+    },
+    "rules": [
+      {
+        "key": {
+          "App": "code"
+        },
+        "name": "code.exe",
+        "site": false,
+        "code_editor": true,
+        "scope": "code",
+        "builtin": true,
+        "custom": false,
+        "restriction": "code_editor",
+        "locked": false
+      },
+      {
+        "key": {
+          "Site": "mail.example.com"
+        },
+        "name": "mail.example.com",
+        "site": true,
+        "code_editor": false,
+        "scope": "mail.example.com",
+        "builtin": false,
+        "custom": true,
+        "restriction": null,
+        "locked": false
+      }
+    ],
+    "rewrite": {
+      "cloud_chosen": false,
+      "provider": "openai",
+      "address": "https://api.openai.com/v1",
+      "custom_address": false,
+      "model": "",
+      "key_file": null,
+      "key_tail": null,
+      "key_problem": null,
+      "default_addresses": [
+        [
+          "openai",
+          "https://api.openai.com/v1"
+        ],
+        [
+          "anthropic",
+          "https://api.anthropic.com/v1"
+        ],
+        [
+          "deepseek",
+          "https://api.deepseek.com"
+        ]
+      ]
+    },
+    "system_language": "en"
+  }
+}

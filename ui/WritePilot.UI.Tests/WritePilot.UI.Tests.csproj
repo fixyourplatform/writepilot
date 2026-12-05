@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.11.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <ProjectReference Include="..\WritePilot.UI.Core\WritePilot.UI.Core.csproj" />
+    <!-- The resource files of the app, read by the resource tests. -->
+    <!-- The samples of the pipe contract, the same files the Rust tests of app/ read (contract/). -->
+    <None Include="..\..\contract\**\*.json" Link="contract\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Data\keys-master.txt" Link="keys-ts-master.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Data\parity.md" Link="PARITY.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\WritePilot.UI\Strings\**\Resources.resw" Link="Strings\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

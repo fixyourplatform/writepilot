@@ -1,0 +1,11 @@
+{
+  "args": {
+    "choice": {
+      "provider": "openai",
+      "address": "",
+      "model": "gpt-example",
+      "key_file": ""
+    }
+  },
+  "err": "Add the chosen provider's API key in the settings."
+}

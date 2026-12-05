@@ -1,0 +1,11 @@
+{
+  "args": {
+    "instruction": "make it friendlier",
+    "expectedSessionId": 17,
+    "expectedRevision": 2
+  },
+  "ok": {
+    "session_id": 17,
+    "revision": 3
+  }
+}

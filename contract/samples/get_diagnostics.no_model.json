@@ -1,0 +1,22 @@
+{
+  "args": {},
+  "ok": {
+    "loop_state": "no_model",
+    "loop_problem": null,
+    "engine": null,
+    "hook": null,
+    "input_withheld": false,
+    "field": null,
+    "silence_known": false,
+    "silence": null,
+    "last_suggestion": null,
+    "input_failed": null,
+    "accessibility": {
+      "app": "notepad",
+      "setup_needed": true,
+      "accessibility_off": false
+    },
+    "store": null,
+    "screen_problem": null
+  }
+}

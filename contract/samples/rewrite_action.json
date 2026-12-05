@@ -1,0 +1,10 @@
+{
+  "args": {
+    "action": {
+      "kind": "shorter"
+    },
+    "expectedSessionId": 17,
+    "expectedRevision": 2
+  },
+  "ok": null
+}

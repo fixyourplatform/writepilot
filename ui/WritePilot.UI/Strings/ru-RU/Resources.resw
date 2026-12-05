@@ -1,0 +1,1807 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="step_intro" xml:space="preserve">
+    <value>Что это</value>
+  </data>
+  <data name="step_model" xml:space="preserve">
+    <value>Модель</value>
+  </data>
+  <data name="step_download" xml:space="preserve">
+    <value>Загрузка</value>
+  </data>
+  <data name="step_screen" xml:space="preserve">
+    <value>Экранный контекст</value>
+  </data>
+  <data name="step_try" xml:space="preserve">
+    <value>Пробуем</value>
+  </data>
+  <data name="step_done" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="nav_steps" xml:space="preserve">
+    <value>Шаги настройки</value>
+  </data>
+  <data name="back" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="next" xml:space="preserve">
+    <value>Далее</value>
+  </data>
+  <data name="downloadTitle" xml:space="preserve">
+    <value>Загрузка модели</value>
+  </data>
+  <data name="noModelYet" xml:space="preserve">
+    <value>Пока модель не загружена, подсказок нет.</value>
+  </data>
+  <data name="computer" xml:space="preserve">
+    <value>Этот компьютер</value>
+  </data>
+  <data name="processor" xml:space="preserve">
+    <value>Процессор</value>
+  </data>
+  <data name="memory" xml:space="preserve">
+    <value>Память</value>
+  </data>
+  <data name="videoCard" xml:space="preserve">
+    <value>Видеокарта</value>
+  </data>
+  <data name="power" xml:space="preserve">
+    <value>Питание</value>
+  </data>
+  <data name="battery" xml:space="preserve">
+    <value>От батареи</value>
+  </data>
+  <data name="videoMemory" xml:space="preserve">
+    <value>видеопамяти</value>
+  </data>
+  <data name="noCard" xml:space="preserve">
+    <value>Нет дискретной видеокарты</value>
+  </data>
+  <data name="stage_hardware" xml:space="preserve">
+    <value>Определение компьютера</value>
+  </data>
+  <data name="stage_libraries" xml:space="preserve">
+    <value>Проверка библиотек</value>
+  </data>
+  <data name="stage_choice" xml:space="preserve">
+    <value>Выбор модели</value>
+  </data>
+  <data name="stage_download" xml:space="preserve">
+    <value>Загрузка модели</value>
+  </data>
+  <data name="stage_speed_probe" xml:space="preserve">
+    <value>Проба скорости модели на этом компьютере</value>
+  </data>
+  <data name="stage_not_downloaded" xml:space="preserve">
+    <value>Модель не скачана</value>
+  </data>
+  <data name="stage_ready" xml:space="preserve">
+    <value>Модель готова</value>
+  </data>
+  <data name="stage_error" xml:space="preserve">
+    <value>Модель не загружена</value>
+  </data>
+  <data name="stage_cancelled" xml:space="preserve">
+    <value>Загрузка остановлена</value>
+  </data>
+  <data name="librariesDownload" xml:space="preserve">
+    <value>Библиотеки для видеокарты</value>
+  </data>
+  <data name="downloading" xml:space="preserve">
+    <value>Загружается</value>
+  </data>
+  <data name="unpacking" xml:space="preserve">
+    <value>Распаковка</value>
+  </data>
+  <data name="retrying" xml:space="preserve">
+    <value>Связь прервалась, новая попытка</value>
+  </data>
+  <data name="nextLighter" xml:space="preserve">
+    <value>Следом загрузится более лёгкая модель.</value>
+  </data>
+  <data name="stop" xml:space="preserve">
+    <value>Остановить</value>
+  </data>
+  <data name="resume" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
+  <data name="retry" xml:space="preserve">
+    <value>Повторить</value>
+  </data>
+  <data name="loadFailed" xml:space="preserve">
+    <value>Окно не получило данные от WritePilot.</value>
+  </data>
+  <data name="problem" xml:space="preserve">
+    <value>Проблема</value>
+  </data>
+  <data name="userChoiceProblem" xml:space="preserve">
+    <value>Ваш выбор не используется</value>
+  </data>
+  <data name="colModel" xml:space="preserve">
+    <value>Модель</value>
+  </data>
+  <data name="colSize" xml:space="preserve">
+    <value>Размер</value>
+  </data>
+  <data name="colHere" xml:space="preserve">
+    <value>На этом компьютере</value>
+  </data>
+  <data name="hintBase" xml:space="preserve">
+    <value>Базовая модель: естественнее всего продолжает ваш текст; для Rewrite нужна instruct-модель.</value>
+  </data>
+  <data name="hintInstruct" xml:space="preserve">
+    <value>Instruct-модель: даёт подсказки и делает Rewrite.</value>
+  </data>
+  <data name="st_downloading" xml:space="preserve">
+    <value>Загружается</value>
+  </data>
+  <data name="st_onDisk" xml:space="preserve">
+    <value>Загружена</value>
+  </data>
+  <data name="st_keepsUp" xml:space="preserve">
+    <value>Успевает за набором</value>
+  </data>
+  <data name="st_slow" xml:space="preserve">
+    <value>Не успевает за набором</value>
+  </data>
+  <data name="st_noFit" xml:space="preserve">
+    <value>Не помещается в память</value>
+  </data>
+  <data name="st_inUse" xml:space="preserve">
+    <value>Выбрана для этого компьютера</value>
+  </data>
+  <data name="st_chosen" xml:space="preserve">
+    <value>Ваш выбор</value>
+  </data>
+  <data name="recTitle" xml:space="preserve">
+    <value>Рекомендуемая для этого компьютера</value>
+  </data>
+  <data name="recDownload" xml:space="preserve">
+    <value>Скачать модель</value>
+  </data>
+  <data name="recLine" xml:space="preserve">
+    <value>Для этого компьютера рекомендуется:</value>
+  </data>
+  <data name="recTakeDownload" xml:space="preserve">
+    <value>Скачать рекомендуемую</value>
+  </data>
+  <data name="recTakeSelect" xml:space="preserve">
+    <value>Взять рекомендуемую</value>
+  </data>
+  <data name="recWarnSlow" xml:space="preserve">
+    <value>Выбранная модель не успевает за набором на этом компьютере; рекомендуемая ниже подойдёт лучше.</value>
+  </data>
+  <data name="recWarnFit" xml:space="preserve">
+    <value>Выбранная модель не помещается в память этого компьютера; рекомендуемая ниже подойдёт лучше.</value>
+  </data>
+  <data name="yourChoice" xml:space="preserve">
+    <value>Ваш выбор</value>
+  </data>
+  <data name="allModels" xml:space="preserve">
+    <value>Выбрать другую модель</value>
+  </data>
+  <data name="hideModels" xml:space="preserve">
+    <value>Скрыть список моделей</value>
+  </data>
+  <data name="notDownloadedLead" xml:space="preserve">
+    <value>Подсказки появятся, когда модель будет скачана.</value>
+  </data>
+  <data name="diskTitle" xml:space="preserve">
+    <value>Модель, которой хватает места на диске</value>
+  </data>
+  <data name="setupDownloadTitle" xml:space="preserve">
+    <value>Загрузка модели</value>
+  </data>
+  <data name="yourChoiceTitle" xml:space="preserve">
+    <value>Ваш выбор</value>
+  </data>
+  <data name="st_notOnDisk" xml:space="preserve">
+    <value>Не скачана</value>
+  </data>
+  <data name="chosenWaits" xml:space="preserve">
+    <value>Выбранная модель ещё не скачана; подсказки пока идут на</value>
+  </data>
+  <data name="chosenWaitsNone" xml:space="preserve">
+    <value>Выбранная модель ещё не скачана: подсказок нет.</value>
+  </data>
+  <data name="setupDownloadText" xml:space="preserve">
+    <value>Скачайте модель: без неё WritePilot не дописывает текст.</value>
+  </data>
+  <data name="diskShort" xml:space="preserve">
+    <value>На диске не хватает места для</value>
+  </data>
+  <data name="diskNeed" xml:space="preserve">
+    <value>нужно</value>
+  </data>
+  <data name="diskFree" xml:space="preserve">
+    <value>свободно</value>
+  </data>
+  <data name="diskTaken" xml:space="preserve">
+    <value>Взята модель поменьше:</value>
+  </data>
+  <data name="diskNone" xml:space="preserve">
+    <value>На диск не помещается ни одна модель списка, ничего не скачивается. Освободите место и запустите загрузку снова.</value>
+  </data>
+  <data name="diskUser" xml:space="preserve">
+    <value>Загрузка не начнётся: освободите место или выберите модель поменьше.</value>
+  </data>
+  <data name="offerTitle" xml:space="preserve">
+    <value>Для этого компьютера есть модель лучше</value>
+  </data>
+  <data name="offerText" xml:space="preserve">
+    <value>Теперь для этого компьютера рекомендуется:</value>
+  </data>
+  <data name="offerNow" xml:space="preserve">
+    <value>Сейчас работает:</value>
+  </data>
+  <data name="offerLater" xml:space="preserve">
+    <value>Не сейчас</value>
+  </data>
+  <data name="ownFile" xml:space="preserve">
+    <value>Свой файл .gguf…</value>
+  </data>
+  <data name="findModel" xml:space="preserve">
+    <value>Найти модель</value>
+  </data>
+  <data name="nothingFound" xml:space="preserve">
+    <value>Модели с таким названием нет</value>
+  </data>
+  <data name="ms" xml:space="preserve">
+    <value>мс</value>
+  </data>
+  <data name="perSecond" xml:space="preserve">
+    <value>/с</value>
+  </data>
+  <data name="accelerator_Cuda" xml:space="preserve">
+    <value>видеокарта (CUDA)</value>
+  </data>
+  <data name="accelerator_Vulkan" xml:space="preserve">
+    <value>видеокарта (Vulkan)</value>
+  </data>
+  <data name="accelerator_Cpu" xml:space="preserve">
+    <value>процессор</value>
+  </data>
+  <data name="introTitle" xml:space="preserve">
+    <value>Что делает WritePilot</value>
+  </data>
+  <data name="introLead" xml:space="preserve">
+    <value>WritePilot дописывает фразу, пока вы набираете текст в любом приложении Windows, и переписывает выделенный текст.</value>
+  </data>
+  <data name="keysTitle" xml:space="preserve">
+    <value>Клавиши</value>
+  </data>
+  <data name="key_word" xml:space="preserve">
+    <value>Принять следующее слово подсказки</value>
+  </data>
+  <data name="key_whole" xml:space="preserve">
+    <value>Принять всю подсказку</value>
+  </data>
+  <data name="key_rewrite" xml:space="preserve">
+    <value>Переписать выделенный текст</value>
+  </data>
+  <data name="keyAboveTab" xml:space="preserve">
+    <value>Ё</value>
+  </data>
+  <data name="localTitle" xml:space="preserve">
+    <value>На этом компьютере</value>
+  </data>
+  <data name="local_model" xml:space="preserve">
+    <value>Модель работает на этом компьютере. Набранный текст остаётся здесь, без облака и без учётной записи.</value>
+  </data>
+  <data name="local_once" xml:space="preserve">
+    <value>Модель загружается один раз, дальше всё работает без интернета.</value>
+  </data>
+  <data name="modelTitle" xml:space="preserve">
+    <value>Модель</value>
+  </data>
+  <data name="modelLead" xml:space="preserve">
+    <value>WritePilot подобрал модель для этого компьютера по его памяти и скорости набора. Можно выбрать другую.</value>
+  </data>
+  <data name="changeModel" xml:space="preserve">
+    <value>Сменить модель</value>
+  </data>
+  <data name="nextWhileDownloading" xml:space="preserve">
+    <value>Можно идти дальше: загрузка продолжится в фоне.</value>
+  </data>
+  <data name="screenTitle" xml:space="preserve">
+    <value>Экранный контекст</value>
+  </data>
+  <data name="screenLead" xml:space="preserve">
+    <value>WritePilot может коротко посмотреть на текст вокруг поля, в котором вы пишете: переписку, письмо, документ. Тогда подсказки и Rewrite точнее подходят к нему.</value>
+  </data>
+  <data name="screen_local" xml:space="preserve">
+    <value>Текст распознаётся на этом компьютере средствами Windows.</value>
+  </data>
+  <data name="screen_kept" xml:space="preserve">
+    <value>Снимки не сохраняются и никуда не отправляются.</value>
+  </data>
+  <data name="screen_passwords" xml:space="preserve">
+    <value>Окна менеджеров паролей в снимок не попадают.</value>
+  </data>
+  <data name="screen_later" xml:space="preserve">
+    <value>Выключить можно потом в настройках.</value>
+  </data>
+  <data name="screenOn" xml:space="preserve">
+    <value>Включить</value>
+  </data>
+  <data name="screenSkip" xml:space="preserve">
+    <value>Пропустить</value>
+  </data>
+  <data name="screenIsOn" xml:space="preserve">
+    <value>Экранный контекст включён.</value>
+  </data>
+  <data name="screenIsOff" xml:space="preserve">
+    <value>Экранный контекст выключен.</value>
+  </data>
+  <data name="tryTitle" xml:space="preserve">
+    <value>Пробуем</value>
+  </data>
+  <data name="tryLead" xml:space="preserve">
+    <value>Наберите в поле начало фразы и подождите подсказку.</value>
+  </data>
+  <data name="tryPlaceholder" xml:space="preserve">
+    <value>Начните набирать здесь</value>
+  </data>
+  <data name="tryWaiting" xml:space="preserve">
+    <value>Подсказки появятся здесь, когда модель загрузится.</value>
+  </data>
+  <data name="winTitle" xml:space="preserve">
+    <value>Текстовые подсказки Windows</value>
+  </data>
+  <data name="winOn" xml:space="preserve">
+    <value>Windows показывает свои подсказки при наборе на клавиатуре. Выключите их, чтобы две подсказки не спорили за место.</value>
+  </data>
+  <data name="winTurnOff" xml:space="preserve">
+    <value>Выключить подсказки Windows</value>
+  </data>
+  <data name="winIsOff" xml:space="preserve">
+    <value>Выключены.</value>
+  </data>
+  <data name="doneTitle" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="doneLead" xml:space="preserve">
+    <value>WritePilot работает в фоне.</value>
+  </data>
+  <data name="done_icon" xml:space="preserve">
+    <value>Значок WritePilot находится в области уведомлений справа на панели задач. Если его не видно, он в скрытой части: нажмите стрелку рядом с часами.</value>
+  </data>
+  <data name="done_settings" xml:space="preserve">
+    <value>Чтобы открыть настройки, щёлкните значок и выберите «Открыть WritePilot…».</value>
+  </data>
+  <data name="done_download" xml:space="preserve">
+    <value>Модель ещё загружается, ход загрузки виден на значке.</value>
+  </data>
+  <data name="done_notDownloaded" xml:space="preserve">
+    <value>Модель не скачана, поэтому подсказок пока нет: кнопка есть на шаге «Загрузка» и в настройках.</value>
+  </data>
+  <data name="finish" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="settingsSearch" xml:space="preserve">
+    <value>Найти параметр</value>
+  </data>
+  <data name="settingsSearchNone" xml:space="preserve">
+    <value>Ничего не найдено</value>
+  </data>
+  <data name="settingsNav" xml:space="preserve">
+    <value>Разделы</value>
+  </data>
+  <data name="sec_general" xml:space="preserve">
+    <value>Общие</value>
+  </data>
+  <data name="sec_context" xml:space="preserve">
+    <value>Контекст</value>
+  </data>
+  <data name="sec_personalization" xml:space="preserve">
+    <value>Персонализация</value>
+  </data>
+  <data name="sec_apps" xml:space="preserve">
+    <value>Настройки приложений</value>
+  </data>
+  <data name="sec_shortcuts" xml:space="preserve">
+    <value>Клавиши</value>
+  </data>
+  <data name="sec_diagnostics" xml:space="preserve">
+    <value>Диагностика</value>
+  </data>
+  <data name="on" xml:space="preserve">
+    <value>Вкл.</value>
+  </data>
+  <data name="off" xml:space="preserve">
+    <value>Откл.</value>
+  </data>
+  <data name="gen_suggestions" xml:space="preserve">
+    <value>Подсказки</value>
+  </data>
+  <data name="gen_length" xml:space="preserve">
+    <value>Максимальная длина подсказки</value>
+  </data>
+  <data name="len_short" xml:space="preserve">
+    <value>Короткая</value>
+  </data>
+  <data name="len_medium" xml:space="preserve">
+    <value>Средняя</value>
+  </data>
+  <data name="len_long" xml:space="preserve">
+    <value>Длинная</value>
+  </data>
+  <data name="gen_inside" xml:space="preserve">
+    <value>Дописывать внутри текста</value>
+  </data>
+  <data name="gen_inside_detail" xml:space="preserve">
+    <value>Когда после курсора в той же строке есть текст.</value>
+  </data>
+  <data name="gen_capture" xml:space="preserve">
+    <value>Скрывать подсказки на снимках экрана</value>
+  </data>
+  <data name="gen_capture_detail" xml:space="preserve">
+    <value>Подсказки не попадут на скриншоты и записи экрана.</value>
+  </data>
+  <data name="gen_icon" xml:space="preserve">
+    <value>Показывать значок у поля ввода</value>
+  </data>
+  <data name="gen_icon_detail" xml:space="preserve">
+    <value>Щелчок открывает настройки этого приложения, Alt+щелчок вводит обычный Tab.</value>
+  </data>
+  <data name="gen_window" xml:space="preserve">
+    <value>Окно</value>
+  </data>
+  <data name="gen_language" xml:space="preserve">
+    <value>Язык интерфейса</value>
+  </data>
+  <data name="lang_system" xml:space="preserve">
+    <value>Как в Windows</value>
+  </data>
+  <data name="lang_en" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="lang_ru" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="lang_zh" xml:space="preserve">
+    <value>中文（简体）</value>
+  </data>
+  <data name="gen_wizard" xml:space="preserve">
+    <value>Мастер первого запуска</value>
+  </data>
+  <data name="gen_wizard_detail" xml:space="preserve">
+    <value>Шаги первого запуска: модель, экранный контекст, проба.</value>
+  </data>
+  <data name="gen_updates" xml:space="preserve">
+    <value>Обновления</value>
+  </data>
+  <data name="upd_auto" xml:space="preserve">
+    <value>Обновлять автоматически</value>
+  </data>
+  <data name="upd_auto_detail" xml:space="preserve">
+    <value>Сама ставит скачанную новую версию и перезапускается, когда вы не печатаете. Проверка на goldenllama.lol и скачивание идут всегда; если выключено, версия ждёт «Обновить сейчас». Настройки и данные остаются.</value>
+  </data>
+  <data name="upd_current_version" xml:space="preserve">
+    <value>Текущая версия</value>
+  </data>
+  <data name="upd_available_version" xml:space="preserve">
+    <value>Доступная версия</value>
+  </data>
+  <data name="upd_development" xml:space="preserve">
+    <value>Сборка разработки</value>
+  </data>
+  <data name="upd_development_detail" xml:space="preserve">
+    <value>Обновления доступны в выпущенных сборках.</value>
+  </data>
+  <data name="upd_apply" xml:space="preserve">
+    <value>Обновить сейчас</value>
+  </data>
+  <data name="upd_check" xml:space="preserve">
+    <value>Проверить сейчас</value>
+  </data>
+  <data name="upd_idle" xml:space="preserve">
+    <value>Ещё не проверял</value>
+  </data>
+  <data name="upd_checking" xml:space="preserve">
+    <value>Проверяю…</value>
+  </data>
+  <data name="upd_latest" xml:space="preserve">
+    <value>Это последняя версия</value>
+  </data>
+  <data name="upd_downloading" xml:space="preserve">
+    <value>Скачиваю: {v}</value>
+  </data>
+  <data name="upd_ready" xml:space="preserve">
+    <value>Версия {v} готова к установке.</value>
+  </data>
+  <data name="upd_applying" xml:space="preserve">
+    <value>Перезапускаю для обновления до {v}…</value>
+  </data>
+  <data name="upd_error" xml:space="preserve">
+    <value>Ошибка: {v}</value>
+  </data>
+  <data name="upd_installer" xml:space="preserve">
+    <value>Открыть страницу загрузки</value>
+  </data>
+  <data name="upd_failed" xml:space="preserve">
+    <value>Обновление не удалось. Вместо него можно скачать WritePilot с его страницы.</value>
+  </data>
+  <data name="open" xml:space="preserve">
+    <value>Открыть</value>
+  </data>
+  <data name="ctx_screen" xml:space="preserve">
+    <value>Экранный контекст</value>
+  </data>
+  <data name="ctx_screen_detail" xml:space="preserve">
+    <value>Короткий взгляд на текст вокруг поля, в котором вы пишете, для подсказок и Rewrite.</value>
+  </data>
+  <data name="pers_instructions" xml:space="preserve">
+    <value>Свои инструкции для ИИ</value>
+  </data>
+  <data name="pers_instructions_detail" xml:space="preserve">
+    <value>Короткая заметка о вас, она идёт в каждую подсказку. Хватит нескольких предложений: длинный текст размывает внимание модели.</value>
+  </data>
+  <data name="apps_lead" xml:space="preserve">
+    <value>Настройки отдельной программы (.exe) или сайта.</value>
+  </data>
+  <data name="apps_add_label" xml:space="preserve">
+    <value>Программа .exe или адрес сайта</value>
+  </data>
+  <data name="apps_add_placeholder" xml:space="preserve">
+    <value>winword.exe или mail.google.com</value>
+  </data>
+  <data name="apps_add" xml:space="preserve">
+    <value>Добавить</value>
+  </data>
+  <data name="apps_pick" xml:space="preserve">
+    <value>Выбрать программу…</value>
+  </data>
+  <data name="apps_empty" xml:space="preserve">
+    <value>Своих настроек пока нет ни у одной программы и ни у одного сайта.</value>
+  </data>
+  <data name="apps_remove" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="rule_suggest" xml:space="preserve">
+    <value>Подсказки</value>
+  </data>
+  <data name="rule_suggest_app" xml:space="preserve">
+    <value>Когда выключено, в этой программе WritePilot молчит.</value>
+  </data>
+  <data name="rule_suggest_site" xml:space="preserve">
+    <value>Когда выключено, на этом сайте WritePilot молчит.</value>
+  </data>
+  <data name="rule_tab" xml:space="preserve">
+    <value>Принимать слова клавишей Tab</value>
+  </data>
+  <data name="rule_tab_detail" xml:space="preserve">
+    <value>Клавиша над Tab по-прежнему принимает подсказку целиком.</value>
+  </data>
+  <data name="rule_editor" xml:space="preserve">
+    <value>Подсказки в чатах ИИ редактора</value>
+  </data>
+  <data name="rule_editor_detail" xml:space="preserve">
+    <value>В боковых панелях чата.</value>
+  </data>
+  <data name="rule_code" xml:space="preserve">
+    <value>Дописывать в редакторах кода</value>
+  </data>
+  <data name="rule_code_detail" xml:space="preserve">
+    <value>И в основной области с кодом.</value>
+  </data>
+  <data name="rule_instructions" xml:space="preserve">
+    <value>Свои инструкции</value>
+  </data>
+  <data name="rule_instructions_detail" xml:space="preserve">
+    <value>Добавляются после общих инструкций.</value>
+  </data>
+  <data name="act_accept_word" xml:space="preserve">
+    <value>Принять следующее слово</value>
+  </data>
+  <data name="act_accept_all" xml:space="preserve">
+    <value>Принять всю подсказку</value>
+  </data>
+  <data name="act_dismiss" xml:space="preserve">
+    <value>Убрать подсказку</value>
+  </data>
+  <data name="act_force" xml:space="preserve">
+    <value>Вызвать подсказку принудительно</value>
+  </data>
+  <data name="act_force_detail" xml:space="preserve">
+    <value>В терминалах и других местах, где подсказки сами не появляются.</value>
+  </data>
+  <data name="act_toggle_app" xml:space="preserve">
+    <value>Временно выключить или включить подсказки в текущем приложении</value>
+  </data>
+  <data name="act_toggle_app_detail" xml:space="preserve">
+    <value>На несколько минут.</value>
+  </data>
+  <data name="act_toggle_global" xml:space="preserve">
+    <value>Выключить или включить подсказки везде</value>
+  </data>
+  <data name="act_plain_tab" xml:space="preserve">
+    <value>Обычный Tab мимо подсказки</value>
+  </data>
+  <data name="act_rewrite" xml:space="preserve">
+    <value>Переписать выделенный текст</value>
+  </data>
+  <data name="sc_unassigned" xml:space="preserve">
+    <value>Не назначено</value>
+  </data>
+  <data name="sc_change" xml:space="preserve">
+    <value>Изменить</value>
+  </data>
+  <data name="sc_clear" xml:space="preserve">
+    <value>Не назначать</value>
+  </data>
+  <data name="sc_cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="sc_press" xml:space="preserve">
+    <value>Нажмите сочетание</value>
+  </data>
+  <data name="sc_esc_twice" xml:space="preserve">
+    <value>Esc дважды отменяет запись. Одиночный Esc записывается как клавиша.</value>
+  </data>
+  <data name="sc_taken" xml:space="preserve">
+    <value>Это сочетание уже назначено</value>
+  </data>
+  <data name="sc_rw_win" xml:space="preserve">
+    <value>Сочетания с Win забирает Windows: выберите сочетание с Ctrl или Alt.</value>
+  </data>
+  <data name="sc_rw_no_modifier" xml:space="preserve">
+    <value>Без Ctrl или Alt эта клавиша печатает или правит текст. Выберите сочетание с Ctrl или Alt либо F1–F12.</value>
+  </data>
+  <data name="sc_rw_system" xml:space="preserve">
+    <value>Это сочетание Windows оставляет себе.</value>
+  </data>
+  <data name="sc_rw_editing" xml:space="preserve">
+    <value>Это сочетание во всех приложениях копирует, вставляет, выделяет или отменяет.</value>
+  </data>
+  <data name="sc_physical" xml:space="preserve">
+    <value>Клавиша записывается по месту на клавиатуре и одна и та же в любой раскладке.</value>
+  </data>
+  <data name="sc_tab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="tab_enabled" xml:space="preserve">
+    <value>Принимать слова клавишей Tab</value>
+  </data>
+  <data name="tab_enabled_detail" xml:space="preserve">
+    <value>Когда выключено, Tab нигде не принимает слова, а клавиша над Tab по-прежнему принимает подсказку целиком.</value>
+  </data>
+  <data name="sc_space" xml:space="preserve">
+    <value>Добавлять пробел после принятого слова</value>
+  </data>
+  <data name="sc_esc" xml:space="preserve">
+    <value>Клавиша Esc</value>
+  </data>
+  <data name="esc_pause" xml:space="preserve">
+    <value>Убрать подсказку и на несколько секунд приостановить подсказки в этом поле</value>
+  </data>
+  <data name="esc_off_in_app" xml:space="preserve">
+    <value>Убрать подсказку и выключить подсказки в текущем приложении до перехода в другое</value>
+  </data>
+  <data name="esc_ignore" xml:space="preserve">
+    <value>Не использовать Esc</value>
+  </data>
+  <data name="sec_labs" xml:space="preserve">
+    <value>Labs</value>
+  </data>
+  <data name="sec_statistics" xml:space="preserve">
+    <value>Статистика</value>
+  </data>
+  <data name="sec_rewrite" xml:space="preserve">
+    <value>Rewrite</value>
+  </data>
+  <data name="ctx_clipboard" xml:space="preserve">
+    <value>Учитывать буфер обмена</value>
+  </data>
+  <data name="ctx_clipboard_detail" xml:space="preserve">
+    <value>Скопированное помогает подсказкам. Буфер читается только в памяти и не сохраняется; с облачной моделью Rewrite он уходит её провайдеру вместе с запросом.</value>
+  </data>
+  <data name="gen_autocorrect" xml:space="preserve">
+    <value>Автоисправление</value>
+  </data>
+  <data name="ac_fixes" xml:space="preserve">
+    <value>Предлагать исправления</value>
+  </data>
+  <data name="ac_fixes_detail" xml:space="preserve">
+    <value>Для опечатки в набираемом слове вместо подсказки показывается исправление; Tab применяет его.</value>
+  </data>
+  <data name="ac_hold" xml:space="preserve">
+    <value>Не показывать подсказки при подозрении на опечатку</value>
+  </data>
+  <data name="ac_hold_detail" xml:space="preserve">
+    <value>Следующая подсказка ждёт, пока слово не исправлено.</value>
+  </data>
+  <data name="ac_period" xml:space="preserve">
+    <value>Точка двойным пробелом</value>
+  </data>
+  <data name="ac_period_detail" xml:space="preserve">
+    <value>Два быстрых пробела после слова ставят точку и пробел.</value>
+  </data>
+  <data name="gen_battery" xml:space="preserve">
+    <value>Батарея</value>
+  </data>
+  <data name="bat_on_demand" xml:space="preserve">
+    <value>Показывать подсказки только по запросу</value>
+  </data>
+  <data name="bat_on_demand_detail" xml:space="preserve">
+    <value>От батареи подсказки появляются только по клавише вызова.</value>
+  </data>
+  <data name="bat_lighter" xml:space="preserve">
+    <value>Переходить на лёгкую модель</value>
+  </data>
+  <data name="bat_lighter_detail" xml:space="preserve">
+    <value>От батареи работает модель поменьше, уже лежащая на этом компьютере.</value>
+  </data>
+  <data name="bat_shorter" xml:space="preserve">
+    <value>Предлагать подсказки короче</value>
+  </data>
+  <data name="bat_shorter_detail" xml:space="preserve">
+    <value>От батареи длина подсказки на шаг короче.</value>
+  </data>
+  <data name="pers_record" xml:space="preserve">
+    <value>Записывать текст для персонализации</value>
+  </data>
+  <data name="pers_record_detail" xml:space="preserve">
+    <value>Набранное хранится в зашифрованной базе на этом компьютере, и подсказки подхватывают ваши слова.</value>
+  </data>
+  <data name="pers_record_all" xml:space="preserve">
+    <value>Записывать текст и без принятых подсказок</value>
+  </data>
+  <data name="pers_record_all_detail" xml:space="preserve">
+    <value>Если выключено, записываются только тексты, где вы приняли подсказку.</value>
+  </data>
+  <data name="pers_strength" xml:space="preserve">
+    <value>Влияние на выбор слов</value>
+  </data>
+  <data name="pers_strength_detail" xml:space="preserve">
+    <value>Насколько записанное влияет на подсказки. Для начала подходит «Среднее».</value>
+  </data>
+  <data name="str_off" xml:space="preserve">
+    <value>Выкл.</value>
+  </data>
+  <data name="str_low" xml:space="preserve">
+    <value>Слабое</value>
+  </data>
+  <data name="str_medium" xml:space="preserve">
+    <value>Среднее</value>
+  </data>
+  <data name="str_strong" xml:space="preserve">
+    <value>Сильное</value>
+  </data>
+  <data name="pers_never" xml:space="preserve">
+    <value>Не записываются никогда: поля паролей, короткие тексты вроде поисковых запросов, а также найденные в тексте пароли, ключи API и другие учётные данные.</value>
+  </data>
+  <data name="pers_reset" xml:space="preserve">
+    <value>Вернуть пример</value>
+  </data>
+  <data name="pers_instructions_about" xml:space="preserve">
+    <value>О вас</value>
+  </data>
+  <data name="pers_data" xml:space="preserve">
+    <value>Сохранённые данные</value>
+  </data>
+  <data name="pers_saved" xml:space="preserve">
+    <value>Сохранено текстов</value>
+  </data>
+  <data name="pers_store_unavailable" xml:space="preserve">
+    <value>Сохранённые данные не читаются</value>
+  </data>
+  <data name="pers_store_failed" xml:space="preserve">
+    <value>Сохранённые данные не работают</value>
+  </data>
+  <data name="pers_store_fix" xml:space="preserve">
+    <value>Ничего не записывается и Statistics не считает, пока «Удалить всё…» не создаст данные заново.</value>
+  </data>
+  <data name="pers_delete_all" xml:space="preserve">
+    <value>Удалить всё…</value>
+  </data>
+  <data name="pers_confirm" xml:space="preserve">
+    <value>Удалить все сохранённые тексты?</value>
+  </data>
+  <data name="pers_confirm_detail" xml:space="preserve">
+    <value>Построенный по ним профиль удалится тоже. Отменить нельзя.</value>
+  </data>
+  <data name="pers_delete_all_now" xml:space="preserve">
+    <value>Удалить всё</value>
+  </data>
+  <data name="pers_delete" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="pers_data_note" xml:space="preserve">
+    <value>Выключение записи ничего не удаляет. Статистика сохраняется.</value>
+  </data>
+  <data name="rule_language" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="rule_language_detail" xml:space="preserve">
+    <value>Язык, на котором вы здесь пишете.</value>
+  </data>
+  <data name="rule_language_none" xml:space="preserve">
+    <value>Не задан</value>
+  </data>
+  <data name="rule_record" xml:space="preserve">
+    <value>Записывать текст здесь</value>
+  </data>
+  <data name="rule_record_detail" xml:space="preserve">
+    <value>Если выключено, набранное здесь не записывается для персонализации.</value>
+  </data>
+  <data name="rule_saved" xml:space="preserve">
+    <value>Сохранено текстов</value>
+  </data>
+  <data name="rule_font" xml:space="preserve">
+    <value>Шрифт подсказки</value>
+  </data>
+  <data name="rule_font_detail" xml:space="preserve">
+    <value>Для полей, которые не сообщают свой шрифт, или чтобы рисовать подсказки здесь другим.</value>
+  </data>
+  <data name="rule_font_field" xml:space="preserve">
+    <value>Как у поля (по умолчанию)</value>
+  </data>
+  <data name="rule_compat" xml:space="preserve">
+    <value>Улучшить совместимость с этим приложением</value>
+  </data>
+  <data name="rule_compat_detail" xml:space="preserve">
+    <value>Другие способы читать поле и вставлять текст. Попробуйте там, где подсказки не работают, особенно в приложениях на Electron.</value>
+  </data>
+  <data name="labs_lead" xml:space="preserve">
+    <value>Экспериментальные функции. Клавиши вызова их списков назначаются в разделе «Клавиши».</value>
+  </data>
+  <data name="labs_alt" xml:space="preserve">
+    <value>Полоса подсказок (другие слова)</value>
+  </data>
+  <data name="labs_alt_detail" xml:space="preserve">
+    <value>Полоса под курсором: Rewrite, набранное слово при исправлении опечатки, то, что берёт Tab, другое слово или исправление, эмодзи к слову. Места нумеруются подряд: 1, 2, 3. Выбор цифрой или щелчком по месту. Полосу можно перетащить, и она останется на этом месте экрана.</value>
+  </data>
+  <data name="labs_strip_place" xml:space="preserve">
+    <value>Место полосы</value>
+  </data>
+  <data name="labs_strip_place_caret" xml:space="preserve">
+    <value>Полоса появляется под курсором.</value>
+  </data>
+  <data name="labs_strip_place_moved" xml:space="preserve">
+    <value>Полоса стоит там, куда её перетащили. Если это место не попадает ни на один экран, она появляется под курсором.</value>
+  </data>
+  <data name="labs_strip_place_reset" xml:space="preserve">
+    <value>Вернуть к курсору</value>
+  </data>
+  <data name="labs_show" xml:space="preserve">
+    <value>Показывать</value>
+  </data>
+  <data name="labs_alt_pause" xml:space="preserve">
+    <value>После короткой паузы в наборе</value>
+  </data>
+  <data name="labs_on_key" xml:space="preserve">
+    <value>Только по назначенной клавише</value>
+  </data>
+  <data name="labs_syn" xml:space="preserve">
+    <value>Синонимы</value>
+  </data>
+  <data name="labs_syn_detail" xml:space="preserve">
+    <value>Выделите слово или короткую фразу: под ними появятся синонимы. Цифра заменяет выделение.</value>
+  </data>
+  <data name="labs_syn_pause" xml:space="preserve">
+    <value>Когда выделение постояло на месте</value>
+  </data>
+  <data name="labs_delay" xml:space="preserve">
+    <value>Задержка</value>
+  </data>
+  <data name="labs_delay_detail" xml:space="preserve">
+    <value>Сколько выделение стоит на месте до показа синонимов.</value>
+  </data>
+  <data name="labs_keys_note" xml:space="preserve">
+    <value>В режиме паузы назначенная клавиша показывает список сразу.</value>
+  </data>
+  <data name="labs_lists" xml:space="preserve">
+    <value>Оба списка</value>
+  </data>
+  <data name="labs_digits" xml:space="preserve">
+    <value>Выбирать вариант цифрой</value>
+  </data>
+  <data name="labs_digits_detail" xml:space="preserve">
+    <value>Цифры (верхний ряд или цифровой блок при включённом Num Lock) выбирают вариант видимого списка. Если выключить, списки показываются без номеров, а цифры печатаются как обычно.</value>
+  </data>
+  <data name="act_labs_alt" xml:space="preserve">
+    <value>Показать другие слова</value>
+  </data>
+  <data name="act_labs_syn" xml:space="preserve">
+    <value>Показать синонимы</value>
+  </data>
+  <data name="st_period" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="st_week" xml:space="preserve">
+    <value>7 дней</value>
+  </data>
+  <data name="st_month" xml:space="preserve">
+    <value>30 дней</value>
+  </data>
+  <data name="st_year" xml:space="preserve">
+    <value>Год</value>
+  </data>
+  <data name="st_completed" xml:space="preserve">
+    <value>Дописано слов</value>
+  </data>
+  <data name="st_rewritten" xml:space="preserve">
+    <value>Переписано слов</value>
+  </data>
+  <data name="st_by_day" xml:space="preserve">
+    <value>По дням</value>
+  </data>
+  <data name="st_day" xml:space="preserve">
+    <value>День</value>
+  </data>
+  <data name="st_by_place" xml:space="preserve">
+    <value>По приложениям и сайтам</value>
+  </data>
+  <data name="st_place" xml:space="preserve">
+    <value>Приложение или сайт</value>
+  </data>
+  <data name="st_empty" xml:space="preserve">
+    <value>За этот период слов пока нет.</value>
+  </data>
+  <data name="st_note" xml:space="preserve">
+    <value>Дописанные: слова принятых подсказок. Переписанные: слова вариантов Rewrite, которыми заменён текст. Хранятся только числа, текст нет.</value>
+  </data>
+  <data name="rw_lead" xml:space="preserve">
+    <value>{key} переписывает выделенный текст; сочетание меняется в разделе «Клавиши». Rewrite включён; здесь выбирается модель для него.</value>
+  </data>
+  <data name="rw_lead_unassigned" xml:space="preserve">
+    <value>У Rewrite нет сочетания клавиш: назначьте его в разделе «Клавиши». Здесь выбирается модель для него.</value>
+  </data>
+  <data name="rw_model" xml:space="preserve">
+    <value>Модель для Rewrite</value>
+  </data>
+  <data name="rw_profile" xml:space="preserve">
+    <value>Учитывать профиль письма в Rewrite</value>
+  </data>
+  <data name="rw_profile_detail" xml:space="preserve">
+    <value>Рядом с черновиком идут тексты из ваших записей; с ними Rewrite чаще оставляет черновик почти без изменений.</value>
+  </data>
+  <data name="rw_now_local" xml:space="preserve">
+    <value>Сейчас Rewrite работает на локальной модели.</value>
+  </data>
+  <data name="rw_now_cloud" xml:space="preserve">
+    <value>Сейчас Rewrite работает на облачной модели:</value>
+  </data>
+  <data name="rw_local" xml:space="preserve">
+    <value>Локальная модель, та же, что для подсказок</value>
+  </data>
+  <data name="rw_cloud" xml:space="preserve">
+    <value>Облачная модель</value>
+  </data>
+  <data name="rw_cloud_title" xml:space="preserve">
+    <value>Облачная модель</value>
+  </data>
+  <data name="rw_provider" xml:space="preserve">
+    <value>Провайдер</value>
+  </data>
+  <data name="rw_model_id" xml:space="preserve">
+    <value>Модель</value>
+  </data>
+  <data name="rw_model_id_detail" xml:space="preserve">
+    <value>Идентификатор модели, как его называет провайдер.</value>
+  </data>
+  <data name="rw_key" xml:space="preserve">
+    <value>Файл с API-ключом</value>
+  </data>
+  <data name="rw_key_detail" xml:space="preserve">
+    <value>Ключ остаётся в этом файле; WritePilot читает его при каждом запросе и хранит только путь.</value>
+  </data>
+  <data name="rw_key_placeholder" xml:space="preserve">
+    <value>D:\keys\provider.txt</value>
+  </data>
+  <data name="rw_key_pick" xml:space="preserve">
+    <value>Выбрать…</value>
+  </data>
+  <data name="rw_key_ends" xml:space="preserve">
+    <value>Ключ заканчивается на</value>
+  </data>
+  <data name="rw_address" xml:space="preserve">
+    <value>Свой адрес</value>
+  </data>
+  <data name="rw_address_detail" xml:space="preserve">
+    <value>Пусто: собственный адрес провайдера.</value>
+  </data>
+  <data name="rw_sends" xml:space="preserve">
+    <value>Что уходит провайдеру</value>
+  </data>
+  <data name="rw_sends_detail" xml:space="preserve">
+    <value>С облачной моделью выделенный текст, инструкции, при «Учитывать профиль письма в Rewrite» профиль персонализации, экранный контекст и при «Учитывать буфер обмена» текст буфера обмена Rewrite уходят выбранному провайдеру.</value>
+  </data>
+  <data name="rw_use" xml:space="preserve">
+    <value>Использовать эту модель</value>
+  </data>
+  <data name="rule_saved_delete" xml:space="preserve">
+    <value>Удалить тексты</value>
+  </data>
+  <data name="labs_enabled" xml:space="preserve">
+    <value>Включить</value>
+  </data>
+  <data name="rw_change_note" xml:space="preserve">
+    <value>Смена провайдера или адреса возвращает Rewrite к локальной модели, пока облачная не выбрана снова.</value>
+  </data>
+  <data name="rw_local_note" xml:space="preserve">
+    <value>Подсказки при наборе, «Другие слова» и синонимы всегда работают на локальной модели.</value>
+  </data>
+  <data name="dg_firstrun" xml:space="preserve">
+    <value>Модель</value>
+  </data>
+  <data name="dg_log" xml:space="preserve">
+    <value>Журнал приложения</value>
+  </data>
+  <data name="dg_log_detail" xml:space="preserve">
+    <value>Запуск, ошибки и состояние компонентов. Прочитайте журнал здесь или откройте его папку для доступа к полному файлу.</value>
+  </data>
+  <data name="dg_open_log" xml:space="preserve">
+    <value>Открыть журнал</value>
+  </data>
+  <data name="dg_close_log" xml:space="preserve">
+    <value>Закрыть журнал</value>
+  </data>
+  <data name="dg_refresh_log" xml:space="preserve">
+    <value>Обновить журнал</value>
+  </data>
+  <data name="dg_log_contents" xml:space="preserve">
+    <value>Содержимое журнала приложения</value>
+  </data>
+  <data name="dg_log_truncated" xml:space="preserve">
+    <value>Показаны последние 128 КиБ журнала. Более ранние записи доступны в полном файле.</value>
+  </data>
+  <data name="dg_log_empty" xml:space="preserve">
+    <value>Журнал пока пуст.</value>
+  </data>
+  <data name="dg_open_log_folder" xml:space="preserve">
+    <value>Открыть папку журнала</value>
+  </data>
+  <data name="dg_reporting" xml:space="preserve">
+    <value>Техническая диагностика</value>
+  </data>
+  <data name="dg_send_diagnostics" xml:space="preserve">
+    <value>Отправлять техническую диагностику</value>
+  </data>
+  <data name="dg_send_diagnostics_detail" xml:space="preserve">
+    <value>Версия, ошибки и состояние компонентов отправляются на goldenllama.lol и хранятся 14 дней. Без текста, буфера обмена, скриншотов.</value>
+  </data>
+  <data name="dg_report_status" xml:space="preserve">
+    <value>Состояние отправки</value>
+  </data>
+  <data name="dg_report_last" xml:space="preserve">
+    <value>Последняя отправка</value>
+  </data>
+  <data name="dg_report_unknown" xml:space="preserve">
+    <value>Состояние пока недоступно</value>
+  </data>
+  <data name="dg_report_disabled" xml:space="preserve">
+    <value>Выключена</value>
+  </data>
+  <data name="dg_report_retry" xml:space="preserve">
+    <value>Не удалось отправить; будет повторная попытка</value>
+  </data>
+  <data name="dg_report_pending" xml:space="preserve">
+    <value>Ожидает отправки</value>
+  </data>
+  <data name="dg_report_paused" xml:space="preserve">
+    <value>Приостановлена до вашего выбора</value>
+  </data>
+  <data name="dg_send_unconfirmed" xml:space="preserve">
+    <value>Файл настроек был повреждён и заменён, поэтому ваш выбор об отправке технической диагностики неизвестен. Ничего не отправляется, пока вы не выберете «Отправлять» или «Не отправлять».</value>
+  </data>
+  <data name="dg_send_choose_on" xml:space="preserve">
+    <value>Отправлять</value>
+  </data>
+  <data name="dg_send_choose_off" xml:space="preserve">
+    <value>Не отправлять</value>
+  </data>
+  <data name="dg_stage" xml:space="preserve">
+    <value>Этап</value>
+  </data>
+  <data name="dg_model" xml:space="preserve">
+    <value>Модель</value>
+  </data>
+  <data name="dg_accel" xml:space="preserve">
+    <value>Где работает</value>
+  </data>
+  <data name="dg_keeps" xml:space="preserve">
+    <value>Успевает за набором</value>
+  </data>
+  <data name="yes" xml:space="preserve">
+    <value>Да</value>
+  </data>
+  <data name="no" xml:space="preserve">
+    <value>Нет</value>
+  </data>
+  <data name="dg_not_measured" xml:space="preserve">
+    <value>Ещё не измерено</value>
+  </data>
+  <data name="dg_measure" xml:space="preserve">
+    <value>Худшие 5 % до первого слова</value>
+  </data>
+  <data name="dg_target" xml:space="preserve">
+    <value>Порог</value>
+  </data>
+  <data name="dg_pipeline" xml:space="preserve">
+    <value>Состояние подсказок</value>
+  </data>
+  <data name="dg_off" xml:space="preserve">
+    <value>Подсказки не работают</value>
+  </data>
+  <data name="dg_no_model" xml:space="preserve">
+    <value>модель ещё не загружена.</value>
+  </data>
+  <data name="dg_not_started" xml:space="preserve">
+    <value>цикл подсказок не запущен.</value>
+  </data>
+  <data name="dg_config" xml:space="preserve">
+    <value>движок не запускается.</value>
+  </data>
+  <data name="dg_engine" xml:space="preserve">
+    <value>Движок</value>
+  </data>
+  <data name="eng_starting" xml:space="preserve">
+    <value>Запускается</value>
+  </data>
+  <data name="eng_ready" xml:space="preserve">
+    <value>Работает</value>
+  </data>
+  <data name="eng_restarting" xml:space="preserve">
+    <value>Перезапускается</value>
+  </data>
+  <data name="eng_stopped" xml:space="preserve">
+    <value>Остановлен</value>
+  </data>
+  <data name="eng_unavailable" xml:space="preserve">
+    <value>Недоступен</value>
+  </data>
+  <data name="dg_hook" xml:space="preserve">
+    <value>Перехват клавиатуры</value>
+  </data>
+  <data name="dg_input_withheld" xml:space="preserve">
+    <value>Ввод в поле с черновиком удерживается: черновик подсказки ещё не убран</value>
+  </data>
+  <data name="hook_installed" xml:space="preserve">
+    <value>Работает</value>
+  </data>
+  <data name="hook_reinstalled" xml:space="preserve">
+    <value>Установлен заново</value>
+  </data>
+  <data name="hook_unavailable" xml:space="preserve">
+    <value>Недоступен</value>
+  </data>
+  <data name="hook_stopped" xml:space="preserve">
+    <value>Остановлен</value>
+  </data>
+  <data name="dg_app" xml:space="preserve">
+    <value>Приложение</value>
+  </data>
+  <data name="dg_site" xml:space="preserve">
+    <value>Сайт</value>
+  </data>
+  <data name="dg_level" xml:space="preserve">
+    <value>Способ чтения поля</value>
+  </data>
+  <data name="level_uia" xml:space="preserve">
+    <value>UI Automation</value>
+  </data>
+  <data name="level_msaa" xml:space="preserve">
+    <value>MSAA</value>
+  </data>
+  <data name="level_gui_thread_info" xml:space="preserve">
+    <value>GetGUIThreadInfo, только положение каретки</value>
+  </data>
+  <data name="level_none" xml:space="preserve">
+    <value>Не читается</value>
+  </data>
+  <data name="dg_caret" xml:space="preserve">
+    <value>Положение каретки</value>
+  </data>
+  <data name="caret_known" xml:space="preserve">
+    <value>Известно</value>
+  </data>
+  <data name="caret_unknown" xml:space="preserve">
+    <value>Неизвестно</value>
+  </data>
+  <data name="dg_last" xml:space="preserve">
+    <value>Последняя подсказка</value>
+  </data>
+  <data name="dg_none_yet" xml:space="preserve">
+    <value>Пока не было</value>
+  </data>
+  <data name="dg_ago" xml:space="preserve">
+    <value>назад</value>
+  </data>
+  <data name="dg_in" xml:space="preserve">
+    <value>за</value>
+  </data>
+  <data name="dg_silence" xml:space="preserve">
+    <value>Причина молчания</value>
+  </data>
+  <data name="dg_silence_on" xml:space="preserve">
+    <value>Нет, подсказки включены</value>
+  </data>
+  <data name="dg_silence_unknown" xml:space="preserve">
+    <value>Поле ещё не прочитано</value>
+  </data>
+  <data name="dg_input_failed" xml:space="preserve">
+    <value>Ввод не прошёл</value>
+  </data>
+  <data name="dg_access" xml:space="preserve">
+    <value>Доступность</value>
+  </data>
+  <data name="dg_access_off" xml:space="preserve">
+    <value>выключена в</value>
+  </data>
+  <data name="dg_access_editor" xml:space="preserve">
+    <value>редактор не отдаёт текст в</value>
+  </data>
+  <data name="dg_access_how_editor" xml:space="preserve">
+    <value>В VS Code, Cursor или Windsurf откройте настройки и поставьте «Editor: Accessibility Support» (editor.accessibilitySupport) в «on», затем снова наберите текст в редакторе.</value>
+  </data>
+  <data name="dg_access_how_chromium" xml:space="preserve">
+    <value>WritePilot не смог включить доступность в этом приложении. В Chrome, Edge и других браузерах на Chromium откройте chrome://accessibility (в Edge — edge://accessibility) и включите «Native accessibility API support» и «Web accessibility» или запустите приложение с ключом --force-renderer-accessibility.</value>
+  </data>
+  <data name="dg_store" xml:space="preserve">
+    <value>Данные персонализации</value>
+  </data>
+  <data name="store_ready" xml:space="preserve">
+    <value>Работают</value>
+  </data>
+  <data name="store_unavailable" xml:space="preserve">
+    <value>Не читаются</value>
+  </data>
+  <data name="store_failed" xml:space="preserve">
+    <value>Не работают</value>
+  </data>
+  <data name="dg_screen_problem" xml:space="preserve">
+    <value>Текст экрана не распознан</value>
+  </data>
+  <data name="dg_reason" xml:space="preserve">
+    <value>Причина</value>
+  </data>
+  <data name="seconds" xml:space="preserve">
+    <value>с</value>
+  </data>
+  <data name="minutes" xml:space="preserve">
+    <value>мин</value>
+  </data>
+  <data name="rw_actions" xml:space="preserve">
+    <value>Быстрые действия</value>
+  </data>
+  <data name="rw_improve" xml:space="preserve">
+    <value>Улучшить</value>
+  </data>
+  <data name="rw_fix" xml:space="preserve">
+    <value>Исправить</value>
+  </data>
+  <data name="rw_tone" xml:space="preserve">
+    <value>Стиль</value>
+  </data>
+  <data name="rw_translate" xml:space="preserve">
+    <value>Перевести</value>
+  </data>
+  <data name="rw_edit_ai" xml:space="preserve">
+    <value>Редактировать с ИИ</value>
+  </data>
+  <data name="rw_action_key" xml:space="preserve">
+    <value>клавиша</value>
+  </data>
+  <data name="rw_next_action" xml:space="preserve">
+    <value>Следующее действие</value>
+  </data>
+  <data name="rw_back_to_actions" xml:space="preserve">
+    <value>Назад к действиям</value>
+  </data>
+  <data name="rw_ai_prompt" xml:space="preserve">
+    <value>Напишите, как изменить выделенный текст, например: перепиши как программист.</value>
+  </data>
+  <data name="rw_ai_hint" xml:space="preserve">
+    <value>Enter — изменить и заменить выделение · Shift+Enter — новая строка</value>
+  </data>
+  <data name="rw_ai_working" xml:space="preserve">
+    <value>Редактирую и применяю…</value>
+  </data>
+  <data name="translation_russian" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="translation_english" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="rw_shorter" xml:space="preserve">
+    <value>Короче</value>
+  </data>
+  <data name="rw_longer" xml:space="preserve">
+    <value>Длиннее</value>
+  </data>
+  <data name="tone_friendly" xml:space="preserve">
+    <value>Дружелюбный</value>
+  </data>
+  <data name="tone_neutral" xml:space="preserve">
+    <value>Нейтральный</value>
+  </data>
+  <data name="tone_professional" xml:space="preserve">
+    <value>Профессиональный</value>
+  </data>
+  <data name="tone_natural" xml:space="preserve">
+    <value>Естественный</value>
+  </data>
+  <data name="tone_concise" xml:space="preserve">
+    <value>Лаконичный</value>
+  </data>
+  <data name="tone_kind" xml:space="preserve">
+    <value>Мягкий</value>
+  </data>
+  <data name="tone_casual" xml:space="preserve">
+    <value>Разговорный</value>
+  </data>
+  <data name="rw_writing" xml:space="preserve">
+    <value>Пишу вариант</value>
+  </data>
+  <data name="rw_instruction" xml:space="preserve">
+    <value>Своя инструкция, например: вежливее</value>
+  </data>
+  <data name="rw_instruction_label" xml:space="preserve">
+    <value>Своя инструкция</value>
+  </data>
+  <data name="rw_replace" xml:space="preserve">
+    <value>Заменить</value>
+  </data>
+  <data name="rw_close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="rw_apply" xml:space="preserve">
+    <value>Применить</value>
+  </data>
+  <data name="rw_copy" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="rw_copied" xml:space="preserve">
+    <value>Скопировано</value>
+  </data>
+  <data name="rw_copy_failed" xml:space="preserve">
+    <value>Буфер обмена занят, попробуйте ещё раз.</value>
+  </data>
+  <data name="rw_dictionary_add" xml:space="preserve">
+    <value>Добавить в словарь</value>
+  </data>
+  <data name="rw_dictionary_remove" xml:space="preserve">
+    <value>Удалить из словаря</value>
+  </data>
+  <data name="rw_dictionary_scope" xml:space="preserve">
+    <value>Локально, для всех приложений</value>
+  </data>
+  <data name="rw_dictionary_language" xml:space="preserve">
+    <value>Язык слова</value>
+  </data>
+  <data name="rw_dictionary_all_languages" xml:space="preserve">
+    <value>Все языки</value>
+  </data>
+  <data name="rw_dictionary_unknown_language" xml:space="preserve">
+    <value>Язык не определён</value>
+  </data>
+  <data name="rw_dictionary_guessed" xml:space="preserve">
+    <value>Язык предположен автоматически; его можно изменить.</value>
+  </data>
+  <data name="rw_dictionary_error" xml:space="preserve">
+    <value>Не удалось сохранить словарь. Попробуйте ещё раз.</value>
+  </data>
+  <data name="rw_dictionary_changed" xml:space="preserve">
+    <value>Вариант изменил слово из вашего словаря, поэтому он не показан и не применён. Попробуйте ещё раз или используйте «Редактировать с ИИ».</value>
+  </data>
+  <data name="rw_kept" xml:space="preserve">
+    <value>Вариант остаётся здесь, его можно скопировать.</value>
+  </data>
+  <data name="rf_field_changed" xml:space="preserve">
+    <value>Текст в поле изменился, поэтому замена не выполнена.</value>
+  </data>
+  <data name="rf_multiline" xml:space="preserve">
+    <value>В этом поле нельзя проверить многострочную замену, поэтому она не выполнена.</value>
+  </data>
+  <data name="rf_field_unavailable" xml:space="preserve">
+    <value>Поле больше недоступно, поэтому замена не выполнена.</value>
+  </data>
+  <data name="rf_unsupported" xml:space="preserve">
+    <value>Это поле не поддерживает безопасную замену.</value>
+  </data>
+  <data name="rf_input_failed" xml:space="preserve">
+    <value>Ввод в поле не прошёл, поэтому замена не выполнена.</value>
+  </data>
+  <data name="rf_partial" xml:space="preserve">
+    <value>В поле попала только часть варианта. Проверьте текст там.</value>
+  </data>
+  <data name="rf_in_clipboard" xml:space="preserve">
+    <value>Замена не подтверждена. Вариант в буфере обмена: проверьте поле и, если его там нет, вставьте через Ctrl+V.</value>
+  </data>
+  <data name="rw_failed" xml:space="preserve">
+    <value>Вариант не получен.</value>
+  </data>
+  <data name="rw_empty" xml:space="preserve">
+    <value>Модель вернула пустой вариант.</value>
+  </data>
+  <data name="Emoji_title" xml:space="preserve">
+    <value>Эмодзи</value>
+  </data>
+  <data name="Emoji_enabled" xml:space="preserve">
+    <value>Подсказки эмодзи</value>
+  </data>
+  <data name="Emoji_trigger" xml:space="preserve">
+    <value>Наберите «:», чтобы открыть список эмодзи. Продолжайте ввод, чтобы отфильтровать список, затем выберите эмодзи для вставки.</value>
+  </data>
+  <data name="Emoji_customization" xml:space="preserve">
+    <value>Настройка эмодзи</value>
+  </data>
+  <data name="Emoji_skinTone" xml:space="preserve">
+    <value>Предпочтительный оттенок кожи</value>
+  </data>
+  <data name="Emoji_skinToneDetail" xml:space="preserve">
+    <value>Для эмодзи, которые поддерживают изменение оттенка кожи.</value>
+  </data>
+  <data name="Emoji_neutral" xml:space="preserve">
+    <value>Нейтральный</value>
+  </data>
+  <data name="Emoji_light" xml:space="preserve">
+    <value>Светлый</value>
+  </data>
+  <data name="Emoji_mediumLight" xml:space="preserve">
+    <value>Умеренно светлый</value>
+  </data>
+  <data name="Emoji_medium" xml:space="preserve">
+    <value>Средний</value>
+  </data>
+  <data name="Emoji_mediumDark" xml:space="preserve">
+    <value>Умеренно тёмный</value>
+  </data>
+  <data name="Emoji_dark" xml:space="preserve">
+    <value>Тёмный</value>
+  </data>
+  <data name="Emoji_includeNeutral" xml:space="preserve">
+    <value>Добавлять нейтральный вариант</value>
+  </data>
+  <data name="Emoji_includeNeutralDetail" xml:space="preserve">
+    <value>Также предлагать нейтральный оттенок кожи рядом с выбранным.</value>
+  </data>
+  <data name="Emoji_gender" xml:space="preserve">
+    <value>Предпочтительный пол</value>
+  </data>
+  <data name="Emoji_genderDetail" xml:space="preserve">
+    <value>Для эмодзи людей с вариантами пола: например, пожарных, медработников и художников.</value>
+  </data>
+  <data name="Emoji_female" xml:space="preserve">
+    <value>Женский</value>
+  </data>
+  <data name="Emoji_male" xml:space="preserve">
+    <value>Мужской</value>
+  </data>
+  <data name="System_title" xml:space="preserve">
+    <value>Интеграция с Windows</value>
+  </data>
+  <data name="System_on" xml:space="preserve">
+    <value>Вкл.</value>
+  </data>
+  <data name="System_off" xml:space="preserve">
+    <value>Откл.</value>
+  </data>
+  <data name="System_checking" xml:space="preserve">
+    <value>Проверка…</value>
+  </data>
+  <data name="System_unknown" xml:space="preserve">
+    <value>Не удалось прочитать настройку Windows. Обновите статус, чтобы повторить проверку.</value>
+  </data>
+  <data name="System_refresh" xml:space="preserve">
+    <value>Обновить статус</value>
+  </data>
+  <data name="System_launchOther" xml:space="preserve">
+    <value>Автозапуск настроен для другой копии WritePilot:</value>
+  </data>
+  <data name="System_launch" xml:space="preserve">
+    <value>Запускать при входе в систему</value>
+  </data>
+  <data name="System_launchDetail" xml:space="preserve">
+    <value>Запускать эту копию WritePilot при входе в Windows. Состояние читается из Windows.</value>
+  </data>
+  <data name="System_tray" xml:space="preserve">
+    <value>Показывать значок в области уведомлений</value>
+  </data>
+  <data name="System_trayDetail" xml:space="preserve">
+    <value>Показывать WritePilot в области уведомлений. Если значок скрыт, запустите WritePilot ещё раз, чтобы открыть настройки.</value>
+  </data>
+  <data name="System_folder" xml:space="preserve">
+    <value>Файлы моделей</value>
+  </data>
+  <data name="System_folderDetail" xml:space="preserve">
+    <value>Открыть папку, в которой хранятся скачанные локальные модели.</value>
+  </data>
+  <data name="System_openFolder" xml:space="preserve">
+    <value>Открыть папку моделей</value>
+  </data>
+  <data name="System_typing" xml:space="preserve">
+    <value>Текстовые подсказки Windows</value>
+  </data>
+  <data name="System_typingOn" xml:space="preserve">
+    <value>Подсказки Windows при наборе на физической клавиатуре включены. Их можно отключить, чтобы подсказки не перекрывались.</value>
+  </data>
+  <data name="System_typingOff" xml:space="preserve">
+    <value>Подсказки Windows при наборе на физической клавиатуре отключены.</value>
+  </data>
+  <data name="System_typingUnknown" xml:space="preserve">
+    <value>Не удалось прочитать состояние текстовых подсказок Windows. Проверьте его в параметрах Windows.</value>
+  </data>
+  <data name="System_typingDetail" xml:space="preserve">
+    <value>Относится к подсказкам Windows. Собственные подсказки отдельных приложений настраиваются в этих приложениях.</value>
+  </data>
+  <data name="System_typingTurnOff" xml:space="preserve">
+    <value>Отключить подсказки Windows</value>
+  </data>
+  <data name="System_typingOpen" xml:space="preserve">
+    <value>Открыть параметры ввода</value>
+  </data>
+  <data name="System_setup" xml:space="preserve">
+    <value>Состояние настройки</value>
+  </data>
+  <data name="System_model" xml:space="preserve">
+    <value>Локальная модель</value>
+  </data>
+  <data name="System_modelReady" xml:space="preserve">
+    <value>Готова</value>
+  </data>
+  <data name="System_modelWaiting" xml:space="preserve">
+    <value>Пока не готова</value>
+  </data>
+  <data name="System_modelWaitingDetail" xml:space="preserve">
+    <value>Для подсказок нужна загруженная локальная модель. Проверьте скачивание и состояние модели выше.</value>
+  </data>
+  <data name="System_access" xml:space="preserve">
+    <value>Доступ к текстовым полям</value>
+  </data>
+  <data name="System_accessDetail" xml:space="preserve">
+    <value>В Windows WritePilot читает поддерживаемые поля через UI Automation. Доступ зависит от поля; пароли и приложения, запущенные от имени администратора, исключены.</value>
+  </data>
+  <data name="System_clipboard" xml:space="preserve">
+    <value>Использовать буфер обмена для контекста</value>
+  </data>
+  <data name="System_clipboardDetail" xml:space="preserve">
+    <value>Необязательно. Текст из буфера обмена используется как контекст локальных подсказок и остаётся в памяти. Включите, только если хотите добавить этот источник.</value>
+  </data>
+  <data name="Apps_search" xml:space="preserve">
+    <value>Поиск программ и сайтов</value>
+  </data>
+  <data name="Apps_searchPlaceholder" xml:space="preserve">
+    <value>Название программы или домен</value>
+  </data>
+  <data name="Apps_noMatches" xml:space="preserve">
+    <value>Программы и сайты не найдены.</value>
+  </data>
+  <data name="Apps_default" xml:space="preserve">
+    <value>По умолчанию</value>
+  </data>
+  <data name="Apps_enableDefault" xml:space="preserve">
+    <value>Подсказки включены по умолчанию</value>
+  </data>
+  <data name="Apps_enableDefaultDetail" xml:space="preserve">
+    <value>Действует для программ и сайтов без явного переопределения. Выключите, чтобы разрешать подсказки только в выбранных ниже записях.</value>
+  </data>
+  <data name="Apps_inheritance" xml:space="preserve">
+    <value>«По умолчанию» следует общей настройке. «Выкл.» у программы или сайта имеет приоритет над «Вкл.». Защищённые источники остаются недоступны.</value>
+  </data>
+  <data name="Apps_custom" xml:space="preserve">
+    <value>Пользовательские настройки</value>
+  </data>
+  <data name="Apps_builtins" xml:space="preserve">
+    <value>Встроенные настройки</value>
+  </data>
+  <data name="Apps_customize" xml:space="preserve">
+    <value>Настроить</value>
+  </data>
+  <data name="Apps_reset" xml:space="preserve">
+    <value>Сбросить свои настройки</value>
+  </data>
+  <data name="Apps_resetDetail" xml:space="preserve">
+    <value>Удаление своих настроек возвращает встроенное поведение.</value>
+  </data>
+  <data name="Apps_terminal" xml:space="preserve">
+    <value>Автоматические подсказки доступны только в распознанных полях ввода ИИ-агентов.</value>
+  </data>
+  <data name="Apps_code_editor" xml:space="preserve">
+    <value>Подсказки выключены, пока вы не включите редактор; для области кода есть отдельная настройка.</value>
+  </data>
+  <data name="Apps_password_manager" xml:space="preserve">
+    <value>Защищённый источник: поля менеджеров паролей не читаются.</value>
+  </data>
+  <data name="Apps_remote_desktop" xml:space="preserve">
+    <value>Удалённые рабочие столы и виртуальные машины не поддерживаются. Их поля не читаются.</value>
+  </data>
+  <data name="Apps_protected" xml:space="preserve">
+    <value>Защищено</value>
+  </data>
+  <data name="Apps_builtinBadge" xml:space="preserve">
+    <value>Встроено</value>
+  </data>
+  <data name="Apps_customBadge" xml:space="preserve">
+    <value>Изменено</value>
+  </data>
+  <data name="Apps_icon" xml:space="preserve">
+    <value>Значок программы</value>
+  </data>
+  <data name="ModelHint_gemma-4-e2b" xml:space="preserve">
+    <value>Лёгкая и быстрая, много языков.</value>
+  </data>
+  <data name="ModelHint_gemma-4-e4b" xml:space="preserve">
+    <value>Пишет лучше E2B, памяти нужно примерно в полтора раза больше; много языков.</value>
+  </data>
+  <data name="ModelHint_gemma-4-26b-a4b" xml:space="preserve">
+    <value>Смесь экспертов, около 15 ГБ: для видеокарты от 16 ГБ.</value>
+  </data>
+  <data name="ModelHint_qwen3-1_7b" xml:space="preserve">
+    <value>Небольшая и быстрая; 119 языков.</value>
+  </data>
+  <data name="ModelHint_qwen3-4b" xml:space="preserve">
+    <value>Пишет лучше 1.7B, отвечает медленнее; 119 языков.</value>
+  </data>
+  <data name="ModelHint_qwen3-8b" xml:space="preserve">
+    <value>Самая крупная обычная Qwen в списке: для сильной видеокарты; 119 языков.</value>
+  </data>
+  <data name="ModelHint_qwen3-30b-a3b" xml:space="preserve">
+    <value>Смесь экспертов, около 19 ГБ: быстрая для своего размера, но памяти нужно много.</value>
+  </data>
+  <data name="ModelHint_gemma-3-1b" xml:space="preserve">
+    <value>Лёгкая: для компьютера без видеокарты.</value>
+  </data>
+  <data name="ModelHint_gemma-3-4b" xml:space="preserve">
+    <value>Средняя по размеру, много языков.</value>
+  </data>
+  <data name="ModelHint_qwen3-0_6b" xml:space="preserve">
+    <value>Совсем маленькая и очень быстрая, текст проще; 119 языков.</value>
+  </data>
+  <data name="ModelHint_qwen3-0_6b-base" xml:space="preserve">
+    <value>Совсем маленькая и очень быстрая, текст проще; 119 языков.</value>
+  </data>
+  <data name="ModelHint_qwen3-1_7b-base" xml:space="preserve">
+    <value>Небольшая и быстрая; 119 языков.</value>
+  </data>
+  <data name="ModelHint_qwen3-4b-base" xml:space="preserve">
+    <value>Пишет лучше 1.7B, отвечает медленнее; 119 языков.</value>
+  </data>
+  <data name="ModelHint_qwen3-8b-base" xml:space="preserve">
+    <value>Для сильной видеокарты; 119 языков.</value>
+  </data>
+  <data name="ModelHint_qwen3-30b-a3b-base" xml:space="preserve">
+    <value>Смесь экспертов, около 15 ГБ: быстрая для своего размера, но памяти нужно много.</value>
+  </data>
+  <data name="ModelHint_gemma-3-270m" xml:space="preserve">
+    <value>Самая маленькая в списке: мгновенная, но текст простой.</value>
+  </data>
+  <data name="ModelHint_gemma-3-1b-pt" xml:space="preserve">
+    <value>Лёгкая: для компьютера без видеокарты.</value>
+  </data>
+  <data name="ModelHint_gemma-3-4b-pt" xml:space="preserve">
+    <value>Средняя по размеру, много языков.</value>
+  </data>
+  <data name="ModelHint_smollm3-3b-base" xml:space="preserve">
+    <value>Средняя по размеру; английский, французский, испанский, немецкий, итальянский, португальский.</value>
+  </data>
+  <data name="ModelHint_ministral-3-3b-base" xml:space="preserve">
+    <value>Средняя по размеру, от Mistral AI.</value>
+  </data>
+  <data name="ModelHint_phi-4-mini" xml:space="preserve">
+    <value>Средняя по размеру, от Microsoft.</value>
+  </data>
+  <data name="ModelHint_gemma-4-e2b-base" xml:space="preserve">
+    <value>Лёгкая, много языков. Открытый файл весов модели.</value>
+  </data>
+  <data name="ModelHint_gemma-4-e4b-base" xml:space="preserve">
+    <value>Пишет лучше E2B, памяти больше; много языков. Открытый файл весов модели.</value>
+  </data>
+  <data name="ModelHint_gemma-4-26b-a4b-base" xml:space="preserve">
+    <value>Смесь экспертов, около 17 ГБ: для большой видеокарты. Открытый файл весов модели.</value>
+  </data>
+  <data name="General_enabledByDefault" xml:space="preserve">
+    <value>Подсказки по умолчанию</value>
+  </data>
+  <data name="General_enabledByDefaultDetail" xml:space="preserve">
+    <value>Отдельные программы и сайты могут переопределять это в разделе Приложения.</value>
+  </data>
+  <data name="Context_improvePositioning" xml:space="preserve">
+    <value>Улучшать позиционирование подсказки</value>
+  </data>
+  <data name="Context_improvePositioningDetail" xml:space="preserve">
+    <value>Читать пиксели строки, чтобы совместить подсказку с текстом. Управляется отдельно от экранного контекста; изображения не сохраняются.</value>
+  </data>
+  <data name="Fmt_GB" xml:space="preserve">
+    <value>ГБ</value>
+  </data>
+  <data name="Fmt_MB" xml:space="preserve">
+    <value>МБ</value>
+  </data>
+  <data name="Fmt_receivedOf" xml:space="preserve">
+    <value>{got} из {total}</value>
+  </data>
+  <data name="Fmt_percent" xml:space="preserve">
+    <value>{p} %</value>
+  </data>
+  <data name="Fmt_lessThanMinute" xml:space="preserve">
+    <value>меньше минуты</value>
+  </data>
+  <data name="Fmt_aboutMinutes_one" xml:space="preserve">
+    <value>около {m} минуты</value>
+  </data>
+  <data name="Fmt_aboutMinutes_many" xml:space="preserve">
+    <value>около {m} минут</value>
+  </data>
+  <data name="Fmt_aboutHours_one" xml:space="preserve">
+    <value>около {h} часа</value>
+  </data>
+  <data name="Fmt_aboutHours_many" xml:space="preserve">
+    <value>около {h} часов</value>
+  </data>
+  <data name="Fmt_remainingSentence" xml:space="preserve">
+    <value>Осталось {r}</value>
+  </data>
+  <data name="Shell_mainGone" xml:space="preserve">
+    <value>WritePilot завершил работу. Окно закрывается.</value>
+  </data>
+  <data name="sc_assign" xml:space="preserve">
+    <value>Назначить сочетание</value>
+  </data>
+  <data name="sc_save" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="System_launchReplace" xml:space="preserve">
+    <value>Назначить на эту копию</value>
+  </data>
+  <data name="sec_home" xml:space="preserve">
+    <value>Главная</value>
+  </data>
+  <data name="modelPick" xml:space="preserve">
+    <value>Модель, которая пишет подсказки.</value>
+  </data>
+  <data name="secRecommended" xml:space="preserve">
+    <value>Рекомендуемые</value>
+  </data>
+  <data name="secOther" xml:space="preserve">
+    <value>Другие модели</value>
+  </data>
+  <data name="secCustom" xml:space="preserve">
+    <value>Свои модели</value>
+  </data>
+  <data name="warnShare" xml:space="preserve">
+    <value>Эта модель займёт большую часть памяти компьютера ({0}).</value>
+  </data>
+  <data name="warnMemory" xml:space="preserve">
+    <value>Памяти этого компьютера может не хватить для этой модели.</value>
+  </data>
+  <data name="warnDisk" xml:space="preserve">
+    <value>Свободного места на диске может не хватить для этой модели.</value>
+  </data>
+  <data name="rule_saved_confirm" xml:space="preserve">
+    <value>Удалить тексты, сохранённые в {0}? Это нельзя отменить.</value>
+  </data>
+  <data name="home_all_set" xml:space="preserve">
+    <value>Всё готово!</value>
+  </data>
+  <data name="home_all_set_detail" xml:space="preserve">
+    <value>WritePilot настроен и готов к работе. Окно можно закрыть или перейти к другим настройкам.</value>
+  </data>
+  <data name="home_todo" xml:space="preserve">
+    <value>Почти готово</value>
+  </data>
+  <data name="home_todo_detail" xml:space="preserve">
+    <value>Выполните шаги с кнопкой ниже, и WritePilot будет готов к работе.</value>
+  </data>
+  <data name="home_model_detail" xml:space="preserve">
+    <value>Языковая модель, которая пишет подсказки, на этом компьютере.</value>
+  </data>
+  <data name="home_engine_detail" xml:space="preserve">
+    <value>Запускает модель в отдельном процессе и отвечает, пока вы печатаете.</value>
+  </data>
+  <data name="home_typing_detail" xml:space="preserve">
+    <value>Отключите их, чтобы в одном месте не появлялись две подсказки.</value>
+  </data>
+  <data name="home_enable" xml:space="preserve">
+    <value>Включить</value>
+  </data>
+  <data name="home_turn_off" xml:space="preserve">
+    <value>Отключить</value>
+  </data>
+</root>

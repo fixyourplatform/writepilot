@@ -1,0 +1,13 @@
+Subject: Re: Q3 rollout plan for the customer portal
+
+Hi everyone,
+
+Thanks for joining the call yesterday. I wanted to put the main points in writing so that the people who could not attend have the same picture as the rest of us, and so that we can refer back to it when the questions start coming in next month.
+
+First, the scope. We agreed that the new customer portal will replace the old account pages in three steps. In the first step, which starts on the first of July, existing customers will be able to switch to the new portal from a banner on the old pages. Nothing will be removed yet, and anyone who prefers the old pages can keep using them. In the second step, around the middle of August, the new portal becomes the default for everyone, but the old pages stay available from a link in the footer. In the third step, at the end of September, the old pages are switched off for good, except for the invoice archive, which stays until the end of the year because finance still needs it for the audit.
+
+Second, the support plan. The support team asked for two things: a short internal guide that explains the differences between the old and the new pages, and a list of the ten most likely questions with ready answers. Laura has offered to write the guide, and she will share a first draft by Friday. For the list of questions, we will collect what comes in during the first two weeks of the first step and then write the answers together. Daniel pointed out that customers who use screen readers had trouble with the old pages, so we will ask two of them to try the new portal before the second step and fix whatever they find.
+
+Third, the risks. The biggest risk is the data migration for customers with more than one account. About four percent of our customers have several accounts under the same email address, and the new portal shows them together, which the old pages never did. We tested the migration on a copy of last month's data and found around two hundred cases where the accounts were linked incorrectly. Most of them have already been fixed, but we will run the check again on the live data before the second step. The second risk is load: the new portal makes more requests per page, so the infrastructure team will watch the servers closely during the first week and add capacity if needed.
+
+Finally, the timeline for communication. Marketing will send a short announcement to all customers one week before the first step, and a reminder two weeks before the old pages are switched off. Sales will tell their largest accounts in person, because some of them have their own integrations that depend on the old pages.

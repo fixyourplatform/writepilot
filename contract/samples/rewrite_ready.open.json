@@ -1,0 +1,23 @@
+{
+  "args": {
+    "hwnd": 3412530
+  },
+  "ok": {
+    "acknowledged_revision": 2,
+    "action": {
+      "kind": "shorter"
+    },
+    "failure": null,
+    "open": true,
+    "phase": "ready",
+    "refusal": null,
+    "revision": 2,
+    "seq": 4,
+    "session_id": 17,
+    "source": "thanks for the update i will send you the draft on friday probably",
+    "source_chars": 66,
+    "spelling_language": "und",
+    "text": "Thanks for the update, I will send the draft by Friday.",
+    "word_selected": false
+  }
+}

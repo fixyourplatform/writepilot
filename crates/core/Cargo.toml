@@ -1,0 +1,32 @@
+[package]
+name = "writepilot-core"
+version = "1.0.0"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "WritePilot logic without Windows: hardware description, model catalog, model and accelerator choice, file downloader"
+
+# No dependency on the `windows` crate: these tests also run on Linux.
+# Every dependency must build on Windows without CMake, NASM or libclang.
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+# rustls with the ring provider and bundled webpki roots: pure Rust plus C compiled by cc, no system libraries.
+# zip with only the pure-Rust deflate (zlib-rs): the llama.cpp release archives are deflate-compressed.
+zip = { version = "7.3", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+ureq = { version = "3.5", default-features = false, features = ["rustls"] }
+# Update of the portable version: minisign signatures made by the release signer; the
+# .sig files are base64 of the minisign text. Both pure Rust.
+minisign-verify = "0.2"
+base64 = "0.23"
+# Secret filter before recording (personal::secrets): the gitleaks rules are TOML and Go regular expressions.
+# Both crates are pure Rust.
+regex = "1.11"
+# Stopwords of the gitleaks allowlists in one automaton, as gitleaks does (already a dependency of regex).
+aho-corasick = "1.1"
+toml = { version = "1", default-features = false, features = ["parse", "serde"] }
+# Hunspell-compatible spell checking in pure Rust (MPL-2.0); dictionaries in dict/.
+spellbook = "0.4"
+# Emoji with GitHub (gemoji) shortcodes: (MIT OR Apache-2.0) AND Unicode-3.0.
+emojis = "0.9"

@@ -1,0 +1,11 @@
+{
+  "payload": {
+    "mode": "portable",
+    "version": "0.4.1",
+    "latest_version": "0.4.2",
+    "status": {
+      "state": "downloading",
+      "percent": 42
+    }
+  }
+}

@@ -1,0 +1,9 @@
+#cursor 5 2
+
+ Welcome to GitHub Copilot CLI
+
+ ~/project
+
+❯ Type @ to mention files, # for issues/PRs, / for commands, or ? for shortcuts
+
+ shift+tab switch mode

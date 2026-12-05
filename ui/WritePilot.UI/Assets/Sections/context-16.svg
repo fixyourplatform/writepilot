@@ -1,0 +1,32 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 2H11C11.5523 2 12 2.44772 12 3V5H9C8.44772 5 8 5.44772 8 6V10H3C2.44772 10 2 9.55228 2 9V3C2 2.44772 2.44772 2 3 2Z" fill="url(#wp_ctx_screen)"/>
+<rect x="3" y="4" width="4" height="1" rx="0.5" fill="#FFFFFF"/>
+<rect x="3" y="6" width="3" height="1" rx="0.5" fill="#FFFFFF" fill-opacity="0.85"/>
+<rect x="3" y="11" width="4" height="1" rx="0.5" fill="url(#wp_ctx_stand)"/>
+<rect x="9" y="7" width="6" height="8" rx="1" fill="url(#wp_ctx_board)"/>
+<rect x="10" y="10" width="4" height="1" rx="0.5" fill="url(#wp_ctx_line)"/>
+<rect x="10" y="12" width="2" height="1" rx="0.5" fill="url(#wp_ctx_line)"/>
+<rect x="10" y="6" width="4" height="2" rx="0.5" fill="url(#wp_ctx_clip)"/>
+<defs>
+<linearGradient id="wp_ctx_screen" x1="5" y1="2" x2="7" y2="10" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6CE0FF"/>
+<stop offset="1" stop-color="#4894FE"/>
+</linearGradient>
+<linearGradient id="wp_ctx_stand" x1="5" y1="11" x2="5" y2="12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#889096"/>
+<stop offset="1" stop-color="#63686E"/>
+</linearGradient>
+<linearGradient id="wp_ctx_board" x1="9.5" y1="7" x2="15" y2="15" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFD394"/>
+<stop offset="1" stop-color="#FFB357"/>
+</linearGradient>
+<linearGradient id="wp_ctx_line" x1="10" y1="10" x2="10" y2="13" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CD8E02"/>
+<stop offset="1" stop-color="#944600"/>
+</linearGradient>
+<linearGradient id="wp_ctx_clip" x1="12" y1="6" x2="12" y2="8" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF921F"/>
+<stop offset="1" stop-color="#EB4824"/>
+</linearGradient>
+</defs>
+</svg>

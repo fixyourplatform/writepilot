@@ -1,0 +1,9 @@
+#cursor 5 49
+
+ Welcome to GitHub Copilot CLI
+
+ ~/project
+
+❯ please write a short note to the team about the
+
+ shift+tab switch mode

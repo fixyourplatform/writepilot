@@ -1,0 +1,6 @@
+{
+  "args": {
+    "input": "mail.example.com"
+  },
+  "err": "mail.example.com is already in the list"
+}

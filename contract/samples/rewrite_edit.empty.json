@@ -1,0 +1,8 @@
+{
+  "args": {
+    "instruction": "",
+    "expectedSessionId": 17,
+    "expectedRevision": 2
+  },
+  "err": "no Rewrite is open or the instruction is empty or too long"
+}
